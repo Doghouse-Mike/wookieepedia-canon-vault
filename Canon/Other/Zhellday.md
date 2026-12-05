@@ -1,0 +1,33 @@
+---
+title: "Zhellday"
+source: "https://starwars.fandom.com/wiki/Zhellday"
+revision: 15622618
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Days"
+counterpart: "Zhellday - Legends"
+continuity: "Canon"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Zhellday/Legends>)
+
+**Zhellday** was the fourth of the five [[Standard day|days]] in the [[Galactic standard calendar (2)|Galactic standard calendar]]'s [[Standard week|weeks]]. The day was named for the [[Planet|planet]] [[Coruscant]]'s [[Zhell]] [[Species|species]]. It was followed by [[Benduday]] and preceded by [[Taungsday]].[^Falcon61-1]
+
+## Appearances
+
+- *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (Mentioned only) (A Pirate's Fortune [DLC](https://en.wikipedia.org/wiki/Downloadable_content))
+
+## Sources
+
+- [*Star Wars: Build the Millennium Falcon* 61](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_61>) [Guide to the Galaxy: Galactic Time and Dates](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>) (First mentioned)
+
+## Notes and references
+
+[^Falcon61-1]: [*Star Wars: Build the Millennium Falcon* 61](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_61>) [Guide to the Galaxy: Galactic Time and Dates](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>)
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Zhellday)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BA%E3%82%A7%E3%83%AB%E3%83%87%E3%83%BC)

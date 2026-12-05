@@ -1,0 +1,40 @@
+---
+title: "Barriss Offee's hut"
+source: "https://starwars.fandom.com/wiki/Barriss_Offee's_hut"
+revision: 15701907
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Residential buildings"
+type: "Hut"
+continuity: "Canon"
+kind: "Structures"
+tags:
+  - fandom/starwars
+---
+> [!infobox|structure] Barriss Offee's hut
+> | | |
+> |---|---|
+> | **General information** | |
+> | Type | Hut[^TWO-1] |
+> | Location | A [[Unidentified snowy world\|snowy world]][^TWO-1] |
+
+The [[Mirialan]] [[Force-sensitive]] [[Barriss Offee]] operated out of a **hut** while located on a [[Unidentified snowy world|snowy world]] during the [[Imperial Era]].[^TWO-1]
+
+## Appearances
+
+- ![TalesoftheEmpire-logo|46](https://static.wikia.nocookie.net/starwars/images/9/90/TalesoftheEmpire-logo.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Tales of the Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Empire>)* — "[The Way Out](<https://starwars.fandom.com/wiki/The_Way_Out>)" (First appearance)
+
+## Sources
+
+- [*Star Wars: Darth Vader* 92](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_92>) [The Dark Side: Fourth Sister — A Change of Heart](<https://starwars.fandom.com/wiki/The_Dark_Side_(department)>)
+
+## Notes and references
+
+[^TWO-1]: ![TalesoftheEmpire-logo|46](https://static.wikia.nocookie.net/starwars/images/9/90/TalesoftheEmpire-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Tales of the Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Empire>)* — "[The Way Out](<https://starwars.fandom.com/wiki/The_Way_Out>)"
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%91%E1%83%90%E1%83%A0%E1%83%98%E1%83%A1_%E1%83%9D%E1%83%A4%E1%83%98%E1%83%A1_%E1%83%A5%E1%83%9D%E1%83%AE%E1%83%98)

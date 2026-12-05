@@ -1,0 +1,39 @@
+---
+title: "Unidentified Midsummer sensors officer"
+source: "https://starwars.fandom.com/wiki/Unidentified_Midsummer_sensors_officer"
+revision: 14451309
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Chiss"
+  - "Category - Individuals of unspecified gender"
+  - "Category - Individuals with unspecified pronouns"
+  - "Category - Sensor officers"
+  - "Category - Stubs"
+  - "Category - Xodlak family"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Unidentified Midsummer sensors officer
+> | | |
+> |---|---|
+> | **Descriptive information** | |
+> | Species | [[Chiss]][^Greater-Good-1] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Chiss Ascendancy]][^Greater-Good-1]<br>• [[Xodlak family]][^Greater-Good-1] |
+
+A [[Chiss]] **sensors officer** served the [[Xodlak family]]'s *[[Midsummer]]* as the ship's [[Sensor officer|sensors officer]]. The officer was a member of the Xodlak family.[^Greater-Good-1]
+
+## Behind the scenes
+
+The sensors officer appeared in the [2021](<https://starwars.fandom.com/wiki/2021>) novel *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)*, the second volume in the [Star Wars: The Ascendancy Trilogy](<https://starwars.fandom.com/wiki/Star_Wars:_The_Ascendancy_Trilogy>) written by [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>).[^Greater-Good-1]
+
+## Appearances
+
+- *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good_(audiobook)>)) (First appearance)
+
+## Notes and references
+
+[^Greater-Good-1]: *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)*

@@ -1,0 +1,51 @@
+---
+title: "Imperial Vehicle Corps"
+aliases:
+  - "Combat driver corps"
+source: "https://starwars.fandom.com/wiki/Imperial_Vehicle_Corps"
+revision: 15757045
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Imperial Army branches"
+counterpart: "Imperial Vehicle Corps - Legends"
+affiliation:
+  - "[[Galactic Empire]]"
+  - "[[Imperial Military]]"
+continuity: "Canon"
+kind: "Organizations"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Imperial_Vehicle_Corps/Legends>)
+
+> [!infobox|group] Imperial Vehicle Corps
+> ![Walker pilots|250](https://static.wikia.nocookie.net/starwars/images/1/19/Walker_pilots.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **General information** | |
+> | Military unit type | Military bureau[^Unwelcome-1] |
+> | **Organizational information** | |
+> | Strength | [[Imperial combat driver\|Imperial combat drivers]][^Unwelcome-1] |
+> | **Other information** | |
+> | Affiliation | • [[Galactic Empire]][^Unwelcome-1]<br>• [[Imperial Military]][^Unwelcome-1] |
+
+The **Imperial Vehicle Corps**,[^Unwelcome-1] also known as the **combat driver corps**,[^CVD-2] also known simply as the **pilot corps**,[^IT-3] was a bureau of the [[Galactic Empire]]'s [[Imperial Military]] that was active during the [[Imperial Era]]. It consisted of [[Imperial combat driver|Imperial combat drivers]].[^Unwelcome-1] The pilot corps served in many active battles, including two pilots driving an [[All Terrain Armored Transport]] in the [[Battle of Hoth]].[^TESB-4]
+
+## Appearances
+
+| - "[Unwelcome Arrival](<https://starwars.fandom.com/wiki/Unwelcome_Arrival>)" (First identified as Imperial Vehicle Corps) - *[Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order>)* - "[Bottleneck](<https://starwars.fandom.com/wiki/Bottleneck_(short_story)>)" — *[The Rise of the Empire](<https://starwars.fandom.com/wiki/The_Rise_of_the_Empire>)* - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Spark of Rebellion](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Spark_of_Rebellion>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Fighter Flight](<https://starwars.fandom.com/wiki/Fighter_Flight>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Breaking Ranks](<https://starwars.fandom.com/wiki/Breaking_Ranks>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Empire Day](<https://starwars.fandom.com/wiki/Empire_Day_(episode)>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Call to Action](<https://starwars.fandom.com/wiki/Call_to_Action>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rebel Resolve](<https://starwars.fandom.com/wiki/Rebel_Resolve>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Relics of the Old Republic](<https://starwars.fandom.com/wiki/Relics_of_the_Old_Republic>)" - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)     "[Vulnerable Areas](<https://starwars.fandom.com/wiki/Vulnerable_Areas>)" — [*Star Wars Rebels Magazine* 17](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_17>) - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[A Princess on Lothal](<https://starwars.fandom.com/wiki/A_Princess_on_Lothal>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Homecoming](<https://starwars.fandom.com/wiki/Homecoming>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Steps Into Shadow](<https://starwars.fandom.com/wiki/Steps_Into_Shadow>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[An Inside Man](<https://starwars.fandom.com/wiki/An_Inside_Man>)" - *[Star Wars: Secrets of the Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Secrets_of_the_Empire>)* - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Heroes of Mandalore](<https://starwars.fandom.com/wiki/Heroes_of_Mandalore>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[The Occupation](<https://starwars.fandom.com/wiki/The_Occupation>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Flight of the Defender](<https://starwars.fandom.com/wiki/Flight_of_the_Defender>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Kindred](<https://starwars.fandom.com/wiki/Kindred>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rebel Assault](<https://starwars.fandom.com/wiki/Rebel_Assault>)" - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Jedi Night](<https://starwars.fandom.com/wiki/Jedi_Night>)" - [*Rogue One – Jyn Erso* 1](<https://starwars.fandom.com/wiki/Rogue_One_–_Jyn_Erso_1>) - *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* - [*Rogue One Adaptation* 2](<https://starwars.fandom.com/wiki/Rogue_One_Adaptation_2>) - [*Han Solo* 4](<https://starwars.fandom.com/wiki/Han_Solo_4>) - [*Doctor Aphra* (2016) 3](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2016)_3>) - [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>) (First appearance) - [*Star Wars: The Empire Strikes Back* junior novelization](<https://starwars.fandom.com/wiki/Star_Wars:_The_Empire_Strikes_Back_(paperback_novel)>) - "[The Truest Duty](<https://starwars.fandom.com/wiki/The_Truest_Duty>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)* (and [audiobook](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back_(audiobook)>)) - [*Darth Vader* (2020) 18](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_18>) - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Darth Vader - Might of the Empire](<https://starwars.fandom.com/wiki/Darth_Vader_-_Might_of_the_Empire>)" - [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>) - [*Star Wars: Return of the Jedi* junior novelization](<https://starwars.fandom.com/wiki/Star_Wars:_Return_of_the_Jedi_(paperback_novel)>) |
+| --- |
+
+## Sources
+
+- *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
+- "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (First identified as pilot corps)
+
+## Notes and references
+
+[^Unwelcome-1]: "[Unwelcome Arrival](<https://starwars.fandom.com/wiki/Unwelcome_Arrival>)"
+[^CVD-2]: *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
+[^IT-3]: "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+[^TESB-4]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)

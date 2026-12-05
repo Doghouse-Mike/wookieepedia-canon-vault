@@ -1,0 +1,104 @@
+---
+title: "Train"
+source: "https://starwars.fandom.com/wiki/Train"
+revision: 15820981
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Vehicle types"
+counterpart: "Train - Legends"
+affiliation:
+  - "[[Galactic Republic]]"
+  - "[[Confederacy of Independent Systems]]"
+  - "[[Galactic Empire]]"
+  - "[[New Republic]]"
+  - "[[First Order]]"
+  - "[[Pyke Syndicate]]"
+model:
+  - "[[Coruscant train]]"
+  - "[[Coruscant elevated maglev train]]"
+  - "[[Railspeeder]]"
+  - "[[20-T Railcrawler conveyex transport]]"
+continuity: "Canon"
+kind: "Ground vehicles"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Train/Legends>)
+
+> [!infobox|ground-vehicle] Train
+> ![Conveyex SWSG|250](https://static.wikia.nocookie.net/starwars/images/9/9b/Conveyex_SWSG.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Model | • [[Coruscant train]][^Attack-of-the-Clones-1]<br>• [[Coruscant elevated maglev train]][^Lightsaber-Lost-2]<br>• [[Railspeeder]][^Rogue-One-Junior-Novel-3]<br>• [[20-T Railcrawler conveyex transport]][^TOG-4] |
+> | **Usage** | |
+> | Affiliation | • [[Galactic Republic]][^Lightsaber-Lost-2]<br>• [[Confederacy of Independent Systems]][^Destroy-Malevolence-5]<br>• [[Galactic Empire]][^Rogue-One-Junior-Novel-3]<br>• [[New Republic]][^Chapter-19-6]<br>• [[First Order]][^Smugglers-Run-7]<br>• [[Pyke Syndicate]][^TribesofTatooine-8] |
+
+A **train** was a ground vehicle that moved along rails or magnetic guides. One type of train were [[Railspeeder|railspeeders]], which were used outside of the [[Citadel Tower]] on [[Scarif]].[^Rogue-One-Junior-Novel-3] Another type of train was the [[20-T Railcrawler conveyex transport]][^TOG-4] used by the [[Galactic Empire]] to transport high-value cargo along the surface of various frontier planets. Additionally, the [[Pyke Syndicate]] utilized a hovering train on [[Tatooine]] for the purpose of transporting [[Spice|spice]], until it was hijacked by a clan of [[Tusken Raider|Tusken Raiders]] alongside [[Boba Fett]].[^TribesofTatooine-8] The moon [[Shakari]] featured trains which ran through raised tracks in the middle of a large city.[^TMAG-9]
+
+## Appearances
+
+| - *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[A Droid's Mission](<https://starwars.fandom.com/wiki/A_Droid's_Mission>)" - *[The High Republic: Midnight Horizon](<https://starwars.fandom.com/wiki/The_High_Republic:_Midnight_Horizon>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Midnight_Horizon_(audiobook)>)) - *[The High Republic: Escape from Valo](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo_(audiobook)>)) (Mentioned only) - *[The Acolyte: Wayseeker](<https://starwars.fandom.com/wiki/The_Acolyte:_Wayseeker>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Acolyte:_Wayseeker_(audiobook)>)) - *[Mace Windu: The Glass Abyss](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss>)* (and [audiobook](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss_(audiobook)>)) - [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>) - *[Queen's Hope](<https://starwars.fandom.com/wiki/Queen's_Hope>)* (and [audiobook](<https://starwars.fandom.com/wiki/Queen's_Hope_(audiobook)>)) (Mentioned only) - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Destroy *Malevolence*](<https://starwars.fandom.com/wiki/Destroy_Malevolence>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Lightsaber Lost](<https://starwars.fandom.com/wiki/Lightsaber_Lost>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Heroes on Both Sides](<https://starwars.fandom.com/wiki/Heroes_on_Both_Sides>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Pursuit of Peace](<https://starwars.fandom.com/wiki/Pursuit_of_Peace>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Bounty](<https://starwars.fandom.com/wiki/Bounty_(episode)>)" - "[The Lost Nightsister](<https://starwars.fandom.com/wiki/The_Lost_Nightsister>)" — *[The Clone Wars: Stories of Light and Dark](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark_(audiobook)>)) - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[To Catch a Jedi](<https://starwars.fandom.com/wiki/To_Catch_a_Jedi>)" - [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>) - *[Master of Evil](<https://starwars.fandom.com/wiki/Master_of_Evil>)* (and [audiobook](<https://starwars.fandom.com/wiki/Master_of_Evil_(audiobook)>)) (Mentioned only) - *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear_(audiobook)>)) (Mentioned only) - *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[The Summit](<https://starwars.fandom.com/wiki/The_Summit>)" - *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Plan 99](<https://starwars.fandom.com/wiki/Plan_99_(episode)>)" - [*Shadow of Maul* 2](<https://starwars.fandom.com/wiki/Shadow_of_Maul_2>) - ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)* — "[Chapter 6: Night of the Hunted](<https://starwars.fandom.com/wiki/Chapter_6:_Night_of_the_Hunted>)" - *[Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order>)* - [*Han Solo - Imperial Cadet* 1](<https://starwars.fandom.com/wiki/Han_Solo_-_Imperial_Cadet_1>) - *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)* - *[Solo: A Star Wars Story: Expanded Edition](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Expanded_Edition_(audiobook)>)) - *[Solo: A Star Wars Story: Meet the Crew](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Meet_the_Crew>)* - [*Solo: A Star Wars Story Adaptation* 2](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_Adaptation_2>) - *[Solo: A Star Wars Story: Train Heist](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Train_Heist>)* - [*Han Solo & Chewbacca* 8](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_8>) - [*Han Solo & Chewbacca* 9](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_9>) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Reckoning](<https://starwars.fandom.com/wiki/Reckoning_(episode)>)" (Mentioned only) (Audio description only) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Aldhani](<https://starwars.fandom.com/wiki/Aldhani_(episode)>)" - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)     "[Off the Rails](<https://starwars.fandom.com/wiki/Off_the_Rails_(comic_story)>)" — [*Star Wars Rebels Magazine* 31](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_31>) - *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* - [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>) (and [audiobook](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(audiobook)>)) - *[Star Wars: Rogue One: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_A_Junior_Novel_(audiobook)>)) - [*Rogue One Adaptation* 5](<https://starwars.fandom.com/wiki/Rogue_One_Adaptation_5>) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[One Thousand Levels Down](<https://starwars.fandom.com/wiki/One_Thousand_Levels_Down>)" — [*Star Wars Insider* 151](<https://starwars.fandom.com/wiki/Star_Wars_Insider_151>) (reprinted in *[Star Wars Insider: The Fiction Collection Volume 1](<https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1>)*) - [*Doctor Aphra* (2016) 27](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2016)_27>) - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)     "[The Coin](<https://starwars.fandom.com/wiki/The_Coin>)" — [*Star Wars Adventures Annual* 2021](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_Annual_2021>) - [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>) (First appearance) (Introduced in [*Special Edition*](<https://starwars.fandom.com/wiki/The_Star_Wars_Trilogy_Special_Edition>)) - *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)* (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt_(audiobook)>)) - *[Hunters: Battle for the Arena](<https://starwars.fandom.com/wiki/Hunters:_Battle_for_the_Arena>)* (and [audiobook](<https://starwars.fandom.com/wiki/Hunters:_Battle_for_the_Arena_(audiobook)>)) (Mentioned only) - *[Star Wars: Hunters](<https://starwars.fandom.com/wiki/Star_Wars:_Hunters>)* - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 2: The Tribes of Tatooine](<https://starwars.fandom.com/wiki/Chapter_2:_The_Tribes_of_Tatooine>)" (In flashback(s)) - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 5: Return of the Mandalorian](<https://starwars.fandom.com/wiki/Chapter_5:_Return_of_the_Mandalorian>)" - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 7: In the Name of Honor](<https://starwars.fandom.com/wiki/Chapter_7:_In_the_Name_of_Honor>)" - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 19: The Convert](<https://starwars.fandom.com/wiki/Chapter_19:_The_Convert>)" - *[Star Wars: The Mandalorian and Grogu](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu>)* - *[Shadow of the Sith](<https://starwars.fandom.com/wiki/Shadow_of_the_Sith>)* (and [audiobook](<https://starwars.fandom.com/wiki/Shadow_of_the_Sith_(audiobook)>)) - *[Force Collector](<https://starwars.fandom.com/wiki/Force_Collector>)* (and [audiobook](<https://starwars.fandom.com/wiki/Force_Collector_(audiobook)>)) - *[Resistance Reborn](<https://starwars.fandom.com/wiki/Resistance_Reborn>)* (and [audiobook](<https://starwars.fandom.com/wiki/Resistance_Reborn_(audiobook)>)) - ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800)     [*Millennium Falcon: Smugglers Run*](<https://starwars.fandom.com/wiki/Millennium_Falcon:_Smugglers_Run>) at [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Millennium Falcon - Smugglers Run](<https://starwars.fandom.com/wiki/Millennium_Falcon_-_Smugglers_Run>)" - [*Hyperspace Stories* 3](<https://starwars.fandom.com/wiki/Hyperspace_Stories_3>) - *[The Last Order](<https://starwars.fandom.com/wiki/The_Last_Order>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Last_Order_(audiobook)>)) (In flashback(s)) - *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* |
+| --- |
+
+### Non-canon appearances
+
+- ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
+
+   *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[The Chase with Han](<https://starwars.fandom.com/wiki/The_Chase_with_Han>)"
+- ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
+
+   *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[Escape with Chewbacca](<https://starwars.fandom.com/wiki/Escape_with_Chewbacca>)"
+- ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Visions](<https://starwars.fandom.com/wiki/Star_Wars:_Visions>)* — "[The Bandits of Golak](<https://starwars.fandom.com/wiki/The_Bandits_of_Golak>)"
+
+## Sources
+
+- ["Destroy Malevolence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191010232320/https://www.starwars.com/series/clone-wars/destroy-malevolence-episode-guide))
+- *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*
+- *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
+- *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
+- *[The Art of Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Jedi:_Fallen_Order>)*
+- [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [2020 Base Series 2](https://starwarscardtrader.fandom.com/wiki/2020_Base_Series_2), Card: [Range Trooper](https://starwarscardtrader.fandom.com/wiki/Range_Trooper_-_2020_Base_Series_2)
+- "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [*The Book of Boba Fett* Cargo Hold: "Chapter 2: The Tribes of Tatooine"](https://www.starwars.com/news/the-book-of-boba-fett-cargo-hold-chapter-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220111214518/https://www.starwars.com/news/the-book-of-boba-fett-cargo-hold-chapter-2)) (Picture only)
+- [The Best of *The Book of Boba Fett*: 5 Highlights from "Chapter 2: The Tribes of Tatooine"](https://www.starwars.com/news/the-book-of-boba-fett-chapter-2-highlights) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220112172903/https://www.starwars.com/news/the-book-of-boba-fett-chapter-2-highlights))
+- [Event | The Book of Boba Fett | Disney+](https://www.youtube.com/watch?v=IwnLJU2AzYs) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220115181219/https://www.youtube.com/watch?v=IwnLJU2AzYs)) ([Posted on StarWars.com](https://web.archive.org/web/20220118061900/https://www.starwars.com/video/event-the-book-of-boba-fett))
+- [Big Empire | The Book of Boba Fett | Disney+](https://www.youtube.com/watch?v=KH7gBi5xW7A) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220129181444/https://www.youtube.com/watch?v=KH7gBi5xW7A))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[Crime and Punishment](<https://starwars.fandom.com/wiki/Crime_and_Punishment>)" — [*Star Wars Insider* 209](<https://starwars.fandom.com/wiki/Star_Wars_Insider_209>) (Picture only)
+- *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- *[The Art of Star Wars: Outlaws](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_Outlaws>)*
+- [Pyke Base](https://www.starwars.com/databank/pyke-base) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220807072452/https://www.starwars.com/databank/pyke-base))
+- [Subtram](https://www.starwars.com/databank/subtram) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190719004731/https://www.starwars.com/databank/subtram))
+- [Tatooine repulsor train](https://www.starwars.com/databank/tatooine-repulsor-train) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220205061005/https://www.starwars.com/databank/tatooine-repulsor-train))
+- [Tusken tribe](https://www.starwars.com/databank/tusken-tribe) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220205061854/https://www.starwars.com/databank/tusken-tribe))
+
+## Notes and references
+
+[^Attack-of-the-Clones-1]: [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>)
+[^Lightsaber-Lost-2]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Lightsaber Lost](<https://starwars.fandom.com/wiki/Lightsaber_Lost>)"
+[^Rogue-One-Junior-Novel-3]: *[Star Wars: Rogue One: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_A_Junior_Novel>)*
+[^TOG-4]: *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*
+[^Destroy-Malevolence-5]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Destroy *Malevolence*](<https://starwars.fandom.com/wiki/Destroy_Malevolence>)"
+[^Chapter-19-6]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 19: The Convert](<https://starwars.fandom.com/wiki/Chapter_19:_The_Convert>)"
+[^Smugglers-Run-7]: ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Millennium Falcon - Smugglers Run](<https://starwars.fandom.com/wiki/Millennium_Falcon_-_Smugglers_Run>)"
+[^TribesofTatooine-8]: *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 2: The Tribes of Tatooine](<https://starwars.fandom.com/wiki/Chapter_2:_The_Tribes_of_Tatooine>)"
+[^TMAG-9]: *[Star Wars: The Mandalorian and Grogu](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu>)*
+
+## External links
+
+- [Train](https://en.wikipedia.org/wiki/Train) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%A2%E1%83%90%E1%83%A0%E1%83%94%E1%83%91%E1%83%94%E1%83%9A%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E5%88%97%E8%BB%8A)
+
+- Related categories:
+- Train models
+- Trains

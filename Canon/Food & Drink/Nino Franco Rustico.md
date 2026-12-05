@@ -1,0 +1,52 @@
+---
+title: "Nino Franco Rustico"
+source: "https://starwars.fandom.com/wiki/Nino_Franco_Rustico"
+revision: 15817082
+archived: 2026-12-02
+categories:
+  - "Category - Beverages on the Halcyon"
+  - "Category - Canon articles"
+  - "Category - Wines"
+affiliation:
+  - "[[Crown of Corellia Dining Room]]"
+  - "[[Sublight Lounge]]"
+type: "Wine"
+continuity: "Canon"
+kind: "Food & Drink"
+tags:
+  - fandom/starwars
+---
+> [!infobox|food] Nino Franco Rustico
+> | | |
+> |---|---|
+> | **Historical information** | |
+> | Found | *[[Halcyon]]*[^Sublight-Lounge-1] |
+> | **Food specifications** | |
+> | Type | [[Wine]][^Sublight-Lounge-1] |
+> | Edible by | [[Human\|Humans]][^Sublight-Lounge-1] |
+> | **Chronological information** | |
+> | Affiliation | • [[Crown of Corellia Dining Room]][^Crown-2]<br>• [[Sublight Lounge]][^Sublight-Lounge-1] |
+
+**Nino Franco Rustico** was a type of sparkling [[Wine|wine]] that was consumable by members of the [[Human|human]] [[Species|species]].[^Sublight-Lounge-1] It was served in both the [[Crown of Corellia Dining Room]][^Crown-2] and [[Sublight Lounge]] on board the [[MPO-1400 Purgill-class star cruiser|MPO-1400 *Purgill*-class star cruiser]] *[[Halcyon]]*[^Sublight-Lounge-1] in [[34 ABY]].[^Date-3] The beverage could be ordered by the glass or by the bottle and was available during breakfast, lunch, and dinner in the dining room.[^Sublight-Lounge-1]
+
+## Behind the scenes
+
+Nino Franco Rustico was a [wine](https://en.wikipedia.org/wiki/Wine) available at the [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>) hotel in [Walt Disney World Resort](https://en.wikipedia.org/wiki/Walt_Disney_World_Resort), [Florida](https://en.wikipedia.org/wiki/Florida),[^Sublight-Lounge-1] which opened to the public on [March 1](<https://starwars.fandom.com/wiki/March_1>), [2022](<https://starwars.fandom.com/wiki/2022>).[^DPB-First-Voyages-4] The [out-of-universe](<https://starwars.fandom.com/wiki/In-universe>) beverage is a [Prosecco](https://en.wikipedia.org/wiki/Prosecco) from [Riva Valdobbia](https://en.wikipedia.org/wiki/Riva_Valdobbia).[^Sublight-Lounge-1]
+
+## Appearances
+
+- [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>) (First appearance, simultaneous with the [[Sublight Lounge]])
+
+- ![SWGS-Logo|53](https://static.wikia.nocookie.net/starwars/images/a/a7/SWGS-Logo.svg/revision/latest)
+
+   [[Crown of Corellia Dining Room]] aboard [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>)
+- ![SWGS-Logo|53](https://static.wikia.nocookie.net/starwars/images/a/a7/SWGS-Logo.svg/revision/latest)
+
+   [[Sublight Lounge]] aboard [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>)
+
+## Notes and references
+
+[^Sublight-Lounge-1]: ![SWGS-Logo|53](https://static.wikia.nocookie.net/starwars/images/a/a7/SWGS-Logo.svg/revision/latest) [[Sublight Lounge]] aboard [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>)
+[^Crown-2]: ![SWGS-Logo|53](https://static.wikia.nocookie.net/starwars/images/a/a7/SWGS-Logo.svg/revision/latest) [[Crown of Corellia Dining Room]] aboard [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>)
+[^Date-3]: The events of [*Star Wars*: Galactic Starcruiser](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Starcruiser>) are dated to [[34 ABY]] by *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.
+[^DPB-First-Voyages-4]: ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest) [First Voyages on Star Wars: Galactic Starcruiser Begin March 1, 2022; General Bookings Open Oct. 28, 2021](https://web.archive.org/web/20210930230355/https://www.disneyparks.disney.go.com/blog/2021/09/first-voyages-on-star-wars-galactic-starcruiser-begin-march-1-2022-general-bookings-open-oct-28-2021) on the [Disney Parks Blog](https://disneyparksblog.com)  ([original link](https://www.disneyparks.disney.go.com/blog/2021/09/first-voyages-on-star-wars-galactic-starcruiser-begin-march-1-2022-general-bookings-open-oct-28-2021) is obsolete)

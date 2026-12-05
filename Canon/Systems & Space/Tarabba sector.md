@@ -1,0 +1,123 @@
+---
+title: "Tarabba sector"
+aliases:
+  - "Tarabba Sector"
+source: "https://starwars.fandom.com/wiki/Tarabba_sector"
+revision: 15720673
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Locations in grid square M-19"
+  - "Category - Locations in grid square N-19"
+  - "Category - Occlusion Zone locations"
+  - "Category - Sectors of the Outer Rim Territories"
+  - "Category - Sectors of the Western Reaches"
+counterpart: "Tarabba sector - Legends"
+grid_square: "M-19 & N-19"
+moons:
+  - "Bracront"
+trade_routes:
+  - "[[Rimma Trade Route]]"
+native_species:
+  - "Pau'an"
+  - "Utai"
+continuity: "Canon"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Tarabba_sector/Legends>)
+
+> [!infobox|astro] Tarabba sector
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region(s) | • [[Outer Rim Territories]][^USW-1]<br>• [[Western Reaches]][^Location-2]<br>• [[Occlusion Zone]][^Dispatches-from-the-Occlusion-Zone-3-3] |
+> | Grid square | [[Standard Galactic Grid\|M-19 & N-19]][^Appendix-4] |
+> | Systems | • [[Ak-Hurst system]][^Appendix-4]<br>• [[Arkonne system]][^Appendix-4]<br>• [[Bracront system]][^Appendix-4]<br>• [[Camaria system]][^Appendix-4]<br>• [[Deretta system]][^Appendix-4]<br>• [[Glova system]][^Appendix-4]<br>• [[Hyder system]][^Appendix-4]<br>• [[Saltear system]][^Appendix-4]<br>• [[Skustell Cluster]][^Appendix-4]<br>• [[Stygmarn system]][^THRA3-5]<br>• [[Tarabba Prime system]][^Appendix-4]<br>• [[Utapau system]][^USW-1] |
+> | Moons | [[Bracront]][^THRA-1-6] |
+> | Trade routes | [[Rimma Trade Route]][^Map-7] |
+> | **Societal information** | |
+> | Native species | • [[Pau'an]][^ROTS-8]<br>• [[Utai]][^ROTS-8] |
+> | **Sector battles** | |
+> | [[Invasion of Utapau\|Utapau]] | Local conflict |
+> | [[Clone Wars]] | [[Mission to Utapau\|Utapau (I)]][^ADOU-9] [[Battle of Utapau\|(II)]][^ROTS-8] |
+
+> "*Well, there's soil traces from the Tarabba sector.*"\
+> "*Figured that much when the Toydarian mentioned a land of plains and gorges. Isn't Utapau in Tarabba?*"
+>
+> ―[[Landonis Balthazar Calrissian|Lando Calrissian]] and [[Han Solo]]
+>
+
+The **Tarabba sector** was a [[Sector|sector]] of the [[Outer Rim Territories]] region of [[The galaxy|the galaxy]]. It contained the [[Utapau system]],[^USW-1] which included the [[Planet|planet]] [[Utapau]], [[Homeworld|homeworld]] of the [[Pau'an]] and [[Utai]] [[Species|species]].[^ROTS-8] During the [[Clone Wars]], Utapau was first the site of a [[Jedi]] [[Mission to Utapau|mission]],[^ADOU-9] and then a major [[Battle of Utapau|battle]] between [[Galactic Republic]] and [[Confederacy of Independent Systems|Separatist]] forces.[^ROTS-8]
+
+## Appearances
+
+- *[Star Wars: Force Arena](<https://starwars.fandom.com/wiki/Star_Wars:_Force_Arena>)*
+- [*The High Republic Adventures* (2021) 5](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_5>)
+- *[The High Republic: Race to Crashpoint Tower](<https://starwars.fandom.com/wiki/The_High_Republic:_Race_to_Crashpoint_Tower>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Race_to_Crashpoint_Tower_(audiobook)>))
+- [*The High Republic: Trail of Shadows* 1](<https://starwars.fandom.com/wiki/The_High_Republic:_Trail_of_Shadows_1>)
+- [*The High Republic: Trail of Shadows* 2](<https://starwars.fandom.com/wiki/The_High_Republic:_Trail_of_Shadows_2>) (Appears in hologram)
+- [*The High Republic Adventures* (2023) 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2023)_1>)
+- [*The High Republic Adventures* (2023) 2](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2023)_2>)
+- [*The High Republic Adventures* (2023) 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2023)_3>) (In flashback(s))
+- [*The High Republic Adventures* (2023) 6](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2023)_6>) (Map only)
+- [*The High Republic Adventures – Dispatches from the Occlusion Zone* 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Dispatches_from_the_Occlusion_Zone_3>)
+- [*This is Obi-Wan*](<https://starwars.fandom.com/wiki/This_is_Obi-Wan>) — *[Star Wars: Meet the Galactic Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Meet_the_Galactic_Heroes>)*
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A Death on Utapau](<https://starwars.fandom.com/wiki/A_Death_on_Utapau>)"
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[In Search of the Crystal](<https://starwars.fandom.com/wiki/In_Search_of_the_Crystal>)"
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Crystal Crisis](<https://starwars.fandom.com/wiki/Crystal_Crisis>)"
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[The Big Bang](<https://starwars.fandom.com/wiki/The_Big_Bang>)"
+- [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>) (First appearance)
+- ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Obi-Wan_Kenobi_(episode)>)" (In flashback(s))
+- *[Last Shot](<https://starwars.fandom.com/wiki/Last_Shot>)* (and [audiobook](<https://starwars.fandom.com/wiki/Last_Shot_(audiobook)>))
+- *[Force Collector](<https://starwars.fandom.com/wiki/Force_Collector>)* (and [audiobook](<https://starwars.fandom.com/wiki/Force_Collector_(audiobook)>))
+
+## Sources
+
+- [*Star Wars Helmet Collection*: Commander Cody](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_25>)
+
+- [*Star Wars Helmet Collection*: Commander Cody](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_25>) Highlights of the Saga: Intrigue on Utapau
+- [*Star Wars Helmet Collection*: Commander Cody](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_25>) Weapons & Uniforms: The Utapauns
+
+- *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)* (First identified as Tarabba sector)
+- [*Star Wars Helmet Collection*: MagnaGuard](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_24>) Highlights of the Saga: Duel to the Death (Picture only)
+- [*Star Wars: Build the Millennium Falcon* 30](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_30>) [Guide to the Galaxy: Visiting Utapau](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>)
+- [*Star Wars Helmet Collection*: Utapau Clone Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_35>) Highlights of the Saga: Escape from Utapau (Picture only)
+- [*Star Wars Helmet Collection*: 4-LOM](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_61>) Databank A-Z: Unknown Regions–Utai
+- [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>)
+- *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
+- [*Star Wars Bust Collection*: Stormtrooper](<https://starwars.fandom.com/wiki/Star_Wars_Bust_Collection_3>) [Character: Stormtroopers](<https://starwars.fandom.com/wiki/Character>) (Picture only)
+- *[Collapse of the Republic](<https://starwars.fandom.com/wiki/Collapse_of_the_Republic>)*
+- *[Star Wars: Creatures Big & Small](<https://starwars.fandom.com/wiki/Star_Wars:_Creatures_Big_&_Small>)* (Picture only)
+- *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
+- ["On the Wings of Keeradaks" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/on-the-wings-of-keeradaks-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200309162046/https://www.starwars.com/series/clone-wars/on-the-wings-of-keeradaks-episode-guide)) (Picture only)
+- "[Republic, Rebel, and Resistance Starfighters](<https://starwars.fandom.com/wiki/Republic,_Rebel,_and_Resistance_Starfighters>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (Picture only)
+- "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- *[Star Wars Galaxy of Sounds](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Sounds>)* — "[Dark Side](<https://starwars.fandom.com/wiki/Dark_Side_(episode)>)"
+- *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+
+## Notes and references
+
+[^USW-1]: *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
+[^Location-2]: *[Star Wars: The Galactic Explorer's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer's_Guide>)* places [[Utapau]], and therefore the Tarabba [[Sector|sector]], in the area of [[Realspace|space]] identified as the [[Western Reaches]]
+[^Dispatches-from-the-Occlusion-Zone-3-3]: [*The High Republic Adventures – Dispatches from the Occlusion Zone* 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Dispatches_from_the_Occlusion_Zone_3>)
+[^Appendix-4]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^THRA3-5]: [*The High Republic Adventures* (2021) 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_3>) — Based on corresponding data for [[Vrant Tarnum]].
+[^THRA-1-6]: [*The High Republic Adventures* (2023) 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2023)_1>)
+[^Map-7]: [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map))
+[^ROTS-8]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
+[^ADOU-9]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A Death on Utapau](<https://starwars.fandom.com/wiki/A_Death_on_Utapau>)"
+[^Last-Shot-10]: *[Last Shot](<https://starwars.fandom.com/wiki/Last_Shot>)*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Sector_Tarabba)
+- [français](https://starwars.fandom.com/fr/wiki/Secteur_Tarabba)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%BF%E3%83%A9%E3%83%90%E5%AE%99%E5%9F%9F)
+
+- Related categories:
+- Tarabba sector locations

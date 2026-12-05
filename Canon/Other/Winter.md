@@ -1,0 +1,60 @@
+---
+title: "Winter"
+source: "https://starwars.fandom.com/wiki/Winter"
+revision: 15822299
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Seasons"
+  - "Category - Stubs"
+counterpart: "Winter - Legends"
+continuity: "Canon"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Winter/Legends>)
+
+> "*Well, you've had quite a winter.*"
+>
+> ―Dhara Leonis, to her brother Zare
+>
+
+**Winter** was the coldest [[Season|season]] of the [[Standard year|year]] on some [[Planet|planets]], including [[Lothal]], between [[Autumn|fall]] and [[Spring|spring]]. In certain regions, winter was associated with [[Water|snow]].[^EotG-1]
+
+Various [[Planet|planets]] and cultures across [[The galaxy|the galaxy]] observed midwinter celebrations, which originated as distractions and sources of comfort from ancient times. Examples included [[Solstice Tide]] on [[Coruscant]], [[Winter's Heart]][^LDT-2] on [[Alderaan]],[^Song-of-Winter-s-Heart-3] the [[Ewok]]'s [[White Fall]], the [[Mon Calamari]]'s [[Turning of the Year's Tide]], and the [[Hutt]]'s *[[Funton a Charakoon]]*.[^LDT-2]
+
+On the planet [[Brendok]], the [[Poison|poison]], [[Bunta|bunta]] was used for hunting in winter.[^Destiny-4]
+
+During winter when she was 15 years old, [[Mon Mothma]] discovered [[Smashball|smashball]], romance, and the imperfections of her [[Parent|parents]].[^roguenovel-5] [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] of [[Alderaan]] found the [[Garden|gardens]] in the [[Royal Palace of Alderaan]] the most beautiful during wintertime as the snowfall made the intricate designs on the [[Marble|marble]] statues look like a [[Blanket|blanket]] of lace.[^Leia-Princess-of-Alderaan-6]
+
+## Appearances
+
+| - *[The High Republic: Path of Deceit](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Deceit>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Deceit_(audiobook)>)) (Mentioned only) - *[The High Republic: Cataclysm](<https://starwars.fandom.com/wiki/The_High_Republic:_Cataclysm>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Cataclysm_(audiobook)>)) (Mentioned only) - *[The High Republic: Light of the Jedi](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi_(audiobook)>)) (Mentioned only) - "[A Coruscant Solstice](<https://starwars.fandom.com/wiki/A_Coruscant_Solstice>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* - [*The High Republic Adventures* (2021) 6](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_6>) (Mentioned only) - *[The High Republic: A Valiant Vow](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Valiant_Vow>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Valiant_Vow_(audiobook)>)) (Mentioned only) - ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800)     *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* — "[Destiny](<https://starwars.fandom.com/wiki/Destiny_(The_Acolyte)>)" (Mentioned only) - "[Bug](<https://starwars.fandom.com/wiki/Bug_(short_story)>)" — *[The Clone Wars: Stories of Light and Dark](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark_(audiobook)>)) (Mentioned only) - *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear_(audiobook)>)) - *[Adventures in Wild Space: The Cold](<https://starwars.fandom.com/wiki/Adventures_in_Wild_Space:_The_Cold>)* (and [audiobook](<https://starwars.fandom.com/wiki/Adventures_in_Wild_Space:_Books_4–6>)) - "[The Song of Winter's Heart](<https://starwars.fandom.com/wiki/The_Song_of_Winter's_Heart>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* - *[Solo: A Star Wars Story: Expanded Edition](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Expanded_Edition_(audiobook)>)) (Mentioned only) - *[Lost Stars](<https://starwars.fandom.com/wiki/Lost_Stars>)* (and [audiobook](<https://starwars.fandom.com/wiki/Lost_Stars_(audiobook)>)) - *[Servants of the Empire: Edge of the Galaxy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Edge_of_the_Galaxy>)* (First appearance) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[The Axe Forgets](<https://starwars.fandom.com/wiki/The_Axe_Forgets>)" (Mentioned only) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[The Eye](<https://starwars.fandom.com/wiki/The_Eye>)" (Mentioned only) - *[Servants of the Empire: Imperial Justice](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Imperial_Justice>)* - *[Servants of the Empire: The Secret Academy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_The_Secret_Academy>)* (Mentioned only) - *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)* (and [audiobook](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan_(audiobook)>)) (Mentioned only) - "[The Kindling](<https://starwars.fandom.com/wiki/The_Kindling>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* (Mentioned only) - "[Reflection Day](<https://starwars.fandom.com/wiki/Reflection_Day_(short_story)>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* - *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* - [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>) (and [audiobook](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(audiobook)>)) - *[The Empire Strikes Back: So You Want to Be a Jedi?](<https://starwars.fandom.com/wiki/The_Empire_Strikes_Back:_So_You_Want_to_Be_a_Jedi?>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Empire_Strikes_Back:_So_You_Want_to_Be_a_Jedi?_(audiobook)>)) - "[Return to Echo Base](<https://starwars.fandom.com/wiki/Return_to_Echo_Base>)" — [Free Comic Book Day 2024: *Star Wars* 1](<https://starwars.fandom.com/wiki/Free_Comic_Book_Day_2024:_Star_Wars_1>) (Mentioned only) - "[The Kroolok](<https://starwars.fandom.com/wiki/The_Kroolok>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* - [*Alphabet Squadron*](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(audiobook)>)) (Mentioned only) - *[Star Wars: Squadrons](<https://starwars.fandom.com/wiki/Star_Wars:_Squadrons>)* (Mentioned only) ([DLC](https://en.wikipedia.org/wiki/Downloadable_content)) - *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel_(audiobook)>)) (Mentioned only) - *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)* (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt_(audiobook)>)) (Mentioned only) - *[Victory's Price: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel_(audiobook)>)) (Mentioned only) - *[Aftermath: Empire's End](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End>)* (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End_(audiobook)>)) (Mentioned only) - [*Star Wars* (2025) 2](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_2>) - *[The Legends of Luke Skywalker](<https://starwars.fandom.com/wiki/The_Legends_of_Luke_Skywalker>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Legends_of_Luke_Skywalker_(audiobook)>)) (Mentioned only) - *[Eyes Like Stars](<https://starwars.fandom.com/wiki/Eyes_Like_Stars>)* (and [audiobook](<https://starwars.fandom.com/wiki/Eyes_Like_Stars_(audiobook)>)) (Mentioned only) - *[The Last Jedi: Cobalt Squadron](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Cobalt_Squadron>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Cobalt_Squadron_(audiobook)>)) (Mentioned only) - *[Star Wars: The Last Jedi: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition_(audiobook)>)) (Mentioned only) - *[Chewie and the Porgs](<https://starwars.fandom.com/wiki/Chewie_and_the_Porgs>)* (and [audiobook](<https://starwars.fandom.com/wiki/Chewie_and_the_Porgs_(audiobook)>)) - [*Legacy*](<https://starwars.fandom.com/wiki/Legacy_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Legacy_(audiobook)>)) - ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800)     "[Tales from Wild Space: Alone in the Dark](<https://starwars.fandom.com/wiki/Tales_from_Wild_Space:_Alone_in_the_Dark>)" — [*Star Wars Adventures* (2017) 26](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2017)_26>) (Mentioned only; in flashback(s)) - *[The Last Order](<https://starwars.fandom.com/wiki/The_Last_Order>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Last_Order_(audiobook)>)) (Mentioned only) |
+| --- |
+
+## Sources
+
+- [*Star Wars Helmet Collection*: Tank Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_55>) Highlights of the Saga: Target: The Holy City
+- *[The Last Jedi: Rose Tico: Resistance Fighter](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Rose_Tico:_Resistance_Fighter>)*
+
+### Non-canon sources
+
+- *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
+
+## Notes and references
+
+[^EotG-1]: *[Servants of the Empire: Edge of the Galaxy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Edge_of_the_Galaxy>)*
+[^LDT-2]: *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)* introduction
+[^Song-of-Winter-s-Heart-3]: "[The Song of Winter's Heart](<https://starwars.fandom.com/wiki/The_Song_of_Winter's_Heart>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)*
+[^Destiny-4]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* — "[Destiny](<https://starwars.fandom.com/wiki/Destiny_(The_Acolyte)>)"
+[^roguenovel-5]: [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>)
+[^Leia-Princess-of-Alderaan-6]: *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)*
+
+## External links
+
+- [Winter](https://en.wikipedia.org/wiki/Winter) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Invierno)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%96%E1%83%90%E1%83%9B%E1%83%97%E1%83%90%E1%83%A0%E1%83%98)

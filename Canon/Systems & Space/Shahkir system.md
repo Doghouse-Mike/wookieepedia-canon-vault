@@ -1,0 +1,60 @@
+---
+title: "Shahkir system"
+aliases:
+  - "Shahkir"
+source: "https://starwars.fandom.com/wiki/Shahkir_system"
+revision: 15718344
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Locations in grid square M-14"
+  - "Category - Star systems in the Inner Rim"
+region:
+  - "[[Inner Rim Territories]]"
+grid_square: "M-14"
+native_species:
+  - "Shahkirin"
+continuity: "Canon"
+kind: "Systems & Space"
+tags:
+  - fandom/starwars
+---
+> [!infobox|astro] Shahkir system
+> ![Shahkir-GalaxyMap|250](https://static.wikia.nocookie.net/starwars/images/7/73/Shahkir-GalaxyMap.jpg/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Astrographical information** | |
+> | Region | [[Inner Rim Territories]][^Appendix-1] |
+> | Grid square | [[Standard Galactic Grid\|M-14]][^Appendix-1] |
+> | **Societal information** | |
+> | Native species | [[Shahkirin]][^TROS-VD-2][^Planetnamia-3] |
+
+The **Shahkir system** was located in the [[Inner Rim Territories]] in grid square M-14 of the [[Standard Galactic Grid]].[^Appendix-1] It was home to[^Planetnamia-3] the [[Sentience|sentient]] [[Shahkirin]] [[Species|species]].[^TROS-VD-2]
+
+## Behind the scenes
+
+The Shahkir [[Star system|system]] was mentioned on a [map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>)[^GalaxyMap-4] designed by [Christopher Ibbitt](<https://starwars.fandom.com/wiki/Christopher_Ibbitt>)[^Fry-email-5] that was created for the reference book *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* and given out as a promotional poster at [Celebration Anaheim](<https://starwars.fandom.com/wiki/Celebration_Anaheim_(2022)>)[^TimelinesSWcom-6] on [May 27](<https://starwars.fandom.com/wiki/May_27>), [2022](<https://starwars.fandom.com/wiki/2022>)[^Twitter-7] prior to the book's release during [Celebration Europe](<https://starwars.fandom.com/wiki/Celebration_Europe_(2023)>)[^Celebration-8] of [April 7](<https://starwars.fandom.com/wiki/April_7>) through [10](<https://starwars.fandom.com/wiki/April_10>), [2023](<https://starwars.fandom.com/wiki/2023>).[^CelebrationSchedule-9] It was then identified by name in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published with the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) article on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), 2025. Both works were authored by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-10]
+
+## Sources
+
+- [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (First mentioned)
+- [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/star-wars-galaxy-map)) ([backup link](https://web.archive.org/web/20251014003840/https://www.starwars.com/star-wars-galaxy-map)) (Appears as point(s) on [[The galaxy|galactic]] map(s))
+- [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) (First identified as Shahkir system)
+
+## Notes and references
+
+[^Appendix-1]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
+[^TROS-VD-2]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
+[^Planetnamia-3]: [The Essential Atlas and Galactic Cartography: Official Discussion](http://boards.theforce.net/posts/27848315) (post by [jasonfry](<https://starwars.fandom.com/wiki/Jason_Fry>)) on the [Jedi Council Forums](<https://starwars.fandom.com/wiki/Jedi_Council_Forums>)' Literature board ([December 11](<https://starwars.fandom.com/wiki/December_11>), [2007](<https://starwars.fandom.com/wiki/2007>)): "I wouldn't get your hopes up re alien homeworlds, beyond simple stuff like the Planetnamian species getting a Planetnamia on the map or things Dan and I can account for with a relatively quick reference." ([backup link](https://web.archive.org/web/20221130102118/https://boards.theforce.net/threads/the-essential-atlas-and-galactic-cartography-official-discussion.21938930/page-43#post-27848315)) (screenshot) [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>), co-author of *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)* and a number of maps in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) (see a list here), stated his intention to create [[Homeworld|homeworlds]] for numerous [[Species|species]] based on context implied from their names. This article treats the Shahkir [[Star system|system]] as one such homeworld with regard to the [[Shahkirin]] species.
+[^GalaxyMap-4]: [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
+[^Fry-email-5]: Email from [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>) on [July 31](<https://starwars.fandom.com/wiki/July_31>), [2025](<https://starwars.fandom.com/wiki/2025>) — Used with permission
+[^TimelinesSWcom-6]: [SWCA 2022: 7 Things We Learned from the Lucasfilm Publishing Behind the Page Panel](https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
+[^Twitter-7]: [DK Books US](<https://starwars.fandom.com/wiki/Dorling_Kindersley>) ([@dkpublishing](https://twitter.com/dkpublishing)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/dkpublishing/status/1530292772598534145) on [May 27](<https://starwars.fandom.com/wiki/May_27>), [2022](<https://starwars.fandom.com/wiki/2022>)): "Just announced at #StarWarsCelebration! Get your exclusive map - only at booth #2525." ([backup link](https://web.archive.org/web/20220527210041/https://twitter.com/dkpublishing/status/1530292772598534145))
+[^Celebration-8]: [Check Out *Star Wars* Celebration Europe 2023 Exclusives from Hasbro, the LEGO Group, and More](https://www.starwars.com/news/star-wars-celebration-europe-2023-exclusives) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230404021104/https://www.starwars.com/news/star-wars-celebration-europe-2023-exclusives))
+[^CelebrationSchedule-9]: [Plan Ahead with the *Star Wars* Celebration Europe 2023 Panel Schedule](https://www.starwars.com/news/swce-2023-panel-schedule) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230307173352/https://www.starwars.com/news/swce-2023-panel-schedule))
+[^Substack-10]: [About That New Star Wars Galaxy Map…](https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map) by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>) ([@jasonfry](https://substack.com/@jasonfry)) on [Substack](https://jasonfry.substack.com) ([June 24](<https://starwars.fandom.com/wiki/June_24>), [2025](<https://starwars.fandom.com/wiki/2025>)) ([backup link](https://web.archive.org/web/20250624194316/https://jasonfry.substack.com/p/about-that-new-star-wars-galaxy-map))
+
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Shahkir)

@@ -1,0 +1,80 @@
+---
+title: "Electro-shock prod"
+aliases:
+  - "Electro-prod"
+  - "Electroshock prod"
+source: "https://starwars.fandom.com/wiki/Electro-shock_prod"
+revision: 15708175
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Droid parts"
+  - "Category - Electrical weaponry"
+  - "Category - Stun weaponry"
+  - "Category - Tools"
+counterpart: "Electro-shock prod - Legends"
+continuity: "Canon"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Electro-shock_prod/Legends>)
+
+!['s electro-shock prod|200](https://static.wikia.nocookie.net/starwars/images/e/e5/Electro-shock_prod.png/revision/latest/scale-to-width-down/800)
+
+[[Rose Tico]]'s electro-shock prod
+
+> "*Evening,* Verla*. How are you feeling?*"\
+> "*Fried.*"\
+> "*Artoo can have that effect on people.*"
+>
+> ―[[Luke Skywalker]] and [[Verla]], after [[R2-D2]] blasted the latter with his shock prod
+>
+
+**Electro-shock prods** were defensive devices capable of emitting electrical charges which could zap hostiles. The [[C1-series astromech droid]] [[C1-10P]] was equipped with a prod and considered it his favorite tool.[^AEYNTK-2] [[R2-series astromech droid]][^ROTS-3] and [[Lothal astromech droid|Lothal astromech droids]] were also equipped with electro-shock prods.[^HTH-4]
+
+A handheld version, known as an **electro-prod**, was also available. This version was sometimes used to administer corrective shocks to ornery beasts of burden. At the [[Arkanis Academy]], [[Imperial cadet|cadets]] were provided with one of these when working with [[Diplopod|diplopods]], though [[Zare Leonis]] disliked using his on [[Zare Leonis's diplopod|his personal diplopod]].[^secret-5] Also the [[Sentry droid|sentry droids]] used by the [[Resistance]] on [[D'Qar]] had a retractable electro-prod held in a compartment in their chassis.[^Join-the-Resistance-1-6]
+
+## Appearances
+
+| - *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)* - *[Queen's Shadow](<https://starwars.fandom.com/wiki/Queen's_Shadow>)* (and [audiobook](<https://starwars.fandom.com/wiki/Queen's_Shadow_(audiobook)>)) (Mentioned only) - [*Star Wars: The Clone Wars* film](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_(film)>) - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Duel of the Droids](<https://starwars.fandom.com/wiki/Duel_of_the_Droids>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Voyage of Temptation](<https://starwars.fandom.com/wiki/Voyage_of_Temptation>)" - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A Test of Strength](<https://starwars.fandom.com/wiki/A_Test_of_Strength>)" - [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>) - *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Rescue on Ryloth](<https://starwars.fandom.com/wiki/Rescue_on_Ryloth_(episode)>)" - *[Adventures in Wild Space: The Escape](<https://starwars.fandom.com/wiki/Adventures_in_Wild_Space:_The_Escape>)* (and [audiobook](<https://starwars.fandom.com/wiki/Adventures_in_Wild_Space:_Books_1–3>)) - *[Rebel Rising](<https://starwars.fandom.com/wiki/Rebel_Rising>)* (and [audiobook](<https://starwars.fandom.com/wiki/Rebel_Rising_(audiobook)>)) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Kassa](<https://starwars.fandom.com/wiki/Kassa_(episode)>)" - *[The Rebellion Begins](<https://starwars.fandom.com/wiki/The_Rebellion_Begins>)* (First identified as electro-solder) - [*Droids in Distress* chapter book](<https://starwars.fandom.com/wiki/Droids_in_Distress_(book)>) - *[Servants of the Empire: The Secret Academy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_The_Secret_Academy>)* (First identified as electro-prod) - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)     "[Escaping the Scrap Pile](<https://starwars.fandom.com/wiki/Escaping_the_Scrap_Pile>)" — [*Star Wars Rebels Magazine* 19](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_19>) (Mentioned only) - *[Battlefront II: Inferno Squad](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad>)* (and [audiobook](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad_(audiobook)>)) - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)     "[Last Call at the Zero Angle](<https://starwars.fandom.com/wiki/Last_Call_at_the_Zero_Angle>)" — [*Star Wars Insider* 156](<https://starwars.fandom.com/wiki/Star_Wars_Insider_156>) (reprinted in *[Star Wars Insider: The Fiction Collection Volume 2](<https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_2>)*) - *[Chewie and the Courageous Kid](<https://starwars.fandom.com/wiki/Chewie_and_the_Courageous_Kid>)* (and [audiobook](<https://starwars.fandom.com/wiki/Chewie_and_the_Courageous_Kid_(audiobook)>)) (reprinted in *[Galactic Adventures Storybook Collection](<https://starwars.fandom.com/wiki/Galactic_Adventures_Storybook_Collection>)*) - [*Star Wars* (2015) 36](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_36>) (Mentioned only) - [*Doctor Aphra* (2016) 37](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2016)_37>) - *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* - [*Doctor Aphra* (2020) 32](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2020)_32>) - *[The Princess and the Scoundrel](<https://starwars.fandom.com/wiki/The_Princess_and_the_Scoundrel>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Princess_and_the_Scoundrel_(audiobook)>)) - [*Alphabet Squadron*](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(audiobook)>)) (Mentioned only) - ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[Very Interesting, As an Astrogation Problem](<https://starwars.fandom.com/wiki/Very_Interesting,_As_an_Astrogation_Problem>)" - *[Join the Resistance](<https://starwars.fandom.com/wiki/Join_the_Resistance>)* (and [audiobook](<https://starwars.fandom.com/wiki/Join_the_Resistance:_Books_1-3>)) - [*Phasma*](<https://starwars.fandom.com/wiki/Phasma_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Phasma_(audiobook)>)) - ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)     *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[The New Trooper](<https://starwars.fandom.com/wiki/The_New_Trooper>)" - ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)     *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[No Escape: Part 1](<https://starwars.fandom.com/wiki/No_Escape:_Part_1>)" - ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800)     *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[No Escape: Part 2](<https://starwars.fandom.com/wiki/No_Escape:_Part_2>)" - [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>) - *[Star Wars: The Last Jedi: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition_(audiobook)>)) - *[Star Wars: The Last Jedi: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_A_Junior_Novel_(audiobook)>)) - [*The Last Jedi Adaptation* 2](<https://starwars.fandom.com/wiki/The_Last_Jedi_Adaptation_2>) - *[Star Wars Forces of Destiny](<https://starwars.fandom.com/wiki/Star_Wars_Forces_of_Destiny>)* — "[Shuttle Shock](<https://starwars.fandom.com/wiki/Shuttle_Shock>)" - [*Allegiance* 2](<https://starwars.fandom.com/wiki/Allegiance_2>) - *[Choose Your Destiny: A Finn & Poe Adventure](<https://starwars.fandom.com/wiki/Choose_Your_Destiny:_A_Finn_&_Poe_Adventure>)* (and [audiobook](<https://starwars.fandom.com/wiki/Choose_Your_Destiny:_A_Finn_&_Poe_Adventure_(audiobook)>)) - [*Legacy*](<https://starwars.fandom.com/wiki/Legacy_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Legacy_(audiobook)>)) (First identified as shock prod) - *[The Jaws of Jakku](<https://starwars.fandom.com/wiki/The_Jaws_of_Jakku>)* (In flashback(s)) - *[Star Wars: The Rise of Skywalker: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_A_Junior_Novel_(audiobook)>)) - *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* |
+| --- |
+
+## Sources
+
+- ["Hostage Crisis" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200310030530/https://www.starwars.com/series/clone-wars/hostage-crisis-episode-guide))
+- *[Star Wars Rebels: Head to Head](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Head_to_Head>)*
+- [*Star Wars Helmet Collection*: AT-AT Pilot](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_9>) Weapons & Uniforms: Imperial Droids
+- *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
+- [*Star Wars Helmet Collection*: Ezra Bridger](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_47>) Weapons & Uniforms: The Lothal Rebels
+- *[Star Wars: The Last Jedi: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_The_Visual_Dictionary>)* (First identified as Electro-shock prod)
+- *[The Last Jedi: Rose Tico: Resistance Fighter](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Rose_Tico:_Resistance_Fighter>)*
+- *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
+- *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
+- [Star Wars Outlaws: Official Teaser | Summer Game Fest 2024](https://www.youtube.com/watch?v=I6tA_o8uzUI) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240608113748/https://www.youtube.com/watch?v=I6tA_o8uzUI))
+- [Star Wars Outlaws Official Gameplay: All the Star Wars Lore, Details & Easter Eggs | Ubisoft Forward](https://www.youtube.com/watch?v=490LVhVGAqo) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240610212439/https://www.youtube.com/watch?v=490LVhVGAqo))
+- [Star Wars Outlaws: Official Game Overview Trailer | Ubisoft Forward](https://www.youtube.com/watch?v=Kwo41nUwyeo) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20240610192554/https://www.youtube.com/watch?v=Kwo41nUwyeo))
+- [Star Wars Outlaws: Official Gameplay Showcase | Ubisoft Forward](https://www.youtube.com/watch?v=R_O1eqWWbe4) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240610190937/https://www.youtube.com/watch?v=R_O1eqWWbe4))
+- [Star Wars Outlaws: Official Launch Trailer](https://www.youtube.com/watch?v=hmj-U_WjJzA) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20240822144153/https://www.youtube.com/watch?v=hmj-U_WjJzA))
+- [Star Wars Outlaws: Title Update 1.4 Overview](https://www.youtube.com/watch?v=2-X1YI7WIxM) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250905064510/https://www.youtube.com/watch?v=2-X1YI7WIxM))
+- [Star Wars Outlaws: Wild Card | Story Pack Launch Trailer](https://www.youtube.com/watch?v=oc7FhNxCk8c) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20241122215325/https://www.youtube.com/watch?v=oc7FhNxCk8c))
+- *[This Week! in Star Wars](<https://starwars.fandom.com/wiki/This_Week!_in_Star_Wars>)* [Dispatch: Wild Card Has Arrived in Star Wars Outlaws](https://www.youtube.com/watch?v=VUMzZVAGZzI) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20241121194046/https://www.youtube.com/watch?v=VUMzZVAGZzI))
+- [Star Wars Outlaws Is Now Available On Nintendo Switch 2](https://www.youtube.com/watch?v=BL-4d2OFPjQ) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250904160939/https://www.youtube.com/watch?v=BL-4d2OFPjQ))
+- [Star Wars Outlaws: Nintendo Switch™ 2 Launch Trailer](https://www.youtube.com/watch?v=X4pJCxIUm6Q) on the official [Ubisoft](<https://starwars.fandom.com/wiki/Ubisoft>) [YouTube channel](https://www.youtube.com/@Ubisoft) ([backup link](https://web.archive.org/web/20250904161048/https://www.youtube.com/watch?v=X4pJCxIUm6Q))
+- [Electro-shock prod](https://www.starwars.com/databank/electro-shock-prod) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220528135810/https://www.starwars.com/databank/electro-shock-prod))
+
+## Notes and references
+
+[^Star-Wars-2020-6-1]: [*Star Wars* (2020) 6](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_6>)
+[^AEYNTK-2]: *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
+[^ROTS-3]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
+[^HTH-4]: *[Star Wars Rebels: Head to Head](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Head_to_Head>)*
+[^secret-5]: *[Servants of the Empire: The Secret Academy](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_The_Secret_Academy>)*
+[^Join-the-Resistance-1-6]: *[Join the Resistance](<https://starwars.fandom.com/wiki/Join_the_Resistance>)*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Aiguillon_%C3%A0_%C3%A9lectrochocs)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%94%E1%83%9A%E1%83%94%E1%83%A5%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%A8%E1%83%9D%E1%83%99%E1%83%94%E1%83%A0%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E9%9B%BB%E6%B0%97%E3%82%B7%E3%83%A7%E3%83%83%E3%82%AF%E3%83%BB%E3%83%97%E3%83%AD%E3%83%83%E3%83%89)
+- [polski](https://www.ossus.pl/biblioteka/Og%C5%82uszacz_elektryczny)

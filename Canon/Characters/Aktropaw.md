@@ -1,0 +1,105 @@
+---
+title: "Aktropaw"
+source: "https://starwars.fandom.com/wiki/Aktropaw"
+revision: 15799094
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Clan mothers"
+  - "Category - Dathomirians"
+  - "Category - Females"
+  - "Category - Individuals with she - her pronouns"
+  - "Category - Nightsisters"
+homeworld:
+  - "[[Peridea]]"
+skin_color:
+  - "White (with black markings)"
+continuity: "Canon"
+kind: "Characters"
+tags:
+  - fandom/starwars
+---
+> [!infobox|character] Aktropaw
+> ![Aktropaw-AG|250](https://static.wikia.nocookie.net/starwars/images/8/84/Aktropaw-AG.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Biographical information** | |
+> | Homeworld | [[Peridea]][^SWECG-1] |
+> | **Descriptive information** | |
+> | Species | [[Zabrak]] ([[Dathomirian]])[^Part-Six-2] |
+> | Gender | [[Gender\|Female]][^Cutout-3] |
+> | Pronouns | She/her[^Part-Six-AD-4] |
+> | Eye color | [[Color\|Black]][^Part-Six-2] |
+> | Skin color | White (with black markings)[^Part-Six-2] |
+> | **Chronological & political information** | |
+> | Affiliation(s) | • [[Nightsisters]][^Part-Six-2]<br>• [[Great Mothers]][^Part-Six-2] |
+
+> "*It reeks of Jedi!*"
+>
+> ―Aktropaw referring to [[Sabine Wren]]
+>
+
+**Aktropaw** was a [[Dathomirian]] [[Gender|female]] [[Nightsisters|Nightsister]] [[Witch|witch]], and one of the [[Great Mothers]] who allied with [[Mitth'raw'nuruodo]].[^Part-Six-2] In [[9 ABY]],[^Date-5] she and the other Great Mothers, [[Klothow]] and [[Lakesis]], welcomed [[Nightsisters|Nightsister]] [[Morgan Elsbeth]] and her [[Morgan Elsbeth's forces|forces]] to the [[Planet|planet]] [[Peridea]] after calling Elsbeth there via her [[Dream|dreams]].[^Part-Six-2]
+
+## Behind the scenes
+
+Aktropaw first appeared in "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)," the sixth episode of the [*Ahsoka* television series](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>), portrayed by [Jeryl Prescott Gallien](<https://starwars.fandom.com/wiki/Jeryl_Prescott_Gallien>). While not identified in the episode, the character's name was given in its credits.[^Part-Six-2] In [Greek Mythology](https://en.wikipedia.org/wiki/Greek_Mythology), the similarly named [Atropos](https://en.wikipedia.org/wiki/Lachesis) was one of three goddesses known as the [Fates](https://en.wikipedia.org/wiki/Moirai), the others' names being [Clotho](https://en.wikipedia.org/wiki/Clotho) and [Lachesis](https://en.wikipedia.org/wiki/Lachesis), who determined destiny itself. Atropos specifically was the one of the three who cut the threads of destiny and thus determined when an individual died.[^Britannica-6] This is similar to how Aktropaw and the other Great Mothers claimed to be able to read and know the threads of fate and destiny.[^Part-Six-2]
+
+## Appearances
+
+![Aktropaw|200](https://static.wikia.nocookie.net/starwars/images/f/f6/Aktropaw-AhsokaPoster.png/revision/latest/scale-to-width-down/800)
+
+Aktropaw
+
+- ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)" (First appearance)
+- ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)"
+- ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)"
+- *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
+
+### Non-canon appearances
+
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Night Patrol!](<https://starwars.fandom.com/wiki/Night_Patrol!>)" — [*LEGO Star Wars* 141](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_141>)
+
+## Sources
+
+- [*Ahsoka* Analyzed: 5 Highlights from "Part Six: Far, Far Away"](https://www.starwars.com/news/ahsoka-part-6-far-far-away-highlights) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230925162820/https://www.starwars.com/news/ahsoka-part-6-far-far-away-highlights))
+- [*Ahsoka* Extras: "Part Six: Far, Far Away"](https://www.starwars.com/news/ahsoka-part-6-far-far-away-extras) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230925162746/https://www.starwars.com/news/ahsoka-part-6-far-far-away-extras))
+- [Our Favorite Scary *Star Wars* Stories to Thrill You This Halloween Season](https://www.starwars.com/news/scary-star-wars-stories) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20231013175018/https://www.starwars.com/news/scary-star-wars-stories)) (Indirect mention only)
+- [13 of the Scariest *Star Wars* Scenes](https://www.starwars.com/news/scariest-star-wars-scenes) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20231031141354/https://www.starwars.com/news/scariest-star-wars-scenes)) (Indirect mention only)
+- [Kit Reveal: Great Mothers](https://www.ea.com/games/starwars/galaxy-of-heroes/news/kit-reveal-great-mothers) on [Electronic Arts](<https://starwars.fandom.com/wiki/Electronic_Arts>)' [official website](https://www.ea.com) ([backup link](https://web.archive.org/web/20240903234037/https://www.ea.com/games/starwars/galaxy-of-heroes/news/kit-reveal-great-mothers))
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[Phantoms of the Space Opera](<https://starwars.fandom.com/wiki/Phantoms_of_the_Space_Opera>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>)
+- ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
+
+   "[Diana Lee Inosanto](<https://starwars.fandom.com/wiki/Diana_Lee_Inosanto_(article)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>)
+- *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+
+## Notes and references
+
+[^SWECG-1]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+[^Part-Six-2]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)"
+[^Cutout-3]: [Aktropaw (Nightsister) Life-Size Cardboard Cutout](https://advancedgraphics.com/aktropaw-nightsister-life-size-cardboard-cutout) on [Advanced Graphics](https://advancedgraphics.com) ([backup link](https://web.archive.org/web/20231005002437/https://advancedgraphics.com/aktropaw-nightsister-life-size-cardboard-cutout))
+[^Part-Six-AD-4]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)" (Audio description from [Disney+](<https://starwars.fandom.com/wiki/Disney+>))
+[^Date-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) places the events of "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[9 ABY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. The preceding episodes also take place after the events of *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Since "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)" takes place shortly after "Part Seven: Dreams and Madness," the events of [*Ahsoka* Season 1](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) must take place in 9 ABY.
+[^Britannica-6]: [Fate](https://www.britannica.com/topic/Fate-Greek-and-Roman-mythology) on [*Encyclopædia Britannica*](https://en.wikipedia.org/wiki/Encyclop%C3%A6dia_Britannica): "Fate, \[…\] in Greek and Roman mythology, any of three goddesses who determined human destinies, and in particular the span of a person's life and his allotment of misery and suffering. \[…\] From the time of the poet Hesiod (8th century BC) on, however, the Fates were personified as three very old women who spin the threads of human destiny. Their names were Clotho (Spinner), Lachesis (Allotter), and Atropos (Inflexible). Clotho spun the "thread" of human fate, Lachesis dispensed it, and Atropos cut the thread (thus determining the individual's moment of death)." ([backup link](https://web.archive.org/web/20230609102218/https://www.britannica.com/topic/Fate-Greek-and-Roman-mythology))
+
+## External links
+
+- [Aktropaw (Nightsister) Life-Size Cardboard Cutout](https://advancedgraphics.com/aktropaw-nightsister-life-size-cardboard-cutout) on [Advanced Graphics](https://advancedgraphics.com) ([backup link](https://web.archive.org/web/20231005002437/https://advancedgraphics.com/aktropaw-nightsister-life-size-cardboard-cutout))
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Aktropaw)
+- [français](https://starwars.fandom.com/fr/wiki/Aktropaw)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%90%E1%83%99%E1%83%A2%E1%83%A0%E1%83%9D%E1%83%9E%E1%83%9D)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%82%AF%E3%83%88%E3%82%A5%E3%83%AD%E3%83%9D%E3%83%BC)

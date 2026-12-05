@@ -1,0 +1,46 @@
+---
+title: "Thylefire Ten"
+source: "https://starwars.fandom.com/wiki/Thylefire_Ten"
+revision: 15055605
+archived: 2026-12-03
+categories:
+  - "Category - Call signs"
+  - "Category - Canon articles"
+  - "Category - Stubs"
+  - "Category - Thylefire Squadron personnel"
+continuity: "Canon"
+kind: "Titles & Ranks"
+tags:
+  - fandom/starwars
+---
+> [!infobox|title] Thylefire Ten
+> | | |
+> |---|---|
+> | **Organizational information** | |
+> | Organization | • [[E'ronoh's military]][^Convergence-1]<br>• [[Thylefire Squadron]][^Convergence-1] |
+> | Position type | [[Callsign\|Call sign]][^Convergence-1] |
+
+> "*I didn't mean anything by it. It's just—look at it.*"
+>
+> ―Thylefire Ten
+>
+
+**Thylefire Ten** was the [[Callsign|call sign]] of a member of [[Thylefire Squadron]], which was part of the [[E'ronoh's fleet|fleet]] of the [[Planet|planet]] [[E'ronoh]].[^Convergence-1] By [[382 BBY]],[^Date-2] the call sign was used by an [[E'roni]] pilot.[^Convergence-1]
+
+## Behind the scenes
+
+The callsign of Thylefire Ten appeared in [*Convergence*](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>), a novel written by [Zoraida Córdova](<https://starwars.fandom.com/wiki/Zoraida_Córdova>) as part of the *[Star Wars: The High Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic>)* multimedia project's Phase II[^Convergence-1] that was published on [November 22](<https://starwars.fandom.com/wiki/November_22>), [2022](<https://starwars.fandom.com/wiki/2022>). Prior to its release, the call sign was mentioned in a [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) preview for the novel on [October 4](<https://starwars.fandom.com/wiki/October_4>) of that year.[^SW-com-3]
+
+## Appearances
+
+- *[The High Republic: Convergence](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence_(audiobook)>)) (First appearance)
+
+## Sources
+
+- [A Mysterious Mission Begins in *The High Republic: Convergence* – Exclusive Excerpt](https://www.starwars.com/news/the-high-republic-convergence-excerpt) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20221004161030/https://www.starwars.com/news/the-high-republic-convergence-excerpt)) (First mentioned)
+
+## Notes and references
+
+[^Convergence-1]: *[The High Republic: Convergence](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>)*
+[^Date-2]: *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates the events of *[The High Republic: Convergence](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>)* to [[382 BBY]].
+[^SW-com-3]: [A Mysterious Mission Begins in *The High Republic: Convergence* – Exclusive Excerpt](https://www.starwars.com/news/the-high-republic-convergence-excerpt) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20221004161030/https://www.starwars.com/news/the-high-republic-convergence-excerpt))

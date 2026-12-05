@@ -1,0 +1,89 @@
+---
+title: "AG-2G quad laser cannon"
+aliases:
+  - "AG-2G"
+source: "https://starwars.fandom.com/wiki/AG-2G_quad_laser_cannon"
+revision: 15692030
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Corellian Engineering Corporation products"
+  - "Category - Quad laser cannons"
+  - "Category - Starship-mounted laser cannons"
+counterpart: "AG-2G quad laser cannon - Legends"
+affiliation:
+  - "[[Alliance to Restore the Republic]]"
+  - "[[New Republic]]"
+  - "[[Resistance]]"
+type: "Quad laser cannon"
+manufacturer:
+  - "[[Corellian Engineering Corporation]]"
+continuity: "Canon"
+kind: "Weapons"
+weapon_class: "Heavy weapons"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/AG-2G_quad_laser_cannon/Legends>)
+
+> [!infobox|weapon] AG-2G quad laser cannon
+> ![AG-2G quad laser cannon Falcon|250](https://static.wikia.nocookie.net/starwars/images/8/8f/AG-2G_quad_laser_cannon_Falcon.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Corellian Engineering Corporation]][^IncrediBuilds-1] |
+> | Model | AG-2G[^TVD-2] |
+> | Type | [[Quad laser cannon]][^TVD-2] |
+> | **Usage and history** | |
+> | Affiliation | • [[Alliance to Restore the Republic]][^Episode-IV-3]<br>• [[New Republic]][^BFII-4]<br>• [[Resistance]][^Episode-VII-5] |
+
+The **AG-2G quad laser cannon** was a vintage [[Quad laser cannon|quad laser cannon]] model and the primary defensive weapons of the *[[Millennium Falcon]]* when [[Finn]] and [[Rey Skywalker|Rey]] [[Escape from Jakku|commandeered]] the [[Starship|ship]] thirty [[Standard year|years]] after the [[Battle of Endor]].[^TVD-2] AG-2Gs were manufactured by the [[Corellian Engineering Corporation]].[^IncrediBuilds-1]
+
+It was favored for its rapid transverse movement and tight beam production that allowed long-range shooting. The four barrels fired one at a time in a pattern that could be selected by the gunner. Each barrel fired once every 1.32 [[Second|seconds]].[^OWM-6]
+
+Prior to the [[Battle of Yavin]], [[Han Solo]] and [[Luke Skywalker]] also used the AG-2Gs to defend the *Millennium Falcon* from four [[TIE - ln space superiority starfighter|TIE fighters]] after escaping the [[DS-1 Orbital Battle Station|Death Star]].[^Episode-IV-3]
+
+## Appearances
+
+| - *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)* - ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800)     "[Powered Down, Part 1](<https://starwars.fandom.com/wiki/Powered_Down,_Part_1>)" — [*Star Wars Adventures* (2017) 10](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2017)_10>) - *[Choose Your Destiny: A Han & Chewie Adventure](<https://starwars.fandom.com/wiki/Choose_Your_Destiny:_A_Han_&_Chewie_Adventure>)* (and [audiobook](<https://starwars.fandom.com/wiki/Choose_Your_Destiny:_A_Han_&_Chewie_Adventure_(audiobook)>)) - [*Han Solo & Chewbacca* 1](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_1>) - [*Han Solo & Chewbacca* 10](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_10>) (In flashback(s)) - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)     "[The Hoojib Menace](<https://starwars.fandom.com/wiki/The_Hoojib_Menace>)" — [*Star Wars Adventures Annual* 2021](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_Annual_2021>) - [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>) (First appearance) - *[A New Hope: The Princess, the Scoundrel, and the Farm Boy](<https://starwars.fandom.com/wiki/A_New_Hope:_The_Princess,_the_Scoundrel,_and_the_Farm_Boy>)* (and [audiobook](<https://starwars.fandom.com/wiki/A_New_Hope:_The_Princess,_the_Scoundrel,_and_the_Farm_Boy_(audiobook)>)) - [*Star Wars: A New Hope* junior novelization](<https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope_(paperback_novel)>) - *[Star Wars Battlefront](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront>)* - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Han Solo - Galaxy's Best Smuggler](<https://starwars.fandom.com/wiki/Han_Solo_-_Galaxy's_Best_Smuggler>)" - *[Smuggler's Run: A Han Solo & Chewbacca Adventure](<https://starwars.fandom.com/wiki/Smuggler's_Run:_A_Han_Solo_&_Chewbacca_Adventure>)* (and [audiobook](<https://starwars.fandom.com/wiki/Smuggler's_Run:_A_Han_Solo_&_Chewbacca_Adventure_(audiobook)>)) - [*Star Wars Adventures: Smuggler's Run* 2](<https://starwars.fandom.com/wiki/Star_Wars_Adventures:_Smuggler's_Run_2>) - [*The Screaming Citadel* 1](<https://starwars.fandom.com/wiki/The_Screaming_Citadel_1>) - [*Star Wars* (2015) 31](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_31>) - [*Doctor Aphra* (2016) 8](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2016)_8>) - [*Star Wars* (2015) 35](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_35>) - [*Star Wars* (2015) 40](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_40>) - [*Star Wars* (2015) 49](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_49>) - [*Star Wars* (2015) 51](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_51>) - [*Star Wars* (2015) 52](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_52>) - [*Star Wars* (2015) 53](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_53>) - [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>) - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Han Solo vs. the Space Slug - The Escape Artist](<https://starwars.fandom.com/wiki/Han_Solo_vs._the_Space_Slug_-_The_Escape_Artist>)" - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Clash on Cloud City](<https://starwars.fandom.com/wiki/Clash_on_Cloud_City>)" - [*Star Wars* (2020) 1](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_1>) - [*Star Wars* (2020) 8](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_8>) (Indirect mention only) - [*Star Wars* (2020) 12](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_12>) (In flashback(s)) - [*Star Wars* (2020) 14](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_14>) - [*Darth Vader* (2020) 12](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_12>) (In flashback(s)) - [*War of the Bounty Hunters* 4](<https://starwars.fandom.com/wiki/War_of_the_Bounty_Hunters_4>) - [*Star Wars* (2020) 17](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_17>) - [*War of the Bounty Hunters* 5](<https://starwars.fandom.com/wiki/War_of_the_Bounty_Hunters_5>) - [*Star Wars* (2020) 18](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_18>) - [*Star Wars* (2020) 26](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_26>) - [*Star Wars* (2020) 36](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_36>) - [*Star Wars* (2020) 37](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_37>) - [*Dark Droids: D-Squad* 4](<https://starwars.fandom.com/wiki/Dark_Droids:_D-Squad_4>) - [*Star Wars* (2020) 44](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_44>) - [*Return of the Jedi – Lando* 1](<https://starwars.fandom.com/wiki/Return_of_the_Jedi_–_Lando_1>) - [*Hyperspace Stories* 12](<https://starwars.fandom.com/wiki/Hyperspace_Stories_12>) - [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>) - [*Shattered Empire* 1](<https://starwars.fandom.com/wiki/Shattered_Empire_1>) - [*Battle of Jakku — Insurgency Rising* 2](<https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Insurgency_Rising_2>) (In flashback(s)) - ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800)     "[Hare-Brained Heist](<https://starwars.fandom.com/wiki/Hare-Brained_Heist>)" — [*Star Wars Adventures Annual* 2019](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_Annual_2019>) - [*Battle of Jakku — Last Stand* 1](<https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Last_Stand_1>) - [*Battle of Jakku — Last Stand* 2](<https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Last_Stand_2>) - [*Battle of Jakku — Last Stand* 4](<https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Last_Stand_4>) - [*Doctor Aphra – Chaos Agent* 3](<https://starwars.fandom.com/wiki/Doctor_Aphra_–_Chaos_Agent_3>) - [*Star Wars* (2025) 1](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_1>) - [*Star Wars* (2025) 4](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_4>) - [*Star Wars* (2025) 6](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_6>) - [*Star Wars* (2025) 7](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_7>) - [*Star Wars* (2025) 8](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_8>) - [*Star Wars* (2020) 50](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_50>) (In flashback(s)) - [*Han Solo - Hunt for the Falcon* 1](<https://starwars.fandom.com/wiki/Han_Solo_-_Hunt_for_the_Falcon_1>) (In flashback(s)) - [*Han Solo - Hunt for the Falcon* 2](<https://starwars.fandom.com/wiki/Han_Solo_-_Hunt_for_the_Falcon_2>) (In flashback(s)) - [*Han Solo - Hunt for the Falcon* 4](<https://starwars.fandom.com/wiki/Han_Solo_-_Hunt_for_the_Falcon_4>) (In flashback(s)) - [*Han Solo - Hunt for the Falcon* 5](<https://starwars.fandom.com/wiki/Han_Solo_-_Hunt_for_the_Falcon_5>) (In flashback(s)) - *[Forces of Destiny: The Rey Chronicles](<https://starwars.fandom.com/wiki/Forces_of_Destiny:_The_Rey_Chronicles>)* (Indirect mention only) - [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>) - [*Star Wars: The Force Awakens* novelization](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_(novelization)>) (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_(audiobook)>)) - *[Star Wars: The Force Awakens: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_A_Junior_Novel_(audiobook)>)) - [*Star Wars: The Force Awakens* Graphic Novel Adaptation](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Graphic_Novel_Adaptation>) - [*The Force Awakens Adaptation* 2](<https://starwars.fandom.com/wiki/The_Force_Awakens_Adaptation_2>) - [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>) - *[Star Wars: The Last Jedi: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition_(audiobook)>)) - [*Allegiance* 1](<https://starwars.fandom.com/wiki/Allegiance_1>) - *[Spark of the Resistance](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance>)* (and [audiobook](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance_(audiobook)>)) - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)     *[Star Wars Galaxy of Adventures](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Adventures>)* — "[Millennium Falcon - Smugglers Run](<https://starwars.fandom.com/wiki/Millennium_Falcon_-_Smugglers_Run>)" - [*Galaxy's Edge – Echoes of the Empire* 3](<https://starwars.fandom.com/wiki/Galaxy's_Edge_–_Echoes_of_the_Empire_3>) (In flashback(s)) - [*Galaxy's Edge – Echoes of the Empire* 4](<https://starwars.fandom.com/wiki/Galaxy's_Edge_–_Echoes_of_the_Empire_4>) (In flashback(s)) - ![IDWStarWarsAdventuresLogoSmaller|84](https://static.wikia.nocookie.net/starwars/images/d/db/IDWStarWarsAdventuresLogoSmaller.png/revision/latest/scale-to-width-down/800)     "[The Battle for Horizon Base](<https://starwars.fandom.com/wiki/The_Battle_for_Horizon_Base>)" — [*Star Wars Adventures* (2017) 32](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2017)_32>) - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)     "[The Obstacle Course, Part 2](<https://starwars.fandom.com/wiki/The_Obstacle_Course,_Part_2>)" — [*Star Wars Adventures* (2020) 2](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_2>) - [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>) - *[Star Wars: The Rise of Skywalker: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_A_Junior_Novel_(audiobook)>)) - *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* |
+| --- |
+
+### Non-canon appearances
+
+- *[Roblox](<https://starwars.fandom.com/wiki/Roblox>)*
+- *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Splash Landing!](<https://starwars.fandom.com/wiki/Splash_Landing!>)" — [*LEGO Star Wars* 96](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_96>)
+
+## Sources
+
+- *[Star Wars: The Force Awakens: Incredible Cross-Sections](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_Incredible_Cross-Sections>)*
+- *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)* (First identified as AG-2G quad laser cannon, simultaneous with *[Star Wars: The Force Awakens: Incredible Cross-Sections](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_Incredible_Cross-Sections>)*)
+- [*Star Wars Helmet Collection*: First Order TIE Pilot](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_48>) Highlights of the Saga: Fire on Jakku
+- *[IncrediBuilds: Star Wars: Millennium Falcon](<https://starwars.fandom.com/wiki/IncrediBuilds:_Star_Wars:_Millennium_Falcon>)*
+- [*Star Wars: Build Your Own R2-D2* 10](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_10>) [Building the Galaxy: Visual Effects, Part 1](<https://starwars.fandom.com/wiki/Building_the_Galaxy>) (Picture only)
+- [*Star Wars: Build Your Own X-Wing* 1](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_X-Wing_1>) [Starfighter Aces: Luke Skywalker — Savior of the Rebel Alliance](<https://starwars.fandom.com/wiki/Starfighter_Aces>)
+- *[YT-1300 Millennium Falcon Owners' Workshop Manual](<https://starwars.fandom.com/wiki/YT-1300_Millennium_Falcon_Owners'_Workshop_Manual>)*
+- *[Star Wars: Millennium Falcon: A 3D Owner's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Millennium_Falcon:_A_3D_Owner's_Guide>)*
+- *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
+- *[Star Wars: The Galactic Explorer's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer's_Guide>)* (Indirect mention only)
+- *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
+- "[The Final Order and the Battle of Exegol](<https://starwars.fandom.com/wiki/The_Final_Order_and_the_Battle_of_Exegol>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (Indirect mention only)
+
+## Notes and references
+
+[^IncrediBuilds-1]: *[IncrediBuilds: Star Wars: Millennium Falcon](<https://starwars.fandom.com/wiki/IncrediBuilds:_Star_Wars:_Millennium_Falcon>)*
+[^TVD-2]: *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*
+[^Episode-IV-3]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
+[^BFII-4]: *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)*
+[^Episode-VII-5]: [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>)
+[^OWM-6]: *[YT-1300 Millennium Falcon Owners' Workshop Manual](<https://starwars.fandom.com/wiki/YT-1300_Millennium_Falcon_Owners'_Workshop_Manual>)*
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Ca%C3%B1%C3%B3n_l%C3%A1ser_cu%C3%A1druple_AG-2G)
+- [français](https://starwars.fandom.com/fr/wiki/Quadruple_canon_laser_AG-2G)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9D%E1%83%97%E1%83%AE%E1%83%9B%E1%83%90%E1%83%92%E1%83%98_%E1%83%9A%E1%83%90%E1%83%96%E1%83%94%E1%83%A0%E1%83%A3%E1%83%9A%E1%83%98_%E1%83%A5%E1%83%95%E1%83%94%E1%83%9B%E1%83%94%E1%83%AE%E1%83%98_AG-2G)
+- [日本語](https://starwars.fandom.com/ja/wiki/AG-2G%E5%9B%9B%E9%80%A3%E3%83%AC%E3%83%BC%E3%82%B6%E3%83%BC%E7%A0%B2)

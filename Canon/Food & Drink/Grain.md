@@ -1,0 +1,56 @@
+---
+title: "Grain"
+aliases:
+  - "Grain/Canon"
+source: "https://starwars.fandom.com/wiki/Grain"
+revision: 15812891
+archived: 2026-12-02
+categories:
+  - "Category - Botanical classifications"
+  - "Category - Canon articles"
+counterpart: "Grain - Legends"
+type: "Seeds"
+continuity: "Canon"
+kind: "Food & Drink"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Grain/Legends>)
+
+> [!infobox|food] Grain
+> ![Grains-FODHera|250](https://static.wikia.nocookie.net/starwars/images/0/0c/Grains-FODHera.png/revision/latest/scale-to-width-down/800)
+>
+> | | |
+> |---|---|
+> | **Food specifications** | |
+> | Type | [[Seed\|Seeds]][^RITR-1] |
+
+**Grain** were small hard, [[Seed|seeds]] harvested for consumption. In [[4 BBY]], a news broadcast claimed that [[Lothal]] grain production had exceeded ministry targets.[^RITR-1]
+
+## Appearances
+
+| - *[The High Republic: Convergence](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Convergence_(audiobook)>)) (Mentioned only) - *[The High Republic: Path of Deceit](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Deceit>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Deceit_(audiobook)>)) - *[The High Republic: Path of Vengeance](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Vengeance>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Path_of_Vengeance_(audiobook)>)) (Mentioned only) - *[The High Republic: Cataclysm](<https://starwars.fandom.com/wiki/The_High_Republic:_Cataclysm>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Cataclysm_(audiobook)>)) - "[A Closed Fist Has No Claws](<https://starwars.fandom.com/wiki/A_Closed_Fist_Has_No_Claws>)" — *[The High Republic: Tales of Light and Life](<https://starwars.fandom.com/wiki/The_High_Republic:_Tales_of_Light_and_Life>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Tales_of_Light_and_Life_(audiobook)>)) (In flashback(s)) - *[The High Republic: Light of the Jedi](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi_(audiobook)>)) - *[The High Republic: A Test of Courage](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Test_of_Courage>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Test_of_Courage_(audiobook)>)) (Mentioned only) - [*The High Republic* (2021) 2](<https://starwars.fandom.com/wiki/The_High_Republic_(2021)_2>) - [*The High Republic* (2021) 3](<https://starwars.fandom.com/wiki/The_High_Republic_(2021)_3>) - [*The High Republic* (2021) 5](<https://starwars.fandom.com/wiki/The_High_Republic_(2021)_5>) - [*The High Republic Adventures* (2021) 11](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_11>) (Mentioned only) - *[The High Republic: The Eye of Darkness](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Eye_of_Darkness>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Eye_of_Darkness_(audiobook)>)) - *[The High Republic: Temptation of the Force](<https://starwars.fandom.com/wiki/The_High_Republic:_Temptation_of_the_Force>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Temptation_of_the_Force_(audiobook)>)) (Mentioned only) - *[The High Republic: Tears of the Nameless](<https://starwars.fandom.com/wiki/The_High_Republic:_Tears_of_the_Nameless>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Tears_of_the_Nameless_(audiobook)>)) (Mentioned only) - *[The High Republic: Beware the Nameless](<https://starwars.fandom.com/wiki/The_High_Republic:_Beware_the_Nameless>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Beware_the_Nameless_(audiobook)>)) - *[The High Republic: Trials of the Jedi](<https://starwars.fandom.com/wiki/The_High_Republic:_Trials_of_the_Jedi>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Trials_of_the_Jedi_(audiobook)>)) (Mentioned only) - [*The High Republic – Fear of the Jedi* 5](<https://starwars.fandom.com/wiki/The_High_Republic_–_Fear_of_the_Jedi_5>) - *[The High Republic: A Valiant Vow](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Valiant_Vow>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_A_Valiant_Vow_(audiobook)>)) - *[The Acolyte: Wayseeker](<https://starwars.fandom.com/wiki/The_Acolyte:_Wayseeker>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Acolyte:_Wayseeker_(audiobook)>)) - *[The Acolyte: The Crystal Crown](<https://starwars.fandom.com/wiki/The_Acolyte:_The_Crystal_Crown>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Acolyte:_The_Crystal_Crown_(audiobook)>)) - *[Queen's Peril](<https://starwars.fandom.com/wiki/Queen's_Peril>)* (and [audiobook](<https://starwars.fandom.com/wiki/Queen's_Peril_(audiobook)>)) (Mentioned only) - *[Queen's Hope](<https://starwars.fandom.com/wiki/Queen's_Hope>)* (and [audiobook](<https://starwars.fandom.com/wiki/Queen's_Hope_(audiobook)>)) (Mentioned only) - "[Dark Vengeance](<https://starwars.fandom.com/wiki/Dark_Vengeance>)" — *[The Clone Wars: Stories of Light and Dark](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Stories_of_Light_and_Dark_(audiobook)>)) (Mentioned only) - *[Thrawn Ascendancy: Chaos Rising](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising_(audiobook)>)) (Mentioned only) - *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear_(audiobook)>)) (Mentioned only) - *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good_(audiobook)>)) (Mentioned only) - [*Thrawn*](<https://starwars.fandom.com/wiki/Thrawn_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_(audiobook)>)) - [*Thrawn* 4](<https://starwars.fandom.com/wiki/Thrawn_4>) - [*Thrawn* 6](<https://starwars.fandom.com/wiki/Thrawn_6>) (Mentioned only) - *[Reign of the Empire: Edge of the Abyss](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_Edge_of_the_Abyss>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_Edge_of_the_Abyss_(audiobook)>)) - *[Servants of the Empire: Rebel in the Ranks](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Rebel_in_the_Ranks>)* (Mentioned only) - *[Forces of Destiny—Hera](<https://starwars.fandom.com/wiki/Forces_of_Destiny—Hera>)* - *[Servants of the Empire: Imperial Justice](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Imperial_Justice>)* (First appearance) - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)     *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[One Year Later](<https://starwars.fandom.com/wiki/One_Year_Later>)" - *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)* (and [audiobook](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan_(audiobook)>)) (Mentioned only) - *[Battlefront II: Inferno Squad](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad>)* (and [audiobook](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad_(audiobook)>)) (Mentioned only) - *[Battlefront: Twilight Company](<https://starwars.fandom.com/wiki/Battlefront:_Twilight_Company>)* (and [audiobook](<https://starwars.fandom.com/wiki/Battlefront:_Twilight_Company_(audiobook)>)) - *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (Mentioned only) - *[Victory's Price: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel_(audiobook)>)) (Mentioned only) - *[Aftermath: Empire's End](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End>)* (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End_(audiobook)>)) (Mentioned only) - [*Doctor Aphra – Chaos Agent* 5](<https://starwars.fandom.com/wiki/Doctor_Aphra_–_Chaos_Agent_5>) - *[Eyes Like Stars](<https://starwars.fandom.com/wiki/Eyes_Like_Stars>)* (and [audiobook](<https://starwars.fandom.com/wiki/Eyes_Like_Stars_(audiobook)>)) - [*Phasma*](<https://starwars.fandom.com/wiki/Phasma_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Phasma_(audiobook)>)) (Mentioned only) - *[Galaxy's Edge: Black Spire](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_Black_Spire>)* (and [audiobook](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_Black_Spire_(audiobook)>)) - "[The Wine in Dreams](<https://starwars.fandom.com/wiki/The_Wine_in_Dreams>)" — *[Canto Bight](<https://starwars.fandom.com/wiki/Canto_Bight_(novella_collection)>)* (and [audiobook](<https://starwars.fandom.com/wiki/Canto_Bight_(audiobook)>)) (Mentioned only) - *[Galaxy's Edge: A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)* (and [audiobook](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate_(audiobook)>)) - "[The Black Spire](<https://starwars.fandom.com/wiki/The_Black_Spire>)" — *[Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>)* (and [audiobook](<https://starwars.fandom.com/wiki/Myths_&_Fables_(audiobook)>)) (Mentioned only) (In flashback(s)) - *[The Last Order](<https://starwars.fandom.com/wiki/The_Last_Order>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Last_Order_(audiobook)>)) (In flashback(s)) |
+| --- |
+
+## Sources
+
+- *[Star Wars Rebels: Head to Head](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Head_to_Head>)* (First mentioned)
+- *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)*
+- *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
+- [First *Andor A Star Wars Story* Teaser Trailer and Poster Revealed](https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250306002550/https://www.starwars.com/news/andor-season-2-teaser-trailer-key-art-reveal))
+
+## Notes and references
+
+[^RITR-1]: *[Servants of the Empire: Rebel in the Ranks](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Rebel_in_the_Ranks>)*
+
+## External links
+
+- [Grain](https://en.wikipedia.org/wiki/Grain) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
+
+In other languages
+
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AA%E1%83%95%E1%83%9A%E1%83%94%E1%83%A3%E1%83%9A%E1%83%98)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E7%A9%80%E7%89%A9)
+
+- Related categories:
+- Grains

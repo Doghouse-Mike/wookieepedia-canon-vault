@@ -1,0 +1,42 @@
+---
+title: "SuperNova II power core"
+source: "https://starwars.fandom.com/wiki/SuperNova_II_power_core"
+revision: 15054528
+archived: 2026-12-03
+categories:
+  - "Category - Canon articles"
+  - "Category - Quadex products"
+  - "Category - Reactors and power generators"
+type: "Power core"
+manufacturer:
+  - "[[Quadex]]"
+purpose:
+  - "Power the YV-666 light freighter"
+continuity: "Canon"
+kind: "Technology"
+tags:
+  - fandom/starwars
+---
+> [!infobox|device] SuperNova II power core
+> | | |
+> |---|---|
+> | **Production information** | |
+> | Manufacturer | [[Quadex]][^NoDisintegrations-1] |
+> | Type | [[Power core]][^NoDisintegrations-1] |
+> | **Usage and history** | |
+> | Purpose | Power the [[YV-666 light freighter]][^NoDisintegrations-1] |
+
+The **SuperNova II power core** was a model of [[Power core|power core]], a device used to power [[Starship|starships]], manufactured by [[Quadex]]. It was used to power the [[YV-666 light freighter]], and was located inside of its reinforced fantail.[^NoDisintegrations-1]
+
+## Behind the scenes
+
+The SuperNova II power core was first mentioned in [*No Disintegrations*](<https://starwars.fandom.com/wiki/No_Disintegrations_(Fantasy_Flight_Games)>),[^NoDisintegrations-1] a [2017](<https://starwars.fandom.com/wiki/2017>) supplement for the *[Star Wars: Edge of the Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Edge_of_the_Empire>)* [roleplaying game](<https://starwars.fandom.com/wiki/Roleplaying_game>) published by [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>).[^A-Fistful-of-Credits-2]
+
+## Sources
+
+- [*No Disintegrations*](<https://starwars.fandom.com/wiki/No_Disintegrations_(Fantasy_Flight_Games)>) (First mentioned)
+
+## Notes and references
+
+[^NoDisintegrations-1]: [*No Disintegrations*](<https://starwars.fandom.com/wiki/No_Disintegrations_(Fantasy_Flight_Games)>)
+[^A-Fistful-of-Credits-2]: [A Fistful of Credits](https://web.archive.org/web/20180828203010/https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) on [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>)' [official website](https://www.fantasyflightgames.com)  ([original link](https://www.fantasyflightgames.com/en/news/2017/2/2/a-fistful-of-credits) is obsolete)

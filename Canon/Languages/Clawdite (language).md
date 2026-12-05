@@ -1,0 +1,57 @@
+---
+title: "Clawdite (language)"
+source: "https://starwars.fandom.com/wiki/Clawdite_(language)"
+revision: 15830184
+archived: 2026-12-02
+categories:
+  - "Category - Canon articles"
+  - "Category - Languages"
+counterpart: "Clawdite (language) - Legends"
+continuity: "Canon"
+kind: "Languages"
+tags:
+  - fandom/starwars
+---
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Clawdite_(language)/Legends>)
+
+> [!infobox|language] Clawdite
+> | | |
+> |---|---|
+> | **Linguistic information** | |
+> | Users | [[Zam Wesell]][^YouTube-1] |
+> | Locations | [[Coruscant]][^YouTube-1] |
+
+> "*It was a bounty hunter called... Wee shahnit... sleemo.*"
+>
+> ―Zam Wesell's final words, containing Clawdite
+>
+
+**Clawdite** was a [[Language|language]] spoken by the [[Clawdite]] [[Bounty hunter|bounty hunter]] [[Zam Wesell]]. After [[Gender|her]] second attempt to [[Plot to assassinate Senator Amidala|assassinate]] [[Naboo]] [[Senator]] [[Padmé Amidala Naberrie|Padmé Amidala]] failed, Wesell was struck in the neck by a [[Mk I Saberdart]] before she was able to reveal the name of her co-conspirator, [[Jango Fett]], to her [[Jedi]] captors. As she lay [[Death|dying]], she [[Changeling|reverted]] to her natural form and shifted to speaking Clawdite[^YouTube-1] before she gave a final [[Sleemo|insult]] in [[Huttese]].[^aotc-2]
+
+## Behind the scenes
+
+The Clawdite language first appeared in the [2002](<https://starwars.fandom.com/wiki/2002>) [prequel trilogy](<https://starwars.fandom.com/wiki/Prequel_trilogy>) film [*Star Wars* Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>),[^aotc-2] but wasn't named in the [Canon](<https://starwars.fandom.com/wiki/Canon>) *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* continuity until the [2019](<https://starwars.fandom.com/wiki/2019>) *Star Wars* Kids [YouTube](https://en.wikipedia.org/wiki/YouTube) video "Every Language in *Star Wars*".[^YouTube-1] The name originates from the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it was first used in the [2003](<https://starwars.fandom.com/wiki/2003>) *[Star Wars Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars_Roleplaying_Game>)* supplement *[Ultimate Alien Anthology](<https://starwars.fandom.com/wiki/Ultimate_Alien_Anthology>)*, though Wesell's dialogue in *Attack of the Clones* was never labeled as Clawdite in Legends.[^UAA-3]
+
+According to sound designer [Ben Burtt](<https://starwars.fandom.com/wiki/Ben_Burtt>) the word used by Wesell as she died was "Murishani",[^Hidalgo-Tweet-Murishani-4] which in both Legends[^phrase-book-5] and Canon is [[Huttese]] for "bounty hunter." However, [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [*Star Wars Helmet Collection* 39](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_39>)[^Helmet-Collection-39-6] transcribes the same phrase as "Wee shahnit," which remains untranslated if considered Clawdite rather than Huttese.[^YouTube-1]
+
+## Appearances
+
+- [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>) (First appearance)
+
+## Sources
+
+- *[Star Wars By the Numbers](<https://starwars.fandom.com/wiki/Star_Wars_By_the_Numbers>)*: [Every Language in Star Wars Movies](https://web.archive.org/web/20220120200827/https://www.youtube.com/watch?v=CZp8Civk2co) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=CZp8Civk2co) is obsolete) (First identified as Clawdite)
+
+## Notes and references
+
+[^YouTube-1]: *[Star Wars By the Numbers](<https://starwars.fandom.com/wiki/Star_Wars_By_the_Numbers>)*: [Every Language in Star Wars Movies](https://web.archive.org/web/20220120200827/https://www.youtube.com/watch?v=CZp8Civk2co) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=CZp8Civk2co) is obsolete)
+[^aotc-2]: [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>)
+[^UAA-3]: *[Ultimate Alien Anthology](<https://starwars.fandom.com/wiki/Ultimate_Alien_Anthology>)*
+[^Hidalgo-Tweet-Murishani-4]: [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>) ([@pablohidalgo](https://twitter.com/pablohidalgo)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://archive.li/e4oSL)): "It's murishani. That's how Ben Burtt spells it. Couldn't tell you where the subtitles got it. Figure it's a transliteration."  ([original link](https://twitter.com/pablohidalgo/status/735307566838743040) is obsolete)
+[^phrase-book-5]: [*Galactic Phrase Book & Travel Guide*](<https://starwars.fandom.com/wiki/Galactic_Phrase_Book_&_Travel_Guide_(real-life_book)>)
+[^Helmet-Collection-39-6]: [*Star Wars Helmet Collection*: Zam Wesell](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_39>) Helmets: Zam Wesell
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Clawdite_(langage%29)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%AD%E3%83%BC%E3%83%80%E3%82%A4%E3%83%88%E8%AA%9E)
