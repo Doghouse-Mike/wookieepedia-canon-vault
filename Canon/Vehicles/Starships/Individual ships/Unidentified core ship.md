@@ -1,8 +1,8 @@
 ---
 title: "Unidentified core ship"
 source: "https://starwars.fandom.com/wiki/Unidentified_core_ship"
-revision: 15882576
-archived: 2026-12-03
+revision: 15905162
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Core ships"
@@ -87,8 +87,7 @@ A converted **core ship** served as the command center for the [[Confederacy of 
 
 ## Sources
 
-
-   [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
+- [Utapau](https://web.archive.org/web/20131023082947/http://starwars.com/explore/encyclopedia/locations/utapau) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/utapau) is defunct)
 
 - [*Star Wars Helmet Collection*: General Grievous](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_8>)
 
@@ -112,3 +111,7 @@ A converted **core ship** served as the command center for the [[Confederacy of 
 [^Western-Reaches-4]: [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>) places [[Utapau]], and therefore the [[Core ship|core ship]], in the area of space *[Star Wars: The Galactic Explorer's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer's_Guide>)* identifies as the [[Western Reaches]].
 [^The-Force-Awakens-Beginner-Game-5]: [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>)
 [^Build-R2-40-6]: [*Star Wars: Build Your Own R2-D2* 40](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_40>) [Droid Directory: Octuptarra Combat Tri-Droids](<https://starwars.fandom.com/wiki/Droid_Directory>)
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Nave_n%C3%BAcleo_no_identificada)

@@ -1,8 +1,8 @@
 ---
 title: "Selenium"
 source: "https://starwars.fandom.com/wiki/Selenium"
-revision: 15818781
-archived: 2026-12-03
+revision: 15895826
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Substances"
@@ -32,6 +32,8 @@ tags:
 ## Sources
 
 - *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*
+- [*Star Wars: Build the Millennium Falcon* 94](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_94>) [Secrets of Spaceflight: Astromechs — BB-8](<https://starwars.fandom.com/wiki/Secrets_of_Spaceflight>)
+- [*Star Wars: Build Your Own R2-D2* 58](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_58>) [Droid Directory: BB-8 Astromech, Part 1](<https://starwars.fandom.com/wiki/Droid_Directory>)
 - *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
 - *[Star Wars: List It!](<https://starwars.fandom.com/wiki/Star_Wars:_List_It!>)*: [10 Helpful Droids](https://web.archive.org/web/20210409190533/https://www.youtube.com/watch?v=kxt1Nohn5wo) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=kxt1Nohn5wo) is obsolete)
 

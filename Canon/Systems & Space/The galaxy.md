@@ -175,7 +175,7 @@ To navigate the unimaginably large distances between star systems, spacecraft ut
 
 In ancient times, beings from a [[Far galaxy|far galaxy]] built a [[Seatos reflex point|reflex point]] on the planet [[Seatos]] which [[Pathway to Peridea|pointed the way]] to an extragalactic location known to [[Peridea]]. While some such as former [[Jedi Knight]] [[Baylan Skoll]] regarded Peridea as a fairytale, [[Nightsisters|Nightsister]] survivor Lady [[Morgan Elsbeth]] regarded Peridea as a real place that was the ancient homeworld of her ancestors.[^Ahsoka-2-39] A [[Arcana Star Map|star map]] pointing the way to the far galaxy was also stored inside a [[Nightsisters' Temple|Nightsister stronghold]] on [[Arcana]].[^Ahsoka-1-40]
 
-The [[Old Republic-era]][^Official-Guide-41] began with the formation of the early Republic[^TSWB-13][^Old-Galactic-Republic-42] around [[25,000 BBY]].[^25-000-BBY-Date-Note-43] The Republic was founded by the [[Core Founder|Core Founders]], a group of twenty-two Core Worlds which included the planet [[Alderaan]].[^Rising-Storm-44]
+The Old Republic-era[^Official-Guide-41] began with the formation of the early Republic[^TSWB-13][^Old-Galactic-Republic-42] around [[25,000 BBY]].[^25-000-BBY-Date-Note-43] The Republic was founded by the [[Core Founder|Core Founders]], a group of twenty-two Core Worlds which included the planet [[Alderaan]].[^Rising-Storm-44]
 
 ![The Jedi Order was founded by the Prime Jedi thousands of years before the Battle of Yavin.|220](https://static.wikia.nocookie.net/starwars/images/3/3e/Prime_Jedi.png/revision/latest/scale-to-width-down/800)
 

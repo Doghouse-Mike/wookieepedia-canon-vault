@@ -1,8 +1,8 @@
 ---
 title: "Rekelos"
 source: "https://starwars.fandom.com/wiki/Rekelos"
-revision: 15529319
-archived: 2026-12-02
+revision: 15905567
+archived: 2026-12-21
 categories:
   - "Category - Arc d'Stot sector locations"
   - "Category - Astronomical objects in the Expansion Region"
@@ -50,13 +50,14 @@ tags:
 > ―Jaxxon T. Tumperakki, on his [[Droid|droid]], [[ML-08]]
 >
 
-**Rekelos** was a terrestrial astronomical object.[^Rabbit-Hunt-5] During the [[High Republic Era]], the [[Jedi]] [[Padawan]] [[Bell Zettifar]] witnessed the results of a swarm of [[Nihil]] [[Scav droid|scav droids]] on Rekelos.[^The-Rising-Storm-6] By the [[Imperial Era|time]] of the [[Galactic Empire]], a large [[City|city]] was present on Rekelos. In a cantina on Rekelos, the [[Smuggler|smuggler]] [[Jaxxon T. Tumperakki]] was confronted by the gangster [[Scram]] and the [[Scram Gang]] before being pursued by the [[Bounty hunter|bounty hunter]] [[Dengar]]. As he tried to escape, Tumperakki was found by [[Alliance to Restore the Republic|Rebel Alliance]] members [[Luke Skywalker]], [[Han Solo]], and [[Chewbacca]].[^Rabbit-Hunt-5]
+**Rekelos** was a terrestrial astronomical object.[^Rabbit-Hunt-5] During the [[High Republic Era]], the [[Jedi]] [[Padawan]] [[Bell Zettifar]] witnessed the results of a swarm of [[Nihil]] [[Scav droid|scav droids]] on Rekelos.[^The-Rising-Storm-6] By the [[Imperial Era|time]] of the [[Galactic Empire]], a large [[City|city]] was present on Rekelos. In a [[Cantina (2)|cantina]] on Rekelos, the [[Smuggler|smuggler]] [[Jaxxon T. Tumperakki]] was confronted by the gangster [[Scram]] and the [[Scram Gang]] before being pursued by the [[Bounty hunter|bounty hunter]] [[Dengar]]. As he tried to escape, Tumperakki was found by [[Alliance to Restore the Republic|Rebel Alliance]] members [[Luke Skywalker]], [[Han Solo]], and [[Chewbacca]].[^Rabbit-Hunt-5]
 
 ## Appearances
 
 - *[The High Republic: The Rising Storm](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm_(audiobook)>)) (Mentioned only)
 - *[The High Republic: Escape from Valo](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Escape_from_Valo_(audiobook)>)) (Mentioned only)
 - *[The High Republic Adventures: Crash Landing](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures:_Crash_Landing>)*
+- *[Smugglers and Scoundrels: The Race for Jabba's Bounty](<https://starwars.fandom.com/wiki/Smugglers_and_Scoundrels:_The_Race_for_Jabba's_Bounty>)*
 - ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800)
 
    "[Rabbit Hunt](<https://starwars.fandom.com/wiki/Rabbit_Hunt>)" — [*Star Wars Adventures Annual* 2020](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_Annual_2020>) (First appearance)

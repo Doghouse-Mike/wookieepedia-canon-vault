@@ -34,9 +34,9 @@ tags:
 ## Notes and references
 
 [^HC4-1]: [*Star Wars Helmet Collection*: Luke Skywalker (X-Wing Pilot)](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_4>) Databank A-Z: B1 Battle Droid–Bantha
-[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-2]: [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on De Agostini's [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 [^CompleteNew-3]: [*Star Wars: Complete Vehicles* (2018)](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles_(2018)>)
 
 ## External links
 
-- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+- [Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on De Agostini's [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))

@@ -1,8 +1,8 @@
 ---
 title: "Nativum system"
 source: "https://starwars.fandom.com/wiki/Nativum_system"
-revision: 15686053
-archived: 2026-12-02
+revision: 15906149
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Halla sector locations"
@@ -36,7 +36,7 @@ The **Nativum system** was a [[Star system|star system]] in the [[Halla sector]]
 
 ## Behind the scenes
 
-In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Nativum system was first mentioned in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published with the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), 2025. Both were written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-4] The [system](<https://starwars.fandom.com/wiki/Nativum_system/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it was first mentioned in the [2009](<https://starwars.fandom.com/wiki/2009>) reference book *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)*, which was written by [Daniel Wallace](<https://starwars.fandom.com/wiki/Daniel_Wallace>) and Fry.[^TEA-5]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Nativum system was mentioned in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published with the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), 2025. Both were written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-4] The [system](<https://starwars.fandom.com/wiki/Nativum_system/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it was first mentioned in the [2009](<https://starwars.fandom.com/wiki/2009>) reference book *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)*, which was written by [Daniel Wallace](<https://starwars.fandom.com/wiki/Daniel_Wallace>) and Fry.[^TEA-5]
 
 ## Sources
 

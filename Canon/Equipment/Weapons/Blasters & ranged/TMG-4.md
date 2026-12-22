@@ -13,7 +13,7 @@ counterpart: "Trandoshan blaster - Legends"
 affiliation:
   - "[[Garnac's hunting guild]]"
   - "[[Ohnaka Gang]]"
-  - "Millegi's gang"
+  - "[[Millegi's gang]]"
   - "[[Trandoshan-Imperial convoy]]"
   - "[[Nico Deemis' syndicate]]"
 type: "Blaster"
@@ -33,7 +33,7 @@ tags:
 > | **Production information** | |
 > | Type | [[Blaster]][^PL-1] |
 > | **Usage and history** | |
-> | Affiliation | • [[Garnac's hunting guild]][^PL-1]<br>• [[Ohnaka Gang]][^Revival-2]<br>• Millegi's gang[^Faster-3]<br>• [[Trandoshan-Imperial convoy]][^Tribe-4]<br>• [[Nico Deemis' syndicate]][^Dark-Revenge-5] |
+> | Affiliation | • [[Garnac's hunting guild]][^PL-1]<br>• [[Ohnaka Gang]][^Revival-2]<br>• [[Millegi's gang]][^Faster-3]<br>• [[Trandoshan-Imperial convoy]][^Tribe-4]<br>• [[Nico Deemis' syndicate]][^Dark-Revenge-5] |
 
 The **TMG-4** was a model of [[Blaster rifle|blaster rifle]] that was used by several [[Trandoshan|Trandoshans]] throughout [[The galaxy|the galaxy]] as well as other individuals.
 

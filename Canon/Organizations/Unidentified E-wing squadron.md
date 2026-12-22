@@ -1,8 +1,8 @@
 ---
 title: "Unidentified E-wing squadron"
 source: "https://starwars.fandom.com/wiki/Unidentified_E-wing_squadron"
-revision: 15722742
-archived: 2026-12-03
+revision: 15888878
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - New Republic starfighter squadrons"
@@ -26,7 +26,7 @@ tags:
 > | Commanding officer(s) | [[Governor]] [[Ryder Azadi]][^Encyclopedia-1] |
 > | Staff officer(s) | • [[Captain]] [[Porter (New Republic)\|Porter]][^Part-One-3]<br>• [[Lieutenant]] [[Callahan]][^Part-One-3] |
 > | Vehicles | [[E-wing starfighter\|E-wing starfighters]][^Star-Pilots-2] |
-> | Headquarters | [[Capital City]], [[Lothal]][^Encyclopedia-1] |
+> | Headquarters | [[Lothal base]], [[Lothal]][^Star-Pilots-2] |
 > | **Other information** | |
 > | Affiliation | • [[New Republic]][^Star-Pilots-2]<br>• [[New Republic Defense Fleet Starfighter Corps]][^Star-Pilots-2] |
 
@@ -70,11 +70,11 @@ Porter nodded to Wren in respect of her skill in evading Callahan's roadblock.
 
 However, as Wren continued speeding toward her, Callahan grew increasingly panicked. Eventually, she abandoned her E-wing’s [[Cockpit|cockpit]], and Wren slipped past by ducking underneath the starfighter, causing Callahan’s [[Astromech droid|astromech droid]], [[KE4-N4]], to malfunction in fear. Wren then continued speeding toward the [[LothalNet comm tower E-272]]. Porter acknowledged her determination with a nod from his [[Cockpit|cockpit]] before allowing her to proceed.[^Part-One-3]
 
-At some point, the squadron adopted a baby [[Loth-cat]], which they named [[Smydge]], and kept him at their base for [[Standard year|years]]. Smydge developed a reputation for begging for food, which he demonstrated to [[Wedge Antilles]] on one occasion.[^Star-Pilots-2]
+At some point, the squadron adopted a baby [[Loth-cat]], which they named [[Smydge]], and kept him at their [[Lothal base|base]] for [[Standard year|years]]. Smydge developed a reputation for begging for food, which he demonstrated to [[Wedge Antilles]] on one occasion.[^Star-Pilots-2]
 
 ## Behind the scenes
 
-A squadron of E-wings on Lothal appeared in the [2023](<https://starwars.fandom.com/wiki/2023>) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* television series episode "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)."[^Ahsoka-P1-5] According to the [2024](<https://starwars.fandom.com/wiki/2024>)[^DK-US-6] reference book *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*, there was only one E-wing squadron stationed on Lothal.[^Encyclopedia-1] The E-wing squadron on Lothal was mentioned in the [2026](<https://starwars.fandom.com/wiki/2026>) reference book *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*, which was written by Dr. [Chris Kempshall](<https://starwars.fandom.com/wiki/Chris_Kempshall>).[^Star-Pilots-2]
+The squadron of E-wings on Lothal appeared in the [2023](<https://starwars.fandom.com/wiki/2023>) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* television series episode "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)."[^Ahsoka-P1-5]
 
 ## Appearances
 
@@ -93,8 +93,7 @@ A squadron of E-wings on Lothal appeared in the [2023](<https://starwars.fandom.
 ## Notes and references
 
 [^Encyclopedia-1]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
-[^Star-Pilots-2]: [Star Wars Star Pilots](https://www.amazon.co.uk/Star-Wars-Pilots-Chris-Kempshall/dp/0241785162) on [Amazon.co.uk](https://en.wikipedia.org/wiki/Amazon_(company%29) ([backup link](https://web.archive.org/web/20260630192421/https://www.amazon.co.uk/Star-Wars-Pilots-Chris-Kempshall/dp/0241785162))
+[^Star-Pilots-2]: *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
 [^Part-One-3]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)"
 [^Date-4]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) places the events of "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[9 ABY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. The preceding episodes also take place after the events of *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Therefore, the events of "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)" must take place in 9 ABY.
 [^Ahsoka-P1-5]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)"
-[^DK-US-6]: [Star Wars Encyclopedia](https://www.dk.com/us/book/9780744098846-star-wars-encyclopedia) on [Dorling Kindersley](<https://starwars.fandom.com/wiki/Dorling_Kindersley>)'s [official United States website](https://www.dk.com/en-us) ([backup link](https://web.archive.org/web/20240820044429/https://www.dk.com/us/book/9780744098846-star-wars-encyclopedia))

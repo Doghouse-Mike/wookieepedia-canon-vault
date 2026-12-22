@@ -13,7 +13,7 @@ class:
 affiliation:
   - "[[Rokana Raiders]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 product_line:
   - "[[R-series]]"
 continuity: "Canon"
@@ -26,7 +26,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Product line | [[R-series]][^Outlaws-1] |
-> | Model | [[R4 astromech droid]][^Outlaws-1] |
+> | Model | R4 astromech droid[^Outlaws-1] |
 > | Class | [[Astromech droid]][^Outlaws-1] |
 > | **Technical specifications** | |
 > | Pronouns | She/her[^Outlaws-1] |
@@ -39,7 +39,7 @@ tags:
 > ―Two Rokana Raiders
 >
 
-**R4** was an [[R4 astromech droid|R4 series astromech]] **droid** who worked with the [[Rokana Raiders]] [[Pirate|pirate]] group at their [[Khepi Tomb|base]] in the [[Sayma Nebula]][^Outlaws-1] in [[3 ABY]].[^OutlawsDate-2] Later that [[Standard year|year]], R4 tried to leave the base on her own by taking an a empty [[Starship|starship]]. A member of the later talked to a comrade about R4's behavior who insisted that the ionization of the [[Nebula|nebula]] must be effecting the raider's droids.[^Outlaws-1]
+**R4** was an R4 series astromech **droid** who worked with the [[Rokana Raiders]] [[Pirate|pirate]] group at their [[Khepi Tomb|base]] in the [[Sayma Nebula]][^Outlaws-1] in [[3 ABY]].[^OutlawsDate-2] Later that [[Standard year|year]], R4 tried to leave the base on her own by taking an a empty [[Starship|starship]]. A member of the later talked to a comrade about R4's behavior who insisted that the ionization of the [[Nebula|nebula]] must be effecting the raider's droids.[^Outlaws-1]
 
 ## Behind the scenes
 

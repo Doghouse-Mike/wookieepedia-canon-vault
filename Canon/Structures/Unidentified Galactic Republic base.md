@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Galactic Republic base"
 source: "https://starwars.fandom.com/wiki/Unidentified_Galactic_Republic_base"
-revision: 15884817
-archived: 2026-12-03
+revision: 15887297
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems locations"
@@ -38,4 +38,4 @@ The Republic base was mentioned in the [2026](<https://starwars.fandom.com/wiki/
 
 [^SWZC-1]: *[Star Wars Zero Company](<https://starwars.fandom.com/wiki/Star_Wars_Zero_Company>)*
 [^CompEncyc-2]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
-[^ZeroCompanyDate-3]: As established here, the [[Clone Wars]] era events of *[Star Wars Zero Company](<https://starwars.fandom.com/wiki/Star_Wars_Zero_Company>)* occur in [[19 BBY]]. Therefore, the capture of the Republic base on [[Mapuzo]] must have occurred before or during that [[Standard year|year]].
+[^ZeroCompanyDate-3]: As established here, the [[Clone Wars]] era events of *[Star Wars Zero Company](<https://starwars.fandom.com/wiki/Star_Wars_Zero_Company>)* occur in [[19 BBY]]. Therefore, the capture of the Republic base on [[Mapuzo]] must have occurred by that [[Standard year|year]].

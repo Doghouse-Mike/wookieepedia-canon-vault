@@ -124,7 +124,7 @@ According to *The Rise of Skywalker: The Visual Dictionary*, Enric Pryde was pos
 [^CE-4-15]: [*Crimson Empire* 4](<https://starwars.fandom.com/wiki/Crimson_Empire_4>)
 [^Marvel-16]: [Star Wars: Crimson Empire (1997) #4](https://www.marvel.com/comics/issue/54042/star_wars_crimson_empire_1997_4) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20201213110318/https://www.marvel.com/comics/issue/54042/star_wars_crimson_empire_1997_4))
 [^Posting-Date-17]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)* dates [[Enric Pryde]]'s posting to the *Steadfast* to forty [[Standard year|years]] prior to the [[Hosnian Cataclysm]]. As *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the latter event to [[34 ABY]], Pryde's posting to the [[Starship|ship]] must have occurred in [[6 BBY]].
-[^De-Agostini-18]: [Enciclopedia Star Wars](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-18]: [Enciclopedia Star Wars](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on De Agostini's [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 
 In other languages
 

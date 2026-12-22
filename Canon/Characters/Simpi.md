@@ -117,7 +117,7 @@ Simpi was named in the official backstory elements for Dok-Ondar's Den of Antiqu
 ## Sources
 
 - [Creatures, Droids, and Aliens: Meet the Fantastical Figures of *Star Wars*: Galaxy's Edge](https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20190716012535/https://d23.com/creatures-droids-and-aliens-meet-the-fantastical-figures-of-star-wars-galaxys-edge))
-- *[[Black Spire Trivia]]*
+- *[Black Spire Trivia](<https://starwars.fandom.com/wiki/Black_Spire_Trivia>)*
 - [Hidden Details Inside Dok-Ondar's that Every Fan Should Find | Star Wars: Galaxy's Edge](https://www.youtube.com/watch?v=YkkAeTG89Xo) on the official [Disney D23](https://en.wikipedia.org/wiki/D23_(Disney%29) [YouTube channel](https://www.youtube.com/@DisneyD23) ([backup link](https://web.archive.org/web/20200814210212/https://www.youtube.com/watch?v=YkkAeTG89Xo))
 - ![DPB-Logo|116](https://static.wikia.nocookie.net/starwars/images/e/e4/DPB-Logo.svg/revision/latest)
 

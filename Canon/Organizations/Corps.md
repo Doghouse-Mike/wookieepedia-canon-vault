@@ -17,7 +17,7 @@ tags:
 
 ![, , and another of the .|300](https://static.wikia.nocookie.net/starwars/images/1/1c/StassAllieDeath.jpg/revision/latest/scale-to-width-down/800)
 
-[[Jedi General]] [[Stass Allie]], [[Clone Commander]] [[Neyo]], and another [[Unidentified clone lieutenant|clone trooper]] of the [[91st Mobile Reconnaissance Corps]].
+[[Jedi General]] [[Stass Allie]], [[Clone Commander]] [[Neyo]], and another clone trooper of the [[91st Mobile Reconnaissance Corps]].
 
 A **corps** was a large military formation used by various factions throughout [[Timeline of galactic history|galactic history]]. The term could also be used for administrative branches and services, such as an [[Officer corps|officer corps]], [[Diplomat|diplomatic]] corps, or [[Engineer|engineering]] corps. Operational corps included [[Grand Army of the Republic]] units such as the [[41st Elite Corps]] and the [[327th Star Corps]].
 

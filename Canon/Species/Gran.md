@@ -1,8 +1,8 @@
 ---
 title: "Gran"
 source: "https://starwars.fandom.com/wiki/Gran"
-revision: 15881417
-archived: 2026-12-02
+revision: 15906568
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Expansion Region sentient species"
@@ -74,7 +74,7 @@ Kinyen was represented by the Gran in the [[Galactic Senate|Republic Senate]], w
 
 ## History
 
-During the [[Old Republic-era]], the Gran embarked on an expansion effort, during which Gran colonists [[Colonization of Malastare|arrived on and began the colonization of]] the planet Malastare. There, they met great resistance from the native Dugs in the fierce Dug-Gran conflict. In the end, the Gran faction held greater sway with the Galactic Republic and took effective control of Malastare under the [[Gran Protectorate Act]].[^Special-Mods-12]
+During the [[Age of the Old Republic|Old Republic-era]], the Gran embarked on an expansion effort, during which Gran colonists [[Colonization of Malastare|arrived on and began the colonization of]] the planet Malastare. There, they met great resistance from the native Dugs in the fierce Dug-Gran conflict. In the end, the Gran faction held greater sway with the Galactic Republic and took effective control of Malastare under the [[Gran Protectorate Act]].[^Special-Mods-12]
 
 ## Gran in the galaxy
 
@@ -86,7 +86,7 @@ A Gran Jedi Knight
 
 At least one Gran was known to have served as a [[Jedi Knight]].[^KAOPITMR-20][^CovertJediKnight-22] Several Gran held notable positions within the political sphere of the Galactic Republic, including Malastare politician [[Ainlee Teem]], Malastare's senator [[Aks Moe]], who served until his assassination,[^KAOPITMR-20] and [[Ask Aak]], who succeeded Moe.[^KAOPITMR-20][^Ask-Aak-17] During 32 BBY,[^Timelines-23] when a [[Invasion of Naboo|crisis on Naboo]] was brought to the senate's attention, Moe agreed with the accused [[Trade Federation]] representative [[Lott Dod]] that a survey should be conducted in order to validate the [[Naboo]] [[Queen|queen]]'s claims. When the queen instead led the Senate into a [[Vote of No Confidence]] against [[Supreme Chancellor]] [[Finis Valorum]], Teem attempted to run for Chancellor but lost to [[Darth Sidious|Sheev Palpatine]].[^Episode-I-4] During the intergalactic Clone Wars,[^The-Gungan-General-2] Senator Kharrus of Kinyen[^KAOPITMR-20] led a ransom mission to the planet [[Florrum]], but was [[Death|killed]] when his [[Shuttle|shuttle]] was shot down by [[Pirate|pirates]].[^The-Gungan-General-2] Philo, who replaced Kharrus, was murdered by the bounty hunter [[Cad Bane]] when Bane [[Senate hostage crisis|took members of the senate hostage]] in a bid to free the imprisoned [[Hutt]] [[Ziro Desilijic Tiure|Ziro]].[^Hostage-Crisis-7]
 
-In [[14 BBY]][^Date-24] A Gran [[Senator|senator]] of Malastare, [[Maklooq]],[^TRAFOTGE-25] was killed when a [[Speeder|speeder]] fell on her and her [[Marriage|partner]] while they were in a park on [[Coruscant]] during a [[Coruscant Incident|fight]] between [[Anakin Skywalker|Darth Vader]] and two [[Inquisitorius|Inquisitors]].[^Dark-Lord-20-26][^TRAFOTGE-25] [[Unidentified Gran senator|One Gran senator]] active during the [[New Republic Era]] was seated on the [[Senate Oversight Committee]] during [[Ahsoka Tano]]'s [[Quest to find Ezra Bridger|quest to find Ezra Bridger]][^Part-Three-27] in 9 ABY.[^Timeline-date-28]
+By [[14 BBY]],[^Vader20Date-24] a Gran[^Dark-Lord-20-25] named [[Maklooq]] represented Malastare as a [[Senator|senator]] in the [[Imperial Senate]].[^TRAFOTGE-26] She was a figure of importance in Palpatine's plans, but she was killed during a [[Coruscant Incident|fight]] between [[Anakin Skywalker|Darth Vader]] and two [[Inquisitor|Inquisitors]][^Dark-Lord-20-25] in 14 BBY:[^Vader20Date-24] the Gran senator was enjoying a break in a Coruscant park with a comrade when a [[Speeder|speeder]] fell on them both, killing them, much to Palpatine's anger.[^Dark-Lord-20-25] [[Unidentified Gran senator|One Gran senator]] active during the [[New Republic Era]] was seated on the [[Senate Oversight Committee]] during [[Ahsoka Tano]]'s [[Quest to find Ezra Bridger|quest to find Ezra Bridger]][^Part-Three-27] in 9 ABY.[^Timeline-date-28]
 
 ### Civilian and criminal spheres
 
@@ -159,12 +159,12 @@ The Gran species originated from the character Ree-Yees,[^AEYNTK-6] who first ap
 [^Episode-VI-18]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
 [^HRA-3-19]: [*The High Republic Adventures* (2021) 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_3>)
 [^KAOPITMR-20]: "[Kashyyyk and Other Planets in the Mid Rim](<https://starwars.fandom.com/wiki/Kashyyyk_and_Other_Planets_in_the_Mid_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Card-21]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Secrets of Power](<https://starwars.fandom.com/wiki/Secrets_of_Power>)* Card: [Congress of Malastare](https://starwarsunlimited.com/cards?cid=1629192496)  ([backup link](https://megalodon.jp/2026-0919-1151-48/https://starwarsunlimited.com:443/cards?cid=1629192496))
+[^Card-21]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Secrets of Power](<https://starwars.fandom.com/wiki/Secrets_of_Power>)* Card: [Congress of Malastare](https://starwarsunlimited.com/cards?cid=1629192496)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1151-48/https://starwarsunlimited.com:443/cards?cid=1629192496))
 [^CovertJediKnight-22]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Covert Missions](<https://starwars.fandom.com/wiki/Covert_Missions>)* Card: [Jedi Knight](http://www.cardgamedb.com/index.php/starwarsdestiny/star-wars-destiny/_/covert-missions/jedi-knight-r1685)  ([backup link](https://web.archive.org/web/20220827124747/http://www.cardgamedb.com/index.php/starwarsdestiny/star-wars-destiny/_/covert-missions/jedi-knight-r1685))
 [^Timelines-23]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
-[^Date-24]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *Darth Vader* (2017) 20 to [[14 BBY]].
-[^TRAFOTGE-25]: *[Star Wars: The Rise and Fall of the Galactic Empire](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_and_Fall_of_the_Galactic_Empire>)*
-[^Dark-Lord-20-26]: [*Darth Vader* (2017) 20](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_20>)
+[^Vader20Date-24]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Darth Vader* (2017) 20](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_20>) to [[14 BBY]].
+[^Dark-Lord-20-25]: [*Darth Vader* (2017) 20](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_20>)
+[^TRAFOTGE-26]: *[Star Wars: The Rise and Fall of the Galactic Empire](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_and_Fall_of_the_Galactic_Empire>)*
 [^Part-Three-27]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Three: Time to Fly](<https://starwars.fandom.com/wiki/Part_Three:_Time_to_Fly>)"
 [^Timeline-date-28]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) places the events of "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[9 ABY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. The preceding episodes also take place after the events of *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Since "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)" takes place shortly after "Part Seven: Dreams and Madness," the events of [*Ahsoka* Season 1](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) must take place in 9 ABY.
 [^TCWFilm-29]: [*Star Wars: The Clone Wars* film](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_(film)>)
@@ -188,4 +188,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B0%E3%83%A9%E3%83%B3)
 
 - Related categories:
-- Gran
+- [Gran](<https://starwars.fandom.com/wiki/Category:Gran>)

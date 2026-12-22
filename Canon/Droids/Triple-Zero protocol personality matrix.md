@@ -38,13 +38,13 @@ tags:
 > ―Doctor Chelli Lona Aphra
 >
 
-The **Triple-Zero protocol personality matrix**,[^Darth-Vader-3-2] also knowns as **0-0-0 Personality Matrix**,[^GoH-3] was a [[Droid|droid]] [[Personality matrix|personality matrix]][^Darth-Vader-3-2] that was created during the time of the [[Old Republic-era|Old Republic]].[^Darth-Vader-20-4] The matrix was considered incredibly dangerous when placed into its designed droid body: a [[Protocol droid|protocol droid]] as it turned it into an [[Assassin droid|assassin droid]] that specialized in [[Torture|torture]].[^Darth-Vader-3-2]
+The **Triple-Zero protocol personality matrix**,[^Darth-Vader-3-2] also knowns as **0-0-0 Personality Matrix**,[^GoH-3] was a [[Droid|droid]] [[Personality matrix|personality matrix]][^Darth-Vader-3-2] that was created during the time of the Old Republic.[^Darth-Vader-20-4] The matrix was considered incredibly dangerous when placed into its designed droid body: a [[Protocol droid|protocol droid]] as it turned it into an [[Assassin droid|assassin droid]] that specialized in [[Torture|torture]].[^Darth-Vader-3-2]
 
 ## History
 
 ### Creation
 
-The Triple-Zero protocol personality matrix was created [[Standard century|centuries]] before the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]] by an [[0-0-0's creator|unknown]] [[Alien|alien]] [[Scientist|scientist]] during the era of the [[Old Republic-era|Old Republic]].[^Darth-Vader-20-4] The scientist was horrified by the discovery, as he was in fact attempting to create a normal protocol droid personality matrix and asked his [[Droid|droid]] [[Unidentified lab assistant|assistant]] to destroy it in a [[Garbage compactor|garbage compactor]]. The matrix however autonomously commandeered the droid assistant's body and managed to overwrite its personality with its own,[^Aphra-30-1] [[Death|killing]] its creator and roaming the [[Galaxy|galaxy]] wreaking havoc in its path, before being stopped and having the matrix removed and contained in quarantine.[^Darth-Vader-20-4]
+The Triple-Zero protocol personality matrix was created [[Standard century|centuries]] before the [[Proclamation of the New Order|rise]] of the [[Galactic Empire]] by an [[0-0-0's creator|unknown]] [[Alien|alien]] [[Scientist|scientist]] during the era of the Old Republic.[^Darth-Vader-20-4] The scientist was horrified by the discovery, as he was in fact attempting to create a normal protocol droid personality matrix and asked his [[Droid|droid]] [[Unidentified lab assistant|assistant]] to destroy it in a [[Garbage compactor|garbage compactor]]. The matrix however autonomously commandeered the droid assistant's body and managed to overwrite its personality with its own,[^Aphra-30-1] [[Death|killing]] its creator and roaming the [[Galaxy|galaxy]] wreaking havoc in its path, before being stopped and having the matrix removed and contained in quarantine.[^Darth-Vader-20-4]
 
 ### Re-activation and quarantine
 

@@ -3,8 +3,8 @@ title: "Halberd-441"
 aliases:
   - "Arrogantus-X Skyblade-221 swoop bike"
 source: "https://starwars.fandom.com/wiki/Halberd-441"
-revision: 15813066
-archived: 2026-12-02
+revision: 15898733
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Swoop models"
@@ -12,7 +12,7 @@ affiliation:
   - "[[Cloud-Riders]]"
 type: "Swoop bike"
 manufacturer:
-  - "[[Caelli-Merced]]"
+  - "[[Caelli-Merced Repulsorcraft]]"
 crew: "1 pilot"
 passengers: "1"
 continuity: "Canon"
@@ -26,7 +26,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Manufacturer | [[Caelli-Merced]][^TOG-1] |
+> | Manufacturer | [[Caelli-Merced Repulsorcraft\|Caelli-Merced]][^TOG-1] |
 > | Type | [[Swoop]] bike[^TOG-1][^Expanded-2] |
 > | **Technical specifications** | |
 > | Crew | 1 [[Pilot\|pilot]][^TOG-1] |
@@ -35,7 +35,7 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Cloud-Riders]][^TOG-1] |
 
-The **Halberd-441**, also known as **Arrogantus-X Skyblade-221 swoop bike**, was a model of [[Swoop|swoop]] bike manufactured by [[Caelli-Merced]]. Like other swoop models, it was little more than an engine with seats. The Halberd-441 was manned by a single pilot and featured a sidecar for a passenger. It was notably used by [[Tayshin Maxa]] and [[Baroosh Pawk]], members of the [[Cloud-Riders|Cloud-Rider]] gang led by [[Enfys Nest]].[^TOG-1]
+The **Halberd-441**, also known as **Arrogantus-X Skyblade-221 swoop bike**, was a model of [[Swoop|swoop]] bike manufactured by [[Caelli-Merced Repulsorcraft|Caelli-Merced]]. Like other swoop models, it was little more than an engine with seats. The Halberd-441 was manned by a single pilot and featured a sidecar for a passenger. It was notably used by [[Tayshin Maxa]] and [[Baroosh Pawk]], members of the [[Cloud-Riders|Cloud-Rider]] gang led by [[Enfys Nest]].[^TOG-1]
 
 ## History
 
@@ -59,7 +59,7 @@ The two groups exchanged fire, while Nest dismounted onto the train. Maxa approa
 
 The shared engine part of the Halberd-441 and M-68 landspeeder
 
-The Halberd-441 [[Swoop|swoop]] bike first appeared in the [2018](<https://starwars.fandom.com/wiki/2018>) film *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)* and was first identified as the [[Caelli-Merced]] Halberd-441 in the accompanying reference book *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*.[^TOG-1] It was one of several swoop models created for the movie and was referred to by the production team as "The Sidecar" or "The Skiff." The Halberd-441 used the same engine parts as [[Han Solo]]'s [[M-68 landspeeder]], with a few modifications.[^Heist-5]
+The Halberd-441 [[Swoop|swoop]] bike first appeared in the [2018](<https://starwars.fandom.com/wiki/2018>) film *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)* and was first identified as the [[Caelli-Merced Repulsorcraft|Caelli-Merced]] Halberd-441 in the accompanying reference book *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*.[^TOG-1] It was one of several swoop models created for the movie and was referred to by the production team as "The Sidecar" or "The Skiff." The Halberd-441 used the same engine parts as [[Han Solo]]'s [[M-68 landspeeder]], with a few modifications.[^Heist-5]
 
 The swoop model shares its name with [Serji-X Arrogantus](<https://starwars.fandom.com/wiki/Serji-X_Arrogantus>), the founder of the original version of the [Cloud-Riders](<https://starwars.fandom.com/wiki/Cloud-Riders/Legends>) created by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Entertainment>) in [1977](<https://starwars.fandom.com/wiki/1977>).
 
@@ -87,5 +87,5 @@ The swoop model shares its name with [Serji-X Arrogantus](<https://starwars.fand
 In other languages
 
 - [français](https://starwars.fandom.com/fr/wiki/Halberd-441)
-- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%AD%E3%82%AC%E3%83%B3%E3%82%BF%E3%82%B9X%E3%82%B9%E3%82%AB%E3%82%A4%E3%83%96%E3%83%AC%E3%83%BC%E3%83%89221%E3%82%B9%E3%82%A6%E3%83%BC%E3%83%97%E3%83%BB%E3%83%90%E3%82%A4%E3%82%AF)
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%8F%E3%83%AB%E3%83%90%E3%83%BC%E3%83%89441)
 - [polski](https://www.ossus.pl/biblioteka/Swoop_Helberdem-441)

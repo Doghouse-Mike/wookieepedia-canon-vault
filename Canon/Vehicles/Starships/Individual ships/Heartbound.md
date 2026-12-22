@@ -1,8 +1,8 @@
 ---
 title: "Heartbound"
 source: "https://starwars.fandom.com/wiki/Heartbound"
-revision: 15447167
-archived: 2026-12-02
+revision: 15894213
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Starships of the Alliance to Restore the Republic"
@@ -34,7 +34,7 @@ The *Heartbound* appears in the novelization of *[Rogue One: A Star Wars Story](
 ## Notes and references
 
 [^Rogue-One-novel-1]: [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>)
-[^Date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* to [[1 BBY]]. Therefore, [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>) also occured in 1 [['ABY-BBY' dating system|BBY]].
+[^Date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* to [[1 BBY]]. Therefore, [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>) also occurred in 1 [['ABY-BBY' dating system|BBY]].
 
 In other languages
 

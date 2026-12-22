@@ -6,8 +6,8 @@ aliases:
   - "Submersible craft"
   - "Submersibles"
 source: "https://starwars.fandom.com/wiki/Submarine"
-revision: 15820144
-archived: 2026-12-03
+revision: 15905206
+archived: 2026-12-21
 categories:
   - "Category - Aquatic vehicle types"
   - "Category - Canon articles"
@@ -22,7 +22,7 @@ tags:
 
 A Gungan submarine
 
-**Submarines**, alternatively known as **submersibles**, were vehicles designed to operate [[Water|underwater]],[^SW-EOSAOV-SE--1] and for underwater travel. They were utilised by certain [[Species|species]], such as the [[Gungan|Gungans]][^DB-2] and the [[Draedan|Draedans]].[^MT-3] There were several submarine models, such as the [[Tribubble bongo|Gungan bongo submarine]][^DB-2] or the [[Heyblibber|heyblibber]].[^EncyNass-4] The *[[Daggadol]]* was a submersible vehicle utilized by the Draedan [[Pirate|pirates]] of [[Captain]] [[Aurelant]].[^MT-3] The [[Mon Cala planetary defense services]] utilized the [[One Man Submersible Devilfish]] submarine in it's forces.[^Water-War-5]
+**Submarines**, alternatively known as **submersibles**, were vehicles designed to operate [[Water|underwater]],[^SW-EOSAOV-SE--1] and for underwater travel. They were utilised by certain [[Species|species]], such as the [[Gungan|Gungans]][^DB-2] and the [[Draedan|Draedans]].[^MT-3] There were several submarine models, such as the [[Tribubble bongo|Gungan bongo submarine]][^DB-2] or the [[Heyblibber|heyblibber]].[^EncyNass-4] The *[[Daggadol]]* was a submersible vehicle utilized by the Draedan [[Pirate|pirates]] of [[Captain]] [[Aurelant]].[^MT-3] The [[Mon Cala planetary defense services]] utilized the [[One Man Submersible Devilfish]] submarine in its forces.[^Water-War-5]
 
 ## Appearances
 
@@ -38,10 +38,8 @@ A Gungan submarine
 ## Sources
 
 - ["Children of the Force" Episode Guide - The Clone Wars](https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200310033132/https://www.starwars.com/series/clone-wars/children-of-the-force-episode-guide))
-
-   [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct) (First identified as submarine)
-
-   [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
+- [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct) (First identified as submarine)
+- [Gungan bongo submarine](https://web.archive.org/web/20140222221408/http://starwars.com/explore/encyclopedia/technology/bongo) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/bongo) is defunct)
 - [*Star Wars Helmet Collection*: Scout Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_7>) Databank A-Z: Bongo–Bowcaster
 - *[Dawn of Rebellion](<https://starwars.fandom.com/wiki/Dawn_of_Rebellion>)*
 - *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)*
@@ -63,7 +61,7 @@ A Gungan submarine
 [^SW-EOSAOV-SE--1]: [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>)
 [^DB-2]: [Gungan Bongo Submarine](https://www.starwars.com/databank/gungan-bongo-submarine) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170205232730/https://www.starwars.com/databank/gungan-bongo-submarine))
 [^MT-3]: *[Moving Target: A Princess Leia Adventure](<https://starwars.fandom.com/wiki/Moving_Target:_A_Princess_Leia_Adventure>)*
-[^EncyNass-4]:  [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
+[^EncyNass-4]: [Boss Nass](https://web.archive.org/web/20131123174249/http://starwars.com/explore/encyclopedia/characters/bossnass) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bossnass) is defunct)
 [^Water-War-5]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Water War](<https://starwars.fandom.com/wiki/Water_War>)"
 
 In other languages
@@ -72,4 +70,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%83%96%E3%83%9E%E3%83%AA%E3%83%B3)
 
 - Related categories:
-- Submarine models
+- [Submarine models](<https://starwars.fandom.com/wiki/Category:Submarine_models>)

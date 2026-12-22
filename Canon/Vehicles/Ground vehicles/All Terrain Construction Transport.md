@@ -56,7 +56,7 @@ The All Terrain Construction Transport first appeared in the *[Star Wars: The Fo
 
 [^Walkers-and-Ground-Vehicles-1]: "[Walkers and Ground Vehicles of the Empire and First Order](<https://starwars.fandom.com/wiki/Walkers_and_Ground_Vehicles_of_the_Empire_and_First_Order>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 [^The-Force-Will-Be-Unleashed-on-September-16-2]: [The Force Will Be Unleashed on September 16](https://web.archive.org/web/20080405131019/https://www.starwars.com/gaming/videogames/news/news20080403.html) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original site](https://www.starwars.com/gaming/videogames/news/news20080403.html) is defunct)
-[^Altaya-3]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-3]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Saw Gerrera's suit"
 aliases:
   - "Saw Gerrera's pressurized suit"
 source: "https://starwars.fandom.com/wiki/Saw_Gerrera's_suit"
-revision: 15818680
-archived: 2026-12-03
+revision: 15903071
+archived: 2026-12-21
 categories:
   - "Category - Armor"
   - "Category - Breath masks"
@@ -26,13 +26,15 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Type | Medical pressure suit[^SWE-1] |
+> | Type | Medical pressure suit[^ComprehensiveGuide-1] |
 > | Date destroyed | [[1 BBY]], [[Jedha]][^Rogue-One-2] |
 > | Owners | [[Saw Gerrera]][^Rogue-One-Visual-Guide-3] |
 > | **Usage and history** | |
 > | Affiliation | [[Partisans]][^Rogue-One-Visual-Guide-3] |
 
-**Saw Gerrera's suit**[^SWE-1] was a pressurized suit of [[Armor|armor]] worn by [[Saw Gerrera]] during the [[Imperial Era|Age]] of the [[Galactic Empire]].[^Rogue-One-Visual-Guide-3] Part of the suit was a [[Breath mask|breathing mask]][^Rogue-One-2] that appeared to be an [[Oxygen|oxygen]] mask.[^Rogue-One-Junior-Novel-4] In reality, however, Gerrera used it to inhale [[Rhydonium|rhydonium]].[^TonyGilroy-5]
+**Saw Gerrera's suit**[^ComprehensiveGuide-1] was a pressurized suit of [[Armor|armor]] worn by [[Saw Gerrera]] during the [[Imperial Era|Age]] of the [[Galactic Empire]].[^Rogue-One-Visual-Guide-3]
+
+By the end of his life, Gerrera made use of the suit to prolong his life, having sustained many injuries in his [[Campaigns of Saw Gerrera's Partisans|campaigns against the Empire]].[^ComprehensiveGuide-1] Part of the suit was a [[Breath mask|breathing mask]][^Rogue-One-2] that appeared to be an [[Oxygen|oxygen]] mask.[^Rogue-One-Junior-Novel-4] In reality, however, Gerrera used it to inhale [[Rhydonium|rhydonium]].[^TonyGilroy-5]
 
 ## Appearances
 
@@ -80,7 +82,7 @@ tags:
 
 ## Notes and references
 
-[^SWE-1]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+[^ComprehensiveGuide-1]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 [^Rogue-One-2]: *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)*
 [^Rogue-One-Visual-Guide-3]: *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
 [^Rogue-One-Junior-Novel-4]: *[Star Wars: Rogue One: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_A_Junior_Novel>)*

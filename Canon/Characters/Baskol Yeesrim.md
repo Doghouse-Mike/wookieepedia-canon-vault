@@ -1,8 +1,8 @@
 ---
 title: "Baskol Yeesrim"
 source: "https://starwars.fandom.com/wiki/Baskol_Yeesrim"
-revision: 15459387
-archived: 2026-12-02
+revision: 15897817
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Republic senators"
@@ -41,7 +41,7 @@ Senator [[Lott Dod]] of the Trade Federation demanded proof of these accusations
 
 ## Behind the scenes
 
-Baskol Yeesrim appeared in the [1999](<https://starwars.fandom.com/wiki/1999>) [prequel trilogy](<https://starwars.fandom.com/wiki/Prequel_trilogy>) film, [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). The character was first identified in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) reference book *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)*.[^Geektionary-1] The name was first used in the 1999 [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) reference book [*Star Wars: Episode I The Visual Dictionary*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I:_The_Visual_Dictionary>), although the book incorrectly associated it with an image of Aks Moe.[^TPMVD-3] The name was then first associated with a separate Gran on a card in the [2001](<https://starwars.fandom.com/wiki/2001>) "[Coruscant Limited](<https://starwars.fandom.com/wiki/Coruscant_Limited>)" set of the *[Star Wars Customizable Card Game](<https://starwars.fandom.com/wiki/Star_Wars_Customizable_Card_Game>)* produced by [Decipher](<https://starwars.fandom.com/wiki/Decipher>)[^CCG-4]
+Baskol Yeesrim appeared in the [1999](<https://starwars.fandom.com/wiki/1999>) [prequel trilogy](<https://starwars.fandom.com/wiki/Prequel_trilogy>) film, [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). The character was first identified in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) reference book *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)*.[^Geektionary-1] The name was first used in the 1999 [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) reference book [*Star Wars: Episode I The Visual Dictionary*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I:_The_Visual_Dictionary>), although the book incorrectly associated it with an image of Aks Moe.[^TPMVD-3] The name was then first associated with a separate Gran on a card in the [2001](<https://starwars.fandom.com/wiki/2001>) "[Coruscant Limited](<https://starwars.fandom.com/wiki/Coruscant_Limited>)" set of the *[Star Wars Customizable Card Game](<https://starwars.fandom.com/wiki/Star_Wars_Customizable_Card_Game>)* produced by [Decipher](<https://starwars.fandom.com/wiki/Decipher>).[^CCG-4]
 
 ## Appearances
 

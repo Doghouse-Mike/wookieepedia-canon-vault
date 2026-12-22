@@ -3,8 +3,8 @@ title: "Ronto Wrap"
 aliases:
   - "Ronto wrap"
 source: "https://starwars.fandom.com/wiki/Ronto_Wrap"
-revision: 15876084
-archived: 2026-12-03
+revision: 15899973
+archived: 2026-12-21
 categories:
   - "Category - Batuuan food"
   - "Category - Canon articles"
@@ -184,6 +184,9 @@ In a flashback on the [[Moon|moon]] [[Endor]][^LEGO-SW-40] in [[15 ABY]],[^Solo-
 
 - *The Sims 4 Star Wars: Journey to Batuu*
 - *[LEGO Star Wars Summer Vacation](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Summer_Vacation>)* (In flashback(s))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Best Empire Day Ever!](<https://starwars.fandom.com/wiki/Best_Empire_Day_Ever!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>) (Mentioned only)
 
 ## Sources
 

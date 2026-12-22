@@ -1,8 +1,8 @@
 ---
 title: "Ackmena"
 source: "https://starwars.fandom.com/wiki/Ackmena"
-revision: 15334792
-archived: 2026-12-02
+revision: 15905549
+archived: 2026-12-21
 categories:
   - "Category - Bartenders"
   - "Category - Canon articles"
@@ -59,11 +59,16 @@ Despite their racket, the [[Talz]] and [[Chadra-Fan]] duo often fell behind on t
 
 ## Personality and traits
 
-Ackmena was respected by many, even by the gruff and unapproachable Wuher, as a "tough old broad."[^We-Don-t-Serve-Their-Kind-Here-2] However, even when confronted with Kabe and Muftak's bankruptcy, she seemed sympathetic to their plight, despite the unspoken knowledge that Chalmun would be very unhappy, and allowed them a day of respite for them to accrue the money to pay off their debt.[^kloohorn-8] She had a friendly manner, and this made her more popular than Wuher.[^CVD-3] Ackmena was attracted to women, and took a wife named [[Sorschi]], with whom she lived with out on the [[Delkin Ridge]].[^We-Don-t-Serve-Their-Kind-Here-2]
+> "*According to some of the cantina's regular patrons, this drink reminds them of its creator, a human woman named Ackmena, known for being equal parts surly and sympathetic. Sounds like my kinda gal!*"
+>
+> ―[[Hugo Durant]]
+>
+
+Ackmena was respected by many, even by the gruff and unapproachable Wuher, as a "tough old broad."[^We-Don-t-Serve-Their-Kind-Here-2] However, even when confronted with Kabe and Muftak's bankruptcy, she seemed sympathetic to their plight, despite the unspoken knowledge that Chalmun would be very unhappy, and allowed them a day of respite for them to accrue the money to pay off their debt.[^kloohorn-8] She had a friendly manner, which made her more popular than Wuher,[^CVD-3] but some of the cantina's regular patrons described her as surly as she was sympathetic.[^Cookbook-10] Ackmena was attracted to women, and took a wife named [[Sorschi]], with whom she lived with out on the [[Delkin Ridge]].[^We-Don-t-Serve-Their-Kind-Here-2]
 
 ## Behind the scenes
 
-The character of Ackmena first appeared in [1978](<https://starwars.fandom.com/wiki/1978>), during *[The Star Wars Holiday Special](<https://starwars.fandom.com/wiki/The_Star_Wars_Holiday_Special>)*, where she was played by [Bea Arthur](<https://starwars.fandom.com/wiki/Bea_Arthur>).[^TSWHS-10] Her first mention in [canon](<https://starwars.fandom.com/wiki/Canon>) was in the [2016](<https://starwars.fandom.com/wiki/2016>) reference book [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>),[^CL-2016-4] and she eventually made an appearance in the short story "[The Kloo Horn Cantina Caper](<https://starwars.fandom.com/wiki/The_Kloo_Horn_Cantina_Caper>)" from the [2017](<https://starwars.fandom.com/wiki/2017>) short-story anthology *[From a Certain Point of View](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View>)*.[^kloohorn-8]
+The character of Ackmena first appeared in [1978](<https://starwars.fandom.com/wiki/1978>), during *[The Star Wars Holiday Special](<https://starwars.fandom.com/wiki/The_Star_Wars_Holiday_Special>)*, where she was played by [Bea Arthur](<https://starwars.fandom.com/wiki/Bea_Arthur>).[^TSWHS-11] Her first mention in [canon](<https://starwars.fandom.com/wiki/Canon>) was in the [2016](<https://starwars.fandom.com/wiki/2016>) reference book [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>),[^CL-2016-4] and she eventually made an appearance in the short story "[The Kloo Horn Cantina Caper](<https://starwars.fandom.com/wiki/The_Kloo_Horn_Cantina_Caper>)" from the [2017](<https://starwars.fandom.com/wiki/2017>) short-story anthology *[From a Certain Point of View](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View>)*.[^kloohorn-8]
 
 ## Appearances
 
@@ -76,6 +81,7 @@ The character of Ackmena first appeared in [1978](<https://starwars.fandom.com/w
 - [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>) (First mentioned)
 - *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)* (First pictured)
 - *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*
+- *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 
 ## Notes and references
 
@@ -88,7 +94,8 @@ The character of Ackmena first appeared in [1978](<https://starwars.fandom.com/w
 [^ANH-7]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
 [^kloohorn-8]: "[The Kloo Horn Cantina Caper](<https://starwars.fandom.com/wiki/The_Kloo_Horn_Cantina_Caper>)" — *[From a Certain Point of View](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View>)*
 [^ANH-Date-9]: *[Star Wars: Galactic Atlas: Updated Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas:_Updated_Edition>)* dates the events set prior to the [[Battle of Yavin]] in [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>) to [[1 BBY]].
-[^TSWHS-10]: *[The Star Wars Holiday Special](<https://starwars.fandom.com/wiki/The_Star_Wars_Holiday_Special>)*
+[^Cookbook-10]: *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
+[^TSWHS-11]: *[The Star Wars Holiday Special](<https://starwars.fandom.com/wiki/The_Star_Wars_Holiday_Special>)*
 
 In other languages
 

@@ -40,7 +40,7 @@ tags:
 > | **Physical information** | |
 > | Class | Terrestrial[^Obi-Wan-4-2] |
 
-**Atraken** was a terrestrial [[Planet|planet]][^Obi-Wan-4-2] in the [[Atraken system]] in the [[Rolion sector]] of the [[Outer Rim Territories]].[^Appendix-1] Rich with natural mineral resources, both the [[Confederacy of Independent Systems]] and [[Galactic Republic]] wanted control over Atraken during the [[Clone Wars]],[^OF84-3] which was waged between [[22 BBY|22]] and [[19 BBY]].[^SWGA-4] During the conflict, there was an [[Attack on Atraken|attack on Atraken]] at some point after the [[Battle of Abrion Bridge]]. Although the battle was ultimately a Republic victory, the planet was rendered inhospitable and millions [[Death|died]].[^Obi-Wan-4-2]
+**Atraken** was a terrestrial [[Planet|planet]][^Obi-Wan-4-2] in the [[Atraken system]] in the [[Rolion sector]] of the [[Outer Rim Territories]].[^Appendix-1] Rich with natural mineral resources, both the [[Confederacy of Independent Systems]] and [[Galactic Republic]] wanted control over Atraken during the [[Clone Wars]],[^OF84-3] which was waged between [[22 BBY|22]] and [[19 BBY]].[^SWGA-4] During the conflict, there was an attack on Atraken at some point after the [[Battle of Abrion Bridge]]. Although the battle was ultimately a Republic victory, the planet was rendered inhospitable and millions [[Death|died]].[^Obi-Wan-4-2]
 
 ## Appearances
 

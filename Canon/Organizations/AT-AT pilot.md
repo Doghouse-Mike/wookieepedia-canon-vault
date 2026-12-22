@@ -4,8 +4,8 @@ aliases:
   - "AT-AT Driver"
   - "AT-AT driver"
 source: "https://starwars.fandom.com/wiki/AT-AT_pilot"
-revision: 15872242
-archived: 2026-12-02
+revision: 15899942
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Imperial Remnant military specializations"
@@ -103,6 +103,9 @@ AT-AT pilots wore specialized insulated suits on frozen [[Planet|planets]] such 
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Special Suits](<https://starwars.fandom.com/wiki/The_Special_Suits>)" — [*LEGO Star Wars* 111](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_111>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Best Empire Day Ever!](<https://starwars.fandom.com/wiki/Best_Empire_Day_Ever!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 

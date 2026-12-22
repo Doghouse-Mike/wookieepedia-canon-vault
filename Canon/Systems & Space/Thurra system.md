@@ -3,8 +3,8 @@ title: "Thurra system"
 aliases:
   - "Thule system"
 source: "https://starwars.fandom.com/wiki/Thurra_system"
-revision: 15820718
-archived: 2026-12-03
+revision: 15904886
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Esstran sector locations"
@@ -34,9 +34,24 @@ tags:
 > | Grid square | [[Standard Galactic Grid\|Q-5]][^Appendix-1] |
 > | Orbiting bodies | [[Thule]][^Inquisitor-Rise-of-the-Red-Blade-2] |
 
-The **Thurra system**,[^Inquisitor-Rise-of-the-Red-Blade-2] also known as the **Thule system**, was a [[Star system|star system]] located in the [[Esstran sector]] of the [[Outer Rim Territories]]. It was located in grid square Q-5 on the [[Standard Galactic Grid]][^Appendix-1] and contained the [[Planet|planet]] [[Thule]], a former [[Sith]] world.[^Inquisitor-Rise-of-the-Red-Blade-2] In [[22 BBY]],[^Date-3] during the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]], the [[Separatist Droid Army]] established a [[Thule droid factory|droid factory]] on Thule that was uncovered by [[Republic Intelligence]]. In order to deal with the threat, the [[Jedi Order]] sent [[Jedi Knight|Jedi Knights]] [[Josk Nivar]], [[Tualon Yaluna]], and [[Thirteenth Sister|Iskat Akaris]] on a [[Mission to Thule|mission to Thule]] to infiltrate the [[Factory|factory]]. They were accompanied by a [[Spider's company|company]] of [[Clone trooper|clone troopers]] led by [[Clone Captain|Captain]] [[Spider]]. While en route, Akaris noted that they had been given little information on Thule beyond its system, [[Sector|sector]], region, and physical attributes. Nivar and a number of [[Cloning|clones]] were [[Death|killed]] during the mission, and afterward, Yaluna, Akaris, Spider, and the surviving clones returned to the planet [[Coruscant]] in the [[Core Worlds|Core]] region.[^Inquisitor-Rise-of-the-Red-Blade-2]
+The **Thurra system**, also known as the **Thule system**, was a [[Star system|star system]] in the [[Outer Rim Territories]] and contained the [[Planet|planet]] [[Thule]], a former [[Sith]] world. In [[22 BBY]], during the [[Clone Wars]], the [[Confederacy of Independent Systems|Confederate]] [[Separatist Droid Army|Droid Army]] built a [[Thule droid factory|droid factory]] on Thule. In response, a [[Mission to Thule|mission]] to sabotage the installation was completed by three [[Jedi Knight|Jedi Knights]] and a [[Spider's company|company]] of [[Clone trooper|clone troopers]] on behalf of the [[Jedi Order]] and the [[Galactic Republic]].
+
+## Description
+
+The Thurra system,[^Inquisitor-Rise-of-the-Red-Blade-2] also known as the Thule system, was a [[Star system|star system]] located in the [[Esstran sector]] of the [[Outer Rim Territories]]. It was located in grid square Q-5 on the [[Standard Galactic Grid]][^Appendix-1] and contained the [[Planet|planet]] [[Thule]].[^Inquisitor-Rise-of-the-Red-Blade-2]
+
+## History
+
+[[Jedi Master]] [[Yoda]] knew the planet Thule to have once been a [[Sith]] world.[^Inquisitor-Rise-of-the-Red-Blade-2] In [[22 BBY]],[^Date-3] during the [[Clone Wars]] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]], the [[Separatist Droid Army]] established a [[Thule droid factory|droid factory]] on Thule that was uncovered by [[Republic Intelligence]]. In order to deal with the threat, the [[Jedi Order]] sent [[Jedi Knight|Jedi Knights]] [[Josk Nivar]], [[Tualon Yaluna]], and [[Thirteenth Sister|Iskat Akaris]] on a [[Mission to Thule|mission to Thule]] to infiltrate the [[Factory|factory]]. They were accompanied by a [[Spider's company|company]] of [[Clone trooper|clone troopers]] led by [[Clone Captain|Captain]] [[Spider]]. While en route, Akaris noted that they had been given little information on Thule beyond its system, [[Sector|sector]], region, and physical attributes. Nivar and a number of [[Cloning|clones]] were [[Death|killed]] during the mission, and afterward, Yaluna, Akaris, Spider, and the surviving clones returned to the planet [[Coruscant]] in the [[Core Worlds|Core]] region.[^Inquisitor-Rise-of-the-Red-Blade-2]
 
 ## Behind the scenes
+
+![A map of the Thurra system in the Star Wars: The Clone Wars video game.|250](https://static.wikia.nocookie.net/starwars/images/8/8d/Thurra_system_map.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> A map of the Thurra system in the Star Wars: The Clone Wars video game.
+
+A map of the Thurra system in the *Star Wars: The Clone Wars* video game.
 
 The Thurra system first appeared in the current [canon](<https://starwars.fandom.com/wiki/Canon>) in [Delilah S. Dawson](<https://starwars.fandom.com/wiki/Delilah_S._Dawson>)'s [2023](<https://starwars.fandom.com/wiki/2023>) novel *[Inquisitor: Rise of the Red Blade](<https://starwars.fandom.com/wiki/Inquisitor:_Rise_of_the_Red_Blade>)*. It was first identified as the Thule system in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published with the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), [2025](<https://starwars.fandom.com/wiki/2025>) and authored by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-4] The Thurra system originally first appeared in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity in the [2002](<https://starwars.fandom.com/wiki/2002>) video game [*Star Wars: The Clone Wars*](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_(video_game)>) which was published by [LucasArts](<https://starwars.fandom.com/wiki/LucasArts>).[^TCW-Game-5] That year, it was erroneously identified on the LucasArts website as the [Horuset system](<https://starwars.fandom.com/wiki/Horuset_system>).[^LA-Web-6] It was originally first identified as the Thurra system in *[Geonosis and the Outer Rim Worlds](<https://starwars.fandom.com/wiki/Geonosis_and_the_Outer_Rim_Worlds>)*, a [2004](<https://starwars.fandom.com/wiki/2004>) sourcebook for the *[Star Wars Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars_Roleplaying_Game>)*.[^GatORW-7] It was originally first directly identified as the Thule system in *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)*, a [2009](<https://starwars.fandom.com/wiki/2009>) reference book written by [Daniel Wallace](<https://starwars.fandom.com/wiki/Daniel_Wallace>) and Jason Fry.[^TEA-8]
 

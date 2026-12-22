@@ -10,7 +10,7 @@ affiliation:
   - "[[Cloud-Riders]]"
 type: "Swoop bike"
 model:
-  - "[[Caelli-Merced]]"
+  - "Caelli-Merced"
   - "[[Skyblade-330]]"
 length: "7.62 meters (25 feet)"
 height: "2.94 meters"
@@ -27,7 +27,7 @@ tags:
 > | | |
 > |---|---|
 > | **Production information** | |
-> | Model | Modified [[Caelli-Merced]] [[Skyblade-330]][^Solo-Official-Guide-1] |
+> | Model | Modified Caelli-Merced [[Skyblade-330]][^Solo-Official-Guide-1] |
 > | Type | [[Swoop]] bike[^Solo-Official-Guide-1] |
 > | **Technical specifications** | |
 > | Length | 7.62 [[Meter\|meters]][^Solo-Official-Guide-1] (25 [[Foot\|feet]])[^SecondEdition-2] |
@@ -39,7 +39,7 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Cloud-Riders]][^Solo-Official-Guide-1] |
 
-**Enfys Nest's Swoop Bike**[^Black-Series-4] was a modified [[Caelli-Merced]] [[Skyblade-330]] [[Swoop|swoop]] bike owned by the leader of the [[Cloud-Riders]] [[Pirate|pirate]] gang [[Enfys Nest]]. It was [[Color|gray]] and red in color with darker markings on the fins.[^Solo-Official-Guide-1]
+**Enfys Nest's Swoop Bike**[^Black-Series-4] was a modified Caelli-Merced [[Skyblade-330]] [[Swoop|swoop]] bike owned by the leader of the [[Cloud-Riders]] [[Pirate|pirate]] gang [[Enfys Nest]]. It was [[Color|gray]] and red in color with darker markings on the fins.[^Solo-Official-Guide-1]
 
 ## Appearances
 

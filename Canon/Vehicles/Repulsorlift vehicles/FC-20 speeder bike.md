@@ -1,8 +1,8 @@
 ---
 title: "FC-20 speeder bike"
 source: "https://starwars.fandom.com/wiki/FC-20_speeder_bike"
-revision: 15812309
-archived: 2026-12-02
+revision: 15906310
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Razalon products"
@@ -56,6 +56,9 @@ Maul used [[Probe droid|probe droids]] to find his targets, and then he programm
 ### Non-canon appearances
 
 - *[LEGO Star Wars: The Skywalker Saga](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Skywalker_Saga>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Legendary Lightsaber](<https://starwars.fandom.com/wiki/The_Legendary_Lightsaber>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 

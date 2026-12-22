@@ -4,8 +4,8 @@ aliases:
   - "Dauntless (Imperial II-class)"
   - "Dauntless (Imperial-class Star Destroyer)"
 source: "https://starwars.fandom.com/wiki/Dauntless_(Imperial-class)"
-revision: 15446393
-archived: 2026-12-02
+revision: 15904323
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Imperial II-class Star Destroyers"
@@ -70,7 +70,7 @@ The ***Dauntless*** was an[^Battlefront-II-1] [[Imperial II-class Star Destroyer
 
 ## Behind the scenes
 
-The *Dauntless* first appeared in *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)*, a [canon](<https://starwars.fandom.com/wiki/Canon>) video game that was developed by [DICE](<https://starwars.fandom.com/wiki/DICE>), [Motive Studios](<https://starwars.fandom.com/wiki/Motive_Studios>), and [Criterion Games](<https://starwars.fandom.com/wiki/Criterion_Games>) and published by [Electronic Arts](<https://starwars.fandom.com/wiki/Electronic_Arts>) on [November 17](<https://starwars.fandom.com/wiki/November_17>), [2017](<https://starwars.fandom.com/wiki/2017>).[^Battlefront-II-1] The *Dauntless* shares its name with the [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Dauntless (Imperial I-class)|*Dauntless*]][^Rogue-One-VD-5] that appeared in the [2016](<https://starwars.fandom.com/wiki/2016>) live-action film *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)*.[^Rogue-One-6] *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* depicts the *Dauntless* with an image used to represent an *Imperial II*-class Star Destroyer by the "[Starships of the Empire and the Rebellion](<https://starwars.fandom.com/wiki/Starships_of_the_Empire_and_the_Rebellion>)" issue of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>).[^Note-2]
+The *Dauntless* first appeared in *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)*, a [canon](<https://starwars.fandom.com/wiki/Canon>) video game that was developed by [DICE](<https://starwars.fandom.com/wiki/DICE>), [Motive Studios](<https://starwars.fandom.com/wiki/Motive_Studios>), and [Criterion Games](<https://starwars.fandom.com/wiki/Criterion_Games>) and published by [Electronic Arts](<https://starwars.fandom.com/wiki/Electronic_Arts>) on [November 17](<https://starwars.fandom.com/wiki/November_17>), [2017](<https://starwars.fandom.com/wiki/2017>).[^Battlefront-II-1] The *Dauntless* shares its name with the [[Imperial I-class Star Destroyer|*Imperial I*-class Star Destroyer]] [[Dauntless (Imperial I-class)|*Dauntless*]][^Rogue-One-VD-5] that appeared in the [2016](<https://starwars.fandom.com/wiki/2016>) live-action film *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)*.[^Rogue-One-6] *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* depicts the *Dauntless* with an image used to represent an *Imperial II*-class Star Destroyer by the "[Starships of the Empire and the Rebellion](<https://starwars.fandom.com/wiki/Starships_of_the_Empire_and_the_Rebellion>)" issue of [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>).[^Note-2]
 
 ## Appearances
 

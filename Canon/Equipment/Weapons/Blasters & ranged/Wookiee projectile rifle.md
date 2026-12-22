@@ -45,7 +45,7 @@ In [[19 BBY]], towards the end of the [[Clone Wars]] between the [[Galactic Repu
 
 ## Behind the scenes
 
-The Wookiee projectile rifle first appeared, albeit unnamed, in [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>).[^RotS-2] It was later named in [Altaya's](<https://starwars.fandom.com/wiki/De_Agostini>) "[Blasters and Ranged Weapons](<https://starwars.fandom.com/wiki/Blasters_and_Ranged_Weapons>)" reference book, released exclusively in France on [February 23](<https://starwars.fandom.com/wiki/February_23>), [2021](<https://starwars.fandom.com/wiki/2021>).[^Blasters-and-Firearms-1]
+The Wookiee projectile rifle first appeared, albeit unnamed, in [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>).[^RotS-2] It was later named in Altaya's "[Blasters and Ranged Weapons](<https://starwars.fandom.com/wiki/Blasters_and_Ranged_Weapons>)" reference book, released exclusively in France on [February 23](<https://starwars.fandom.com/wiki/February_23>), [2021](<https://starwars.fandom.com/wiki/2021>).[^Blasters-and-Firearms-1]
 
 ## Appearances
 

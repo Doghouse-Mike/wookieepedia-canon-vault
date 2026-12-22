@@ -1,3 +1,4 @@
+# Weapons, armour and gear, grouped like the FFG wiki.
 properties:
   weapon_class:
     displayName: Class
@@ -6,7 +7,7 @@ views:
     name: Canon weapons
     filters:
       and:
-        - file.inFolder("Canon/Equipment/Weapons")
+        - 'file.inFolder("Canon/Equipment/Weapons")'
     groupBy:
       property: weapon_class
       direction: ASC
@@ -26,8 +27,8 @@ views:
     name: Canon armour & clothing
     filters:
       and:
-        - file.inFolder("Canon/Equipment")
-        - kind == "Armour" || kind == "Clothing"
+        - 'file.inFolder("Canon/Equipment")'
+        - 'kind == "Armour" || kind == "Clothing"'
     groupBy:
       property: kind
       direction: ASC
@@ -46,7 +47,7 @@ views:
     name: Canon technology
     filters:
       and:
-        - file.inFolder("Canon/Equipment/Technology")
+        - 'file.inFolder("Canon/Equipment/Technology")'
     groupBy:
       property: type
       direction: ASC

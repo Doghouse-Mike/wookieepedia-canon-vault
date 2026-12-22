@@ -310,7 +310,7 @@ A deleted scene for "Nightsisters" has [[Ahsoka Tano]],[^Complete-Season-Three-2
 [^Trivia-8-30]: ["Nightsisters" Trivia Gallery](https://www.starwars.com/series/clone-wars/nightsisters-trivia-gallery) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200220205533/https://www.starwars.com/series/clone-wars/nightsisters-trivia-gallery)) (Slide 8)
 [^Anakin-Skywalker-31]: [Anakin Skywalker](https://www.starwars.com/databank/anakin-skywalker) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220805133855/https://www.starwars.com/databank/anakin-skywalker))
 [^Halcyon-3-Marvel-32]: [Star Wars: The Halcyon Legacy (2022) #3](https://www.marvel.com/comics/issue/96846/star_wars_the_halcyon_legacy_2022_3) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20220511154846/https://www.marvel.com/comics/issue/96846/star_wars_the_halcyon_legacy_2022_3))
-[^Altaya-33]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-33]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 In other languages
 

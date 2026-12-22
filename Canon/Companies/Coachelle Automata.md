@@ -1,8 +1,8 @@
 ---
 title: "Coachelle Automata"
 source: "https://starwars.fandom.com/wiki/Coachelle_Automata"
-revision: 15402834
-archived: 2026-12-02
+revision: 15897410
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Coachelle Automata products"
@@ -26,7 +26,11 @@ tags:
 
 ## Behind the scenes
 
-Coachelle Automata was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>).[^R2-38-3] The [company](<https://starwars.fandom.com/wiki/Coachelle_Automata/Legends>) originated in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>), where it was first mentioned in the [2009](<https://starwars.fandom.com/wiki/2009>) reference book [*Star Wars: The Clone Wars: Visual Guide Ultimate Battles*](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_Visual_Guide:_Ultimate_Battles>), which was written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^TCWVG-4]
+Coachelle Automata was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>) magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>).[^R2-38-3] The [company](<https://starwars.fandom.com/wiki/Coachelle_Automata/Legends>) originated in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>), where it was first mentioned in the [2009](<https://starwars.fandom.com/wiki/2009>) reference book [*Star Wars: The Clone Wars: Visual Guide Ultimate Battles*](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_Visual_Guide:_Ultimate_Battles>), which was written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^TCWVG-4]
+
+## Appearances
+
+- *[Smugglers and Scoundrels: The Race for Jabba's Bounty](<https://starwars.fandom.com/wiki/Smugglers_and_Scoundrels:_The_Race_for_Jabba's_Bounty>)* (Mentioned only)
 
 ## Sources
 

@@ -19,7 +19,7 @@ tags:
 > [!infobox|battle300] Colonization of Malastare
 > | | |
 > |---|---|
-> | Date | [[Standard century\|Hundreds]] of [[Standard year\|years]] prior to the [[Imperial Era]], during the [[Old Republic-era]][^Special-Mods-1] |
+> | Date | [[Standard century\|Hundreds]] of [[Standard year\|years]] prior to the [[Imperial Era]], during the Old Republic-era[^Special-Mods-1] |
 > | Place | [[Malastare]][^Special-Mods-1] |
 > | Outcome | [[Galactic Senate\|Old Republic Senate]] passes the [[Gran Protectorate Act]], allowing the [[Gran]] to colonize the [[Planet\|planet]][^Special-Mods-1] |
 

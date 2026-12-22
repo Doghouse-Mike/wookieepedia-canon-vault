@@ -1,8 +1,8 @@
 ---
 title: "Sandwich"
 source: "https://starwars.fandom.com/wiki/Sandwich"
-revision: 15818635
-archived: 2026-12-03
+revision: 15899991
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Food"
@@ -63,6 +63,9 @@ During the [[High Republic Era]], [[Yoda]] made a type of sandwich called a [[Sw
    *[LEGO Star Wars: Droid Tales](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Droid_Tales>)* — "[Exit from Endor](<https://starwars.fandom.com/wiki/Exit_from_Endor>)" (Mentioned only)
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[Return to the Wheel](<https://starwars.fandom.com/wiki/Return_to_the_Wheel>)"
 - "[Who's Hungry?](<https://starwars.fandom.com/wiki/Who's_Hungry?>)" — [*LEGO Life Magazine* September/October 2018](<https://starwars.fandom.com/wiki/LEGO_Magazine>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Trust Exercise!](<https://starwars.fandom.com/wiki/Trust_Exercise!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>) (Mentioned only)
 
 ## Sources
 
@@ -98,4 +101,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B5%E3%83%B3%E3%83%89%E3%82%A4%E3%83%83%E3%83%81)
 
 - Related categories:
-- Sandwiches
+- [Sandwiches](<https://starwars.fandom.com/wiki/Category:Sandwiches>)

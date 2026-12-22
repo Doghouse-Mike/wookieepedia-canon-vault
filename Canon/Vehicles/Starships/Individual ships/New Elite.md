@@ -1,8 +1,8 @@
 ---
 title: "New Elite"
 source: "https://starwars.fandom.com/wiki/New_Elite"
-revision: 15879386
-archived: 2026-12-02
+revision: 15889454
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Corvettes"
@@ -83,6 +83,7 @@ The original concept art by Erik Tiemens
 
 ## Sources
 
+- [Inside *Star Wars: The High Republic*: Meet the Ships and Vehicles](https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20201211200745/https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles)) (Original concept art only)
 - *[The Art of Star Wars: The High Republic: Volume I](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_High_Republic:_Volume_I>)* (First pictured)
 - *[Star Wars: The High Republic: Chronicles of the Jedi](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic:_Chronicles_of_the_Jedi>)*
 - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* (Indirect mention only)

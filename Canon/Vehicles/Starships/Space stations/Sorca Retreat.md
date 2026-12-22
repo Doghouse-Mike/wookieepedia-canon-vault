@@ -40,7 +40,7 @@ The **Sorca Retreat** was a [[Space station|space station]] located near [[Binar
 
 ## Behind the scenes
 
-The "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)" booklet of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* series placed the Sorca Retreat in the [[Outer Rim Territories]], but this was later overridden by the "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)" appendix that moved it to the [[Inner Rim Territories]].
+The "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)" booklet of De Agostini's *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* series placed the Sorca Retreat in the [[Outer Rim Territories]], but this was later overridden by the "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)" appendix that moved it to the [[Inner Rim Territories]].
 
 ## Appearances
 

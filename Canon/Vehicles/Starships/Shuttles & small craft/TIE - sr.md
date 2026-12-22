@@ -46,7 +46,7 @@ The TIE/sr was first mentioned in "[TIE Fighters](<https://starwars.fandom.com/w
 ## Notes and references
 
 [^TIE-Fighters-1]: "[TIE Fighters](<https://starwars.fandom.com/wiki/TIE_Fighters_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^De-Agostini-2]: [Official Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
+[^De-Agostini-2]: [Official Star Wars Encyclopedia](https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars) on De Agostini's [official Spain website](https://www.planetadeagostini.es) ([backup link](https://web.archive.org/web/20240720071359/https://www.planetadeagostini.es/libros-comics/enciclopedia-star-wars))
 [^PL-SWCCG-3]: [*Star Wars* Customizable Card Game](<https://starwars.fandom.com/wiki/Star_Wars_Customizable_Card_Game>) — *[Premiere Limited](<https://starwars.fandom.com/wiki/Premiere_Limited>)* Card: [TIE Scout](https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/tiescout.gif) ([backup link](https://web.archive.org/web/20210225213307/https://res.starwarsccg.org/cardlists/images/starwars/Premiere-Dark/large/tiescout.gif))
 [^Episode-IX-4]: [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>)
 [^HttE-1-5]: [*Heir to the Empire* 1](<https://starwars.fandom.com/wiki/Heir_to_the_Empire_1>)

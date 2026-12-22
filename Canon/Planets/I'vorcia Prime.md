@@ -133,7 +133,7 @@ I'vorcia Prime first appeared in a flashback scene of the [Marvel](<https://star
 
 ## Sources
 
-- *[[Black Spire Trivia]]*
+- *[Black Spire Trivia](<https://starwars.fandom.com/wiki/Black_Spire_Trivia>)*
 - [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel)) (First identified as I'vorcia) (Appears as point(s) on [[The galaxy|galactic]] map(s))
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 107](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_107>)
 - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
@@ -152,7 +152,7 @@ I'vorcia Prime first appeared in a flashback scene of the [Marvel](<https://star
 [^Bestiary-7]: *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
 [^OSWM-8]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 107](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_107>)
 [^Marvel-9]: [Star Wars: Galaxy's Edge (2019) #1](https://www.marvel.com/comics/issue/75139/star_wars_galaxys_edge_2019_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190423053644/https://www.marvel.com/comics/issue/75139/star_wars_galaxys_edge_2019_1))
-[^BST-10]: *[[Black Spire Trivia]]*
+[^BST-10]: *[Black Spire Trivia](<https://starwars.fandom.com/wiki/Black_Spire_Trivia>)*
 
 In other languages
 

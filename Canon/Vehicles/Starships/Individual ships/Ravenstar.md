@@ -1,8 +1,8 @@
 ---
 title: "Ravenstar"
 source: "https://starwars.fandom.com/wiki/Ravenstar"
-revision: 15461319
-archived: 2026-12-02
+revision: 15906449
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Starships"
@@ -26,7 +26,7 @@ The ***Ravenstar*** was a [[Starship|starship]] flown by the [[Scout|explorer]] 
 
 ## Behind the scenes
 
-The *Ravenstar* was created for [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>), which opened to guests at [Disneyland](<https://starwars.fandom.com/wiki/Disneyland>) on [May 31](<https://starwars.fandom.com/wiki/May_31>), [2019](<https://starwars.fandom.com/wiki/2019>).[^GEStaff-1] The ship first appeared in the story "[The Skiff & the Galleons](<https://starwars.fandom.com/wiki/The_Skiff_&_the_Galleons>)," which was published in the Galaxy's Edge edition of *[Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>)* written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>). The art of the story, that included a picture of the Ravenstar, was illustrated by [Grant Griffin](<https://starwars.fandom.com/wiki/Grant_Griffin>).[^The-Skiff-the-Galleons-2]
+The *Ravenstar* was created for [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>), which opened to guests at [Disneyland](<https://starwars.fandom.com/wiki/Disneyland>) on [May 31](<https://starwars.fandom.com/wiki/May_31>), [2019](<https://starwars.fandom.com/wiki/2019>).[^GEStaff-1] The ship first appeared in the story "[The Skiff & the Galleons](<https://starwars.fandom.com/wiki/The_Skiff_&_the_Galleons>)," which was published in the Galaxy's Edge edition of *[Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>)* written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>). The art of the story, which included a picture of the Ravenstar, was illustrated by [Grant Griffin](<https://starwars.fandom.com/wiki/Grant_Griffin>).[^The-Skiff-the-Galleons-2]
 
 ## Appearances
 

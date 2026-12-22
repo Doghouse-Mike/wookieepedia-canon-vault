@@ -1,8 +1,8 @@
 ---
 title: "Demlin scale"
 source: "https://starwars.fandom.com/wiki/Demlin_scale"
-revision: 11331344
-archived: 2026-12-02
+revision: 15888109
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Consumables"
@@ -23,3 +23,7 @@ Demlin scale
 ## Notes and references
 
 [^Tales-1]: *[Star Wars: Tales from the Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge>)*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%87%E3%83%A0%E3%83%AA%E3%83%B3%E3%81%AE%E9%B1%97)

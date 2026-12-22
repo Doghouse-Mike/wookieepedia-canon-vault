@@ -1,8 +1,8 @@
 ---
 title: "Rebel sentry"
 source: "https://starwars.fandom.com/wiki/Rebel_sentry"
-revision: 15051377
-archived: 2026-12-02
+revision: 15899988
+archived: 2026-12-21
 categories:
   - "Category - Alliance to Restore the Republic organizations"
   - "Category - Canon articles"
@@ -43,6 +43,12 @@ The Rebel sentry made a re-appearance in the first *Star Wars* [anthology film](
 - [*Star Wars: A New Hope* junior novelization](<https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope_(paperback_novel)>)
 - "[Desert Son](<https://starwars.fandom.com/wiki/Desert_Son>)" — *[From a Certain Point of View](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View>)* (and [audiobook](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View_(audiobook)>))
 - [*Princess Leia* 5](<https://starwars.fandom.com/wiki/Princess_Leia_5>)
+
+### Non-canon appearances
+
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Trust Exercise!](<https://starwars.fandom.com/wiki/Trust_Exercise!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 

@@ -4,8 +4,8 @@ aliases:
   - "Operation: Cinder"
   - "Operation Cinder"
 source: "https://starwars.fandom.com/wiki/Operation:_Cinder"
-revision: 15884887
-archived: 2026-12-02
+revision: 15896048
+archived: 2026-12-21
 categories:
   - "Category - Artificial disasters"
   - "Category - Campaigns in the Colonies"
@@ -162,6 +162,8 @@ On [[Morak]] in [[9 ABY]], [[Valin Hess]] would offer a toast to Operation: Cind
 
 Decades after the implementation of Operation: Cinder, the bombardment campaign's effects continued to be felt. Kestro on Vardos frequently rained with atmospheric ash at the start of the [[First Order-Resistance War]].[^Battlefront-II-9]
 
+Soon after the reborn Emperor Palpatine announced his return via the [[Exegol Broadcast]], the newly-promoted [[Allegiant General]] [[Enric Pryde]] was directed by Palpatine to guide the First Order [[Supreme Leader]] [[Ben Solo|Kylo Ren]] to the Jakku Observatory, justifying its relevance in Operation Cinder and the Emperor's previous plans as a possibility Kylo could not ignore. Palpatine then utilized equipment such as an active Sentinel Droid to mislead and further provoke Kylo Ren, whilst transmitting a separate transmission to threaten the accompanying [[Knights of Ren]] to reenter into his service. After defeating the droid, Kylo speculated upon the possibility that the beheaded Sentinel Droid alone had sent the broadcast. Doubts however continued in his mind, and so he proceeded to visit other sites relevant to the Emperor's plans, including the [[Emperor's Observatory]] on [[Pillio]].[^Fall-of-Kylo-Ren-5-24]
+
 ## Behind the scenes
 
 > "*Operation Cinder therefore resembled both the 'Nero Decree' issued by Adolf Hitler aimed at destroying German infrastructure in March 1945 and his belief that 'the population of Berlin should share his suicide.'*"
@@ -169,7 +171,7 @@ Decades after the implementation of Operation: Cinder, the bombardment campaign'
 > ―Doctor Chris Kempshall, *The History and Politics of Star Wars*
 >
 
-Operation: Cinder first appeared in the [second issue](<https://starwars.fandom.com/wiki/Shattered_Empire_2>) of the [Marvel](<https://starwars.fandom.com/wiki/Marvel_Comics>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series *[Star Wars: Shattered Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Shattered_Empire>)*, written by [Greg Rucka](<https://starwars.fandom.com/wiki/Greg_Rucka>),[^Shattered-Empire-2-2] and released on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2015](<https://starwars.fandom.com/wiki/2015>).[^PREVIEWSworld-25] When asked, *[Star Wars: Uprising](<https://starwars.fandom.com/wiki/Star_Wars:_Uprising>)* writer [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) affirmed that there was a good chance that they would have showed the video game addressing the events of Operation: Cinder eventually had it not been cancelled when it did.[^Operation-Cinder-Tweet-26] Doctor [Chris Kempshall](<https://starwars.fandom.com/wiki/Chris_Kempshall>), who went onto become an official *Star Wars* author,[^Rise-21] compared Operation: Cinder to the actions of [German dictator](https://en.wikipedia.org/wiki/F%C3%BChrer) [Adolf Hitler](https://en.wikipedia.org/wiki/Adolf_Hitler) towards the end of [World War II](https://en.wikipedia.org/wiki/World_War_II)—in which time Hitler believed that the people of Germany's capital, Berlin, "should share in his suicide"—in his book *The History and Politics of Star Wars*. In particular, Kempshall pointed to the [Nero Decree](https://en.wikipedia.org/wiki/Nero_Decree) as a historical parallel to Operation: Cinder.[^PoliticsofSW-24]
+Operation: Cinder first appeared in the [second issue](<https://starwars.fandom.com/wiki/Shattered_Empire_2>) of the [Marvel](<https://starwars.fandom.com/wiki/Marvel_Comics>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series *[Star Wars: Shattered Empire](<https://starwars.fandom.com/wiki/Star_Wars:_Shattered_Empire>)*, written by [Greg Rucka](<https://starwars.fandom.com/wiki/Greg_Rucka>),[^Shattered-Empire-2-2] and released on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2015](<https://starwars.fandom.com/wiki/2015>).[^PREVIEWSworld-26] When asked, *[Star Wars: Uprising](<https://starwars.fandom.com/wiki/Star_Wars:_Uprising>)* writer [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) affirmed that there was a good chance that they would have showed the video game addressing the events of Operation: Cinder eventually had it not been cancelled when it did.[^Operation-Cinder-Tweet-27] Doctor [Chris Kempshall](<https://starwars.fandom.com/wiki/Chris_Kempshall>), who went onto become an official *Star Wars* author,[^Rise-21] compared Operation: Cinder to the actions of [German dictator](https://en.wikipedia.org/wiki/F%C3%BChrer) [Adolf Hitler](https://en.wikipedia.org/wiki/Adolf_Hitler) towards the end of [World War II](https://en.wikipedia.org/wiki/World_War_II)—in which time Hitler believed that the people of Germany's capital, Berlin, "should share in his suicide"—in his book *The History and Politics of Star Wars*. In particular, Kempshall pointed to the [Nero Decree](https://en.wikipedia.org/wiki/Nero_Decree) as a historical parallel to Operation: Cinder.[^PoliticsofSW-25]
 
 ## Appearances
 
@@ -219,9 +221,10 @@ Operation: Cinder first appeared in the [second issue](<https://starwars.fandom.
 [^Rise-21]: *[Star Wars: The Rise and Fall of the Galactic Empire](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_and_Fall_of_the_Galactic_Empire>)*
 [^Lost-Stars-22]: *[Lost Stars](<https://starwars.fandom.com/wiki/Lost_Stars>)*
 [^VGMando-23]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
-[^PoliticsofSW-24]: Doctor [Chris Kempshall](<https://starwars.fandom.com/wiki/Chris_Kempshall>). *The History and Politics of Star Wars: Death Stars and Democracy*, Taylor & Francis, 2022. ISBN 9781351382700.
-[^PREVIEWSworld-25]: [Journey To Star Wars: The Force Awakens - Shattered Empire (2015) #2](https://www.marvel.com/comics/issue/52680/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180308062841/https://www.marvel.com/comics/issue/52680/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_2))
-[^Operation-Cinder-Tweet-26]: [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) ([@AlexanderMFreed](https://twitter.com/AlexanderMFreed)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/AlexanderMFreed/status/1590015608242200577)): "I love Uprising! I can't say a whole lot about plans for unreleased content, unfortunately. Good chance we'd have tied into the Cinder mention eventually, but it wasn't a huge element we were building toward. Was very sad Chapter 3 never came out... some of my favorite stuff." ([backup link](https://megalodon.jp/2026-1123-2343-06/https://x.com:443/AlexanderMFreed/status/1590015608242200577)) — [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) talks about Operation Cinder's connection with *Uprising*.
+[^Fall-of-Kylo-Ren-5-24]: [*The Fall of Kylo Ren* 5](<https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_5>)
+[^PoliticsofSW-25]: Doctor [Chris Kempshall](<https://starwars.fandom.com/wiki/Chris_Kempshall>). *The History and Politics of Star Wars: Death Stars and Democracy*, Taylor & Francis, 2022. ISBN 9781351382700.
+[^PREVIEWSworld-26]: [Journey To Star Wars: The Force Awakens - Shattered Empire (2015) #2](https://www.marvel.com/comics/issue/52680/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180308062841/https://www.marvel.com/comics/issue/52680/journey_to_star_wars_the_force_awakens_-_shattered_empire_2015_2))
+[^Operation-Cinder-Tweet-27]: [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) ([@AlexanderMFreed](https://twitter.com/AlexanderMFreed)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/AlexanderMFreed/status/1590015608242200577)): "I love Uprising! I can't say a whole lot about plans for unreleased content, unfortunately. Good chance we'd have tied into the Cinder mention eventually, but it wasn't a huge element we were building toward. Was very sad Chapter 3 never came out... some of my favorite stuff." ([backup link](https://megalodon.jp/2026-1123-2343-06/https://x.com:443/AlexanderMFreed/status/1590015608242200577)) — [Alexander Freed](<https://starwars.fandom.com/wiki/Alexander_Freed>) talks about Operation Cinder's connection with *Uprising*.
 
 \
 
@@ -244,4 +247,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Kor_Operasyonu)
 
 - Related categories:
-- Battles of Operation: Cinder
+- [Battles of Operation: Cinder](<https://starwars.fandom.com/wiki/Category:Battles_of_Operation:_Cinder>)

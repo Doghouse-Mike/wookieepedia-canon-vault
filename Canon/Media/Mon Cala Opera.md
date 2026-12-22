@@ -1,8 +1,8 @@
 ---
 title: "Mon Cala Opera"
 source: "https://starwars.fandom.com/wiki/Mon_Cala_Opera"
-revision: 15816763
-archived: 2026-12-02
+revision: 15905668
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Operas"
@@ -34,7 +34,7 @@ At one point, the [[Karkarodon]] [[Rufork Tamson]] joined the opera players and 
 
 ## Behind the scenes
 
-Mon Cala Opera was mentioned in *[Dawn of Rebellion](<https://starwars.fandom.com/wiki/Dawn_of_Rebellion>)*, a [2018](<https://starwars.fandom.com/wiki/2018>) roleplaying sourcebook published by [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>) for the *[Star Wars Roleplaying](<https://starwars.fandom.com/wiki/Star_Wars_Roleplaying>)* game.[^Dawn-1] [Mon Cal Opera](<https://starwars.fandom.com/wiki/Mon_Cal_Opera>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, being first mentioned in the [2006](<https://starwars.fandom.com/wiki/2006>) novel *[Republic Commando: Triple Zero](<https://starwars.fandom.com/wiki/Republic_Commando:_Triple_Zero>)*, the second in the [*Star Wars: Repbulic Commando*](<https://starwars.fandom.com/wiki/Star_Wars:_Republic_Commando_(novel_series)>) series, written by [Karen Traviss](<https://starwars.fandom.com/wiki/Karen_Traviss>).[^Origin-5]
+Mon Cala Opera was first mentioned in *[Dawn of Rebellion](<https://starwars.fandom.com/wiki/Dawn_of_Rebellion>)*, a [2018](<https://starwars.fandom.com/wiki/2018>) roleplaying sourcebook published by [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>) for the *[Star Wars Roleplaying](<https://starwars.fandom.com/wiki/Star_Wars_Roleplaying>)* game.[^Dawn-1] [Mon Cal Opera](<https://starwars.fandom.com/wiki/Mon_Cal_Opera>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, being first mentioned in the [2006](<https://starwars.fandom.com/wiki/2006>) novel *[Republic Commando: Triple Zero](<https://starwars.fandom.com/wiki/Republic_Commando:_Triple_Zero>)*, the second in the [*Star Wars: Repbulic Commando*](<https://starwars.fandom.com/wiki/Star_Wars:_Republic_Commando_(novel_series)>) series, written by [Karen Traviss](<https://starwars.fandom.com/wiki/Karen_Traviss>).[^Origin-5]
 
 ## Sources
 

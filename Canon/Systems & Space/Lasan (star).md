@@ -28,7 +28,7 @@ tags:
 
 ## Behind the scenes
 
-Lasan was first mentioned indirectly in the [*Star Wars Rebels* chapter book](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books>) *[Rise of the Rebels](<https://starwars.fandom.com/wiki/Rise_of_the_Rebels>)*, written by [Michael Kogge](<https://starwars.fandom.com/wiki/Michael_Kogge>) and published in [2014](<https://starwars.fandom.com/wiki/2014>).[^Rise-Rebels-4] In [2017](<https://starwars.fandom.com/wiki/2017>), the star received its name in the [thirty-fifth issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_35>) of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* magazine.[^HC-35-3]
+Lasan was first mentioned indirectly in the [*Star Wars Rebels* chapter book](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_chapter_books>) *[Rise of the Rebels](<https://starwars.fandom.com/wiki/Rise_of_the_Rebels>)*, written by [Michael Kogge](<https://starwars.fandom.com/wiki/Michael_Kogge>) and published in [2014](<https://starwars.fandom.com/wiki/2014>).[^Rise-Rebels-4] In [2017](<https://starwars.fandom.com/wiki/2017>), the star received its name in the [thirty-fifth issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_35>) of De Agostini's *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* magazine.[^HC-35-3]
 
 ## Appearances
 

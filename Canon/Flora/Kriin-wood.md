@@ -3,8 +3,8 @@ title: "Kriin-wood"
 aliases:
   - "Kriin-oak"
 source: "https://starwars.fandom.com/wiki/Kriin-wood"
-revision: 15333451
-archived: 2026-12-02
+revision: 15892554
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Plants of Alderaan"
@@ -31,6 +31,7 @@ Kriin-wood was first mentioned in [canon](<https://starwars.fandom.com/wiki/Cano
 
 - *[Unlimited Power](<https://starwars.fandom.com/wiki/Unlimited_Power>)* (First mentioned)
 - "[Core Worlds, Colonies, the Inner Rim and Expansion Region](<https://starwars.fandom.com/wiki/Core_Worlds,_Colonies,_the_Inner_Rim_and_Expansion_Region>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [*Star Wars: Darth Vader* 15](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_15_(magazine)>) [Planets: Alderaan](<https://starwars.fandom.com/wiki/Planets_(department)>)
 
 ## Notes and references
 

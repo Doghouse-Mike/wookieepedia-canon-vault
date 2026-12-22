@@ -31,4 +31,4 @@ Kites were mentioned in "[Core Worlds, Colonies, the Inner Rim and Expansion Reg
 
 [^CoreWorlds-1]: "[Core Worlds, Colonies, the Inner Rim and Expansion Region](<https://starwars.fandom.com/wiki/Core_Worlds,_Colonies,_the_Inner_Rim_and_Expansion_Region>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 [^Atkas-2]: *[Star Wars: Galactic Atlas: Updated Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas:_Updated_Edition>)*
-[^Altaya-3]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-3]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))

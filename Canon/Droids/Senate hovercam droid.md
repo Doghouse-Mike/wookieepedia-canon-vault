@@ -3,8 +3,8 @@ title: "Senate hovercam droid"
 aliases:
   - "Senate cam droid"
 source: "https://starwars.fandom.com/wiki/Senate_hovercam_droid"
-revision: 15818796
-archived: 2026-12-03
+revision: 15895516
+archived: 2026-12-21
 categories:
   - "Category - Cam droid models"
   - "Category - Canon articles"
@@ -72,6 +72,7 @@ The **Senate hovercam droids** were a type of [[Cam droid|cam droids]] used by t
 ### Non-canon appearances
 
 - *[Star Wars: Droid Tycoon](<https://starwars.fandom.com/wiki/Star_Wars:_Droid_Tycoon>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- *[Star Wars: Escape Vader](<https://starwars.fandom.com/wiki/Star_Wars:_Escape_Vader>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
 - *[Star Wars: Galactic Siege](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Siege>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
 
 ## Sources

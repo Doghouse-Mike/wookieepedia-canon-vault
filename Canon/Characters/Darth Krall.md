@@ -39,7 +39,7 @@ tags:
 > ―Yoda
 >
 
-**Darth Krall**, originally known as **Radaki**,[^Dooku-Jedi-Lost-script-4] was a [[Force-sensitive]][^Dooku-2] [[Vollick]][^Species-1] during the [[Old Republic-era]]. A former [[Jedi Master]] of the [[Jedi Order]], Radaki became part of what was later known as the [[Lost Twenty]] and was seduced by the [[Dark side of the Force|dark side of the Force]] as a result of his belief that the [[Jedi]] should retain their family ties and wealth. Having forsaken his allegiance to the Order, he adopted the name of [[Darth]] Krall and became a powerful [[Sith Lord]].[^Dooku-2]
+**Darth Krall**, originally known as **Radaki**,[^Dooku-Jedi-Lost-script-4] was a [[Force-sensitive]][^Dooku-2] [[Vollick]][^Species-1] during the Old Republic-era. A former [[Jedi Master]] of the [[Jedi Order]], Radaki became part of what was later known as the [[Lost Twenty]] and was seduced by the [[Dark side of the Force|dark side of the Force]] as a result of his belief that the [[Jedi]] should retain their family ties and wealth. Having forsaken his allegiance to the Order, he adopted the name of [[Darth]] Krall and became a powerful [[Sith Lord]].[^Dooku-2]
 
 As a [[Sith]], Krall wore a [[Color|black]] and red [[Cloak|cloak]] and wielded a [[Sith lightsaber]] with a golden [[Lightsaber hilt|hilt]].[^THR7-variant-reveal-5] Krall participated in the [[Battle of Wasted Years]], emerged victorious, and tamed the [[Nightmare Conjunction]]. His [[Lightsaber|lightsaber]] was stored in the [[Archive of Forbidden Artifacts]], a [[Bogan Collection]], at the [[Imperial Palace|Jedi Temple]] on [[Coruscant]].[^Dooku-2]
 

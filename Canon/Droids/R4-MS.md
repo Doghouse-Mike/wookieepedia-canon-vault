@@ -16,7 +16,7 @@ affiliation:
   - "[[Alliance to Restore the Republic]]"
   - "[[Rogue Squadron]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -34,7 +34,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^FB-1] |
 > | Product line | [[R-series]][^Squad-Goals-1-2] |
-> | Model | [[R4 astromech droid\|R4 astromech]][^Squad-Goals-1-2] |
+> | Model | R4 astromech[^Squad-Goals-1-2] |
 > | Class | [[Astromech droid]][^Squad-Goals-1-2] |
 > | **Technical specifications** | |
 > | Plating color | [[Color\|White]] with black stripes[^Squad-Goals-1-2] |
@@ -47,7 +47,7 @@ tags:
 > ―R4-MS and Ibti Myrak, Cilpar system
 >
 
-**R4-MS**,[^Squad-Goals-2-3] also known as **Em-Ess**, was an [[R4 astromech droid]] who served in [[Rogue Squadron]] as part of the [[Alliance to Restore the Republic]] during the [[Galactic Civil War]].
+**R4-MS**,[^Squad-Goals-2-3] also known as **Em-Ess**, was an R4 astromech droid who served in [[Rogue Squadron]] as part of the [[Alliance to Restore the Republic]] during the [[Galactic Civil War]].
 
 When Rogue Squadron [[Destruction of the Taris shipyards|attacked]] an [[Galactic Empire|Imperial]] [[Shipyard|shipyard]] in the [[Taris system]], R4-MS occupied the socket of [[Rogue Five]] [[Ibti Myrak]]'s [[T-65B X-wing starfighter]]. Three days later, during an [[Attack in the Cilpar system|attack]] by [[Draedan]] pirates on the [[Rebel Alliance Navy|Alliance Fleet]] in the [[Cilpar system]], Rogue Squadron launched in their [[X-wing starfighter|X-wings]] to protect the cruisers. Going against orders from [[Rogue Leader]], [[Commander]] [[Luke Skywalker]], Myrak decided to leave formation and chase after a pirate vessel that attempted to escape, however R4-MS warned Myrak of a pirate ambush. Fortunately for Myrak and R4-MS, Skywalker and the rest of Rogue Squadron came to their rescue and destroyed the pirates.[^Squad-Goals-1-2]
 
@@ -66,7 +66,7 @@ R4-MS first appeared under the nickname "Em-Ess" in "[Squad Goals, Part One](<ht
 
 ## Notes and references
 
-[^FB-1]: According to  Star Wars Rebels ([@starwarsrebels](https://www.facebook.com/starwarsrebels)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/starwarsrebels/photos/a.230754950414469.1073741828.180356405454324/504590596364235) on [October 16](<https://starwars.fandom.com/wiki/October_16>), [2014](<https://starwars.fandom.com/wiki/2014>)): "When Grand Moff Tarkin ordered the destruction of the primary communications tower on Lothal, the Empire used courier droids as a means to physically transport data." (screenshot), [[R4 astromech droid|R4 astromechs]] were manufactured by [[Industrial Automaton]].
+[^FB-1]: According to  Star Wars Rebels ([@starwarsrebels](https://www.facebook.com/starwarsrebels)) on [Facebook](https://en.wikipedia.org/wiki/Facebook) ([post](https://www.facebook.com/starwarsrebels/photos/a.230754950414469.1073741828.180356405454324/504590596364235) on [October 16](<https://starwars.fandom.com/wiki/October_16>), [2014](<https://starwars.fandom.com/wiki/2014>)): "When Grand Moff Tarkin ordered the destruction of the primary communications tower on Lothal, the Empire used courier droids as a means to physically transport data." (screenshot), R4 astromechs were manufactured by [[Industrial Automaton]].
 [^Squad-Goals-1-2]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[Squad Goals, Part One](<https://starwars.fandom.com/wiki/Squad_Goals,_Part_One>)" — [*Star Wars Adventures* (2020) 11](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_11>)
 [^Squad-Goals-2-3]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[Squad Goals, Part 2](<https://starwars.fandom.com/wiki/Squad_Goals,_Part_2>)" — [*Star Wars Adventures* (2020) 12](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_12>)
 [^Squad-Goals-1-Date-4]: [Star Wars Adventures (2020-) #11](https://web.archive.org/web/20210911093540/https://www.comixology.com/Star-Wars-Adventures-2020-11/digital-comic/957990) on the official [comiXology](https://en.wikipedia.org/wiki/ComiXology) [website](https://www.comixology.com)  ([original site](https://www.comixology.com/Star-Wars-Adventures-2020-11/digital-comic/957990) is defunct)

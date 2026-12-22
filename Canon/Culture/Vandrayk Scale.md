@@ -1,8 +1,8 @@
 ---
 title: "Vandrayk Scale"
 source: "https://starwars.fandom.com/wiki/Vandrayk_Scale"
-revision: 14349025
-archived: 2026-12-03
+revision: 15893762
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Measurement scales"
@@ -37,7 +37,7 @@ The Vandrayk Scale was mentioned in the short story "[Lord Vader Will See You No
 [^LVWSYN-1]: "[Lord Vader Will See You Now](<https://starwars.fandom.com/wiki/Lord_Vader_Will_See_You_Now>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
 [^USWNE-2]: *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
 [^Timelines-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
-[^Faraway-4]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
+[^Faraway-4]: [*Star Wars: Knights of the Old Republic #18*](https://www.farawaypress.com/comics/swknights/swkotor18.html) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20170211064659/https://www.farawaypress.com/comics/swknights/swkotor18.html))
 [^KOTOR-18-5]: [*Knights of the Old Republic* 18](<https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_18>)
 [^KOTOR-3-6]: [*Knights of the Old Republic* 3](<https://starwars.fandom.com/wiki/Knights_of_the_Old_Republic_3>)
 [^DH-7]: [Star Wars: Knights of the Old Republic #3](https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3) on [Dark Horse Comics](<https://starwars.fandom.com/wiki/Dark_Horse_Comics>)' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20200629171725/https://www.darkhorse.com/Comics/12-878/Star-Wars-Knights-of-the-Old-Republic-3))

@@ -18,7 +18,7 @@ tags:
 > |---|---|
 > | **Chronological information** | |
 > | Years | c. [[25,025 BBY]][^Timelines-1] |
-> | Subsequent | [[Old Republic-era]][^Eras-2] |
+> | Subsequent | Old Republic-era[^Eras-2] |
 > | **Facts and statistics** | |
 > | Important events | • The [[Jedi Order]] is founded[^Timelines-1]<br>• [[Huyang]] is created[^Timelines-1] |
 

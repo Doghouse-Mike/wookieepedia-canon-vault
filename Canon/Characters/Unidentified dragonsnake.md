@@ -1,8 +1,8 @@
 ---
 title: "Unidentified dragonsnake"
 source: "https://starwars.fandom.com/wiki/Unidentified_dragonsnake"
-revision: 15750520
-archived: 2026-12-03
+revision: 15891953
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Dagobah residents"
@@ -21,6 +21,8 @@ tags:
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/King_of_the_Dragonsnakes>)
 
 > [!infobox|character] Unidentified dragonsnake
+> ![UnidentifiedDragonsnake-AcmeArtPrints|250](https://static.wikia.nocookie.net/starwars/images/5/56/UnidentifiedDragonsnake-AcmeArtPrints.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Biographical information** | |
@@ -66,3 +68,7 @@ A **dragonsnake** lived on [[Dagobah]] during the [[Galactic Civil War]].[^ESB-2
 [^JTS-1]: [*Star Wars: Journey Through Space*](<https://starwars.fandom.com/wiki/Star_Wars:_Journey_Through_Space_(2015)>)
 [^ESB-2]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 [^Galactic-Atlas-3]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
+
+## Eternal links
+
+- [What Lies Beneath](https://www.acmearchivesdirect.com/products/what-lies-beneath-peter-ferk) on [Acme Archives Direct](<https://starwars.fandom.com/wiki/Acme_Archives_Direct>)'s [official website](https://www.acmearchivesdirect.com) (**[backup link](https://web.archive.org/web/20261209045749/https://www.acmearchivesdirect.com/products/what-lies-beneath-peter-ferk)**)

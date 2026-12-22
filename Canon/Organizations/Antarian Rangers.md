@@ -28,7 +28,7 @@ The **Antarian Rangers** was a [[Law enforcement agency|security force]] that wa
 
 ## Behind the scenes
 
-Tha Antarian Rangers was mentioned in the [second issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_2>), published in [2016](<https://starwars.fandom.com/wiki/2016>) by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>), of the fortnightly magazine *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)*.[^HC-2-1]
+Tha Antarian Rangers was mentioned in the [second issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_2>), published in [2016](<https://starwars.fandom.com/wiki/2016>) by De Agostini, of the fortnightly magazine *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)*.[^HC-2-1]
 
 ## Sources
 

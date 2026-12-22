@@ -1,8 +1,8 @@
 ---
 title: "31 BBY"
 source: "https://starwars.fandom.com/wiki/31_BBY"
-revision: 15798182
-archived: 2026-12-02
+revision: 15899287
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Years in the Republic Era"
@@ -65,7 +65,7 @@ tags:
 
 ## Notes and references
 
-| [^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). Since the invasion is dated to [[32 BBY]], the year prior, by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*, and Palpatine is still Chancellor 10 years later in [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>), then Palpatine is obviously still the chancellor in 31 BBY.
+| [^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). Since the invasion is dated to [[32 BBY]], one year prior, by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*, and Palpatine is still Chancellor nine years later in [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>), he remained in office during 31 BBY.
 [^Visual-Guide-2]: *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
 [^Solo-Visual-Guide-3]: *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*
 [^Era1-4]: *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)* dates the beginning and end of the [[Republic Era]] respectively to approximately 25,000 [[Standard year|years]] and nineteen years before the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to around [[25,000 BBY]] and [[19 BBY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.

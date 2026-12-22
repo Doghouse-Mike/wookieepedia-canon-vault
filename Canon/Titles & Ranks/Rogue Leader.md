@@ -1,8 +1,8 @@
 ---
 title: "Rogue Leader"
 source: "https://starwars.fandom.com/wiki/Rogue_Leader"
-revision: 15880640
-archived: 2026-12-03
+revision: 15896668
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Rogue Squadron personnel"
@@ -23,7 +23,7 @@ tags:
 > | | |
 > |---|---|
 > | **Historical information** | |
-> | Date established | By [[3 ABY]][^Galactic-Atlas-1] |
+> | Date established | By [[3 ABY]][^EpVDate-1] |
 > | **Organizational information** | |
 > | Government | [[Alliance to Restore the Republic]][^Episode-V-2] |
 > | Organization | [[Rogue Squadron]][^Episode-V-2] |
@@ -35,13 +35,19 @@ tags:
 > ―Wedge Antilles to Luke Skywalker
 >
 
-**Rogue Leader** was the [[Callsign|callsign]] attributed to the lead [[Pilot|pilot]] of the [[Alliance to Restore the Republic|Rebel Alliance's]] [[Starfighter|starfighter]] [[Squadron|squadron]], [[Rogue Squadron]]. In honor of Jyn Erso and her crew's sacrifice at Scarif, [[Luke Skywalker]] ordered for the specific "Rogue One" designation that they used to be retired. This led to Luke flying instead as Rogue Leader.[^FACPOV-3] He used the callsign in the defense of [[Hoth]]'s [[Echo Base]] when it was [[Battle of Hoth|besieged]] by the [[Galactic Empire|Empire]].[^Episode-V-2]
+**Rogue Leader** was the [[Callsign|callsign]] attributed to the lead [[Pilot|pilot]] of the [[Alliance to Restore the Republic|Rebel Alliance's]] [[Starfighter|starfighter]] [[Squadron|squadron]], [[Rogue Squadron]].
 
-Following the Battle of Hoth, [[Commander]] [[Wedge Antilles]] was made Rogue Leader as Skywalker took a leave of absence.[^Rebel-Files-4]
+## History
+
+[[Luke Skywalker]] established [[Rogue Squadron]] during the [[Battle of Mako-Ta]][^Star-Wars-52-3] in [[1 ABY]].[^Timelines-4] As leader of Rogue Squadron, Skywalker would take on the title of "Rogue Leader." In honor of [[Jyn Erso]] and her crew's sacrifice at the [[Battle of Scarif]], Skywalker ordered for the specific "[[Rogue One]]" designation that they used to be retired, which led to his decision to instead fly as "Rogue Leader."[^FACPOV-5] He used the callsign in the defense of [[Hoth]]'s [[Echo Base]] when it was [[Battle of Hoth|besieged]] by the [[Galactic Empire|Empire]][^Episode-V-2] in [[3 ABY]].[^EpVDate-1]
+
+Following the Battle of Hoth, [[Commander]] [[Wedge Antilles]] was made Rogue Leader.[^Rebel-Files-6] Initially, Antilles had simply been separated from Skywalker, leading to his placement in charge of what was to be the new Rogue Group, although he made it a point to reform [[Red Squadron (Rebel Alliance)|Red Squadron]] instead due to the losses sustained at Hoth. Together, they launched the [[Attack on an asteroid mining station|attack on an asteroid mining station]].[^Rendezvous-Point-7] After that, Rogue Squadron was officially reformed out of the new Red Squadron, with Antilles as its leader.[^Star-Pilots-8]
+
+While Antilles and Skywalker reunited at the [[Battle at Elessia]],[^Star-Wars-8-9] Antilles would continue to lead Rogue Squadron.[^Star-Pilots-8] While Skywalker still flew his fair share of rebel missions,[^SW-15-10][^Star-Wars-26-11][^Age-of-Rebellion-12] Skywalker found his path increasingly tied to his status as a [[Jedi]], resulting in a focus on that [[Jedi training (2)|training]] instead of flying with the Rogues. Further, Antilles suspected that [[Alliance High Command]] kept Skywalker separate from Rogue Squadron in order to try and avoid the wrath of the [[Sith Lord]] [[Anakin Skywalker|Darth Vader]], who was hunting Skywalker in specific.[^Star-Pilots-8] At some stage ahead of the [[Rescue of Han Solo|rescue of Han Solo]], Skywalker also took a leave of absence:[^Rebel-Files-6] beyond focusing on his Jedi training,[^Star-Pilots-8] he worked to take part in that rescue mission.[^ROTJ-13]
 
 ## Behind the scenes
 
-*[Star Wars: Battle Pod](<https://starwars.fandom.com/wiki/Star_Wars:_Battle_Pod>)* stated that an alternate title for the leader of Rogue Squadron was "Rogue One."[^BP-5] However, the later short story [Rogue Two](<https://starwars.fandom.com/wiki/Rogue_Two_(short_story)>) in *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)* established that the term "Rogue One" was retired.[^FACPOV-3] Being the more recent source, this article assumes Rogue Two is correct.
+*[Star Wars: Battle Pod](<https://starwars.fandom.com/wiki/Star_Wars:_Battle_Pod>)* stated that an alternate title for the leader of Rogue Squadron was "Rogue One."[^BP-14] However, the later short story [Rogue Two](<https://starwars.fandom.com/wiki/Rogue_Two_(short_story)>) in *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)* established that the term "Rogue One" was retired.[^FACPOV-5] Being the more recent source, this article assumes Rogue Two is correct.
 
 ## Appearances
 
@@ -78,11 +84,20 @@ Following the Battle of Hoth, [[Commander]] [[Wedge Antilles]] was made Rogue Le
 
 ## Notes and references
 
-[^Galactic-Atlas-1]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
+[^EpVDate-1]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>) to [[3 ABY]].
 [^Episode-V-2]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
-[^FACPOV-3]: "[Heroes of the Rebellion](<https://starwars.fandom.com/wiki/Heroes_of_the_Rebellion>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
-[^Rebel-Files-4]: *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
-[^BP-5]: *[Star Wars: Battle Pod](<https://starwars.fandom.com/wiki/Star_Wars:_Battle_Pod>)*
+[^Star-Wars-52-3]: [*Star Wars* (2015) 52](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_52>)
+[^Timelines-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
+[^FACPOV-5]: "[Heroes of the Rebellion](<https://starwars.fandom.com/wiki/Heroes_of_the_Rebellion>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
+[^Rebel-Files-6]: *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
+[^Rendezvous-Point-7]: "[Rendezvous Point](<https://starwars.fandom.com/wiki/Rendezvous_Point_(short_story)>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
+[^Star-Pilots-8]: *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
+[^Star-Wars-8-9]: [*Star Wars* (2020) 8](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_8>)
+[^SW-15-10]: [*Star Wars* (2020) 15](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_15>)
+[^Star-Wars-26-11]: [*Star Wars* (2020) 26](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_26>)
+[^Age-of-Rebellion-12]: [*Age of Rebellion - Luke Skywalker* 1](<https://starwars.fandom.com/wiki/Age_of_Rebellion_-_Luke_Skywalker_1>)
+[^ROTJ-13]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
+[^BP-14]: *[Star Wars: Battle Pod](<https://starwars.fandom.com/wiki/Star_Wars:_Battle_Pod>)*
 
 \
 

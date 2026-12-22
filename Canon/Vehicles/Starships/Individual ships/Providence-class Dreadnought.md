@@ -376,7 +376,7 @@ Later in the Outer Rim Sieges, Grievous commanded a fleet of six *Providence*-cl
 
 Jedi Master Plo Koon leads starfighter squadrons against three Providences.
 
-As the end of the war neared, the Republic sought to [[Battle of Cato Neimoidia|capitulate]] the planet Cato Neimoidia, seeing it as an instrumental goal that would help bring an end to the conflict.[^Complete-Locations-51] The [[Jedi High Council|Jedi Council]] dispatched Plo Koon[^Old-Friends-Not-Forgotten-50] to lead[^TCVDNE-52] the [[442nd Siege Battalion]][^EE-web-53] and ensure the planet's capture. Koon and Clone Captain [[Jag]] led starfighter squadrons[^Episode-III-15] against a trio of Separatist dreadnoughts and droid tri-fighters in the skies of Cato Neimoidia.[^Old-Friends-Not-Forgotten-50]
+As the end of the war neared, the Republic sought to [[Battle of Cato Neimoidia|capitulate]] the planet Cato Neimoidia, seeing it as an instrumental goal that would help bring an end to the conflict.[^Complete-Locations-51] The [[Jedi High Council|Jedi Council]] dispatched Plo Koon[^Old-Friends-Not-Forgotten-50] to lead[^TCVDNE-52] the [[442nd Siege Battalion]][^EE-web-53] and ensure the planet's capture. Koon and Clone Captain Jag led starfighter squadrons[^Episode-III-15] against a trio of Separatist dreadnoughts and droid tri-fighters in the skies of Cato Neimoidia.[^Old-Friends-Not-Forgotten-50]
 
 #### Battle of Coruscant
 

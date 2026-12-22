@@ -11,7 +11,7 @@ affiliation:
   - "[[Galactic Empire]]"
   - "[[Sith]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 product_line:
   - "[[R-series]]"
 continuity: "Canon"
@@ -27,7 +27,7 @@ tags:
 > | **Production information** | |
 > | Date destroyed | [[0 ABY]][^Darth-Vader-2-1] |
 > | Product line | [[R-series]][^Darth-Vader-2-1] |
-> | Model | [[R4 astromech droid]][^Darth-Vader-2-1] |
+> | Model | R4 astromech droid[^Darth-Vader-2-1] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Galactic Empire]][^Darth-Vader-2-1]<br>• [[Sith]][^Darth-Vader-2-1] |
 

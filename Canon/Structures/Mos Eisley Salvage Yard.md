@@ -27,7 +27,7 @@ The **Mos Eisley Salvage Yard** was a [[Salvage yard (2)|salvage yard]] located 
 
 ## Behind the scenes
 
-In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Mos Eisley Salvage Yard was mentioned in "[Labor, Repair and Miscellaneous Droids](<https://starwars.fandom.com/wiki/Labor,_Repair_and_Miscellaneous_Droids>)," a part of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) series,[^Encyclopedia-1] which was released on [June 29](<https://starwars.fandom.com/wiki/June_29>), [2022](<https://starwars.fandom.com/wiki/2022>).[^Altaya-2] The [yard](<https://starwars.fandom.com/wiki/Mos_Eisley_Salvage_Yard/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it appeared in the [1998](<https://starwars.fandom.com/wiki/1998>) video game *[Star Wars: DroidWorks](<https://starwars.fandom.com/wiki/Star_Wars:_DroidWorks>)*.[^Droidworks-3]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Mos Eisley Salvage Yard was mentioned in "[Labor, Repair and Miscellaneous Droids](<https://starwars.fandom.com/wiki/Labor,_Repair_and_Miscellaneous_Droids>)," a part of De Agostini's [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) series,[^Encyclopedia-1] which was released on [June 29](<https://starwars.fandom.com/wiki/June_29>), [2022](<https://starwars.fandom.com/wiki/2022>).[^Altaya-2] The [yard](<https://starwars.fandom.com/wiki/Mos_Eisley_Salvage_Yard/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it appeared in the [1998](<https://starwars.fandom.com/wiki/1998>) video game *[Star Wars: DroidWorks](<https://starwars.fandom.com/wiki/Star_Wars:_DroidWorks>)*.[^Droidworks-3]
 
 ## Sources
 
@@ -36,5 +36,5 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 ## Notes and references
 
 [^Encyclopedia-1]: "[Labor, Repair and Miscellaneous Droids](<https://starwars.fandom.com/wiki/Labor,_Repair_and_Miscellaneous_Droids>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-2]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 [^Droidworks-3]: *[Star Wars: DroidWorks](<https://starwars.fandom.com/wiki/Star_Wars:_DroidWorks>)*

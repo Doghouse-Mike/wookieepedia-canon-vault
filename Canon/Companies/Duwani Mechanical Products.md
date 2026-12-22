@@ -21,7 +21,7 @@ tags:
 > | Primary role(s) | [[Droid]] manufacturer[^SWE-1] |
 > | Major product(s) | • [[Astromech droid\|Astromech droids]][^SWE-1]<br>• [[Protocol droid]][^SWE-1] |
 
-**Duwani Mechanical Products** was a [[Droid|droid]] manufacturing company. The company's products included [[Protocol droid|protocol droids]][^SWE-1] by [[382 BBY]] during the [[High Republic Era]], including [[ME-8D9]],[^HRDate-2] a [[Droid|droid]] rumored to have served the [[Jedi Order]] during the [[Old Republic-era]]. Duwani Mechanical Products also produced [[Astromech droid|astromech droids]] that were considered an ancient twist on an older but efficient [[Droid|droid]] line[^SWE-1] by [[34 ABY]].[^Date-3] The [[Ace Squadron]] member and [[Racer|racer]] [[Freya Fenris]] owned the astromech droid [[T3-K10]], whom Duwani Mechanical Products manufactured.[^SWE-1]
+**Duwani Mechanical Products** was a [[Droid|droid]] manufacturing company. The company's products included [[Protocol droid|protocol droids]][^SWE-1] by [[382 BBY]] during the [[High Republic Era]], including [[ME-8D9]],[^HRDate-2] a [[Droid|droid]] rumored to have served the [[Jedi Order]] during the Old Republic-era. Duwani Mechanical Products also produced [[Astromech droid|astromech droids]] that were considered an ancient twist on an older but efficient [[Droid|droid]] line[^SWE-1] by [[34 ABY]].[^Date-3] The [[Ace Squadron]] member and [[Racer|racer]] [[Freya Fenris]] owned the astromech droid [[T3-K10]], whom Duwani Mechanical Products manufactured.[^SWE-1]
 
 ## Behind the scenes
 

@@ -34,7 +34,7 @@ tags:
 > ―[[Aran Tal]]
 >
 
-**Mandalorian rally master armor** was ancient [[Mandalorian armor]] that dated back to the [[Old Republic-era]],[^TOG-1] worn by the [[Rally master (2)|rally masters]] who served as battlefield [[Commander|commanders]] during the [[Wars of Mandalorian expansion|Mandalorian wars of expansion]]. A near complete set of the armor was housed at the [[Museum]] [[Museum of Mythos|of Mythos]] on [[Kalevala]],[^Star-Wars-Scum-and-Villainy-2] where it was [[Thief|stolen]] by [[Crimson Dawn]], a syndicate led by [[Dryden Vos]].[^TOM-4] Vos kept the armor in his [[Dryden's study|collection]] aboard his [[Yacht|yacht]], the *[[First Light]]*.[^TOG-1] [[Aran Tal]] owned a suit of rally master armor he used within the [[Hunters of the Outer Rim]] to honor the Mandalorians of ages' past.[^Hunters-3]
+**Mandalorian rally master armor** was ancient [[Mandalorian armor]] that dated back to the Old Republic-era,[^TOG-1] worn by the [[Rally master (2)|rally masters]] who served as battlefield [[Commander|commanders]] during the [[Wars of Mandalorian expansion|Mandalorian wars of expansion]]. A near complete set of the armor was housed at the [[Museum]] [[Museum of Mythos|of Mythos]] on [[Kalevala]],[^Star-Wars-Scum-and-Villainy-2] where it was [[Thief|stolen]] by [[Crimson Dawn]], a syndicate led by [[Dryden Vos]].[^TOM-4] Vos kept the armor in his [[Dryden's study|collection]] aboard his [[Yacht|yacht]], the *[[First Light]]*.[^TOG-1] [[Aran Tal]] owned a suit of rally master armor he used within the [[Hunters of the Outer Rim]] to honor the Mandalorians of ages' past.[^Hunters-3]
 
 ## Appearances
 

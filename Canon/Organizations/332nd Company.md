@@ -3,8 +3,8 @@ title: "332nd Company"
 aliases:
   - "332nd"
 source: "https://starwars.fandom.com/wiki/332nd_Company"
-revision: 15877547
-archived: 2026-12-02
+revision: 15897118
+archived: 2026-12-21
 categories:
   - "Category - 501st Legion units (Galactic Republic)"
   - "Category - Canon articles"
@@ -251,6 +251,9 @@ On [July 19](<https://starwars.fandom.com/wiki/July_19>), [2018](<https://starwa
 ### Non-canon appearances
 
 - *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Hiding in the Dark](<https://starwars.fandom.com/wiki/Hiding_in_the_Dark>)" — [*LEGO Star Wars* 142](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_142>)
 
 ## Sources
 

@@ -1,8 +1,8 @@
 ---
 title: "Flash charge"
 source: "https://starwars.fandom.com/wiki/Flash_charge"
-revision: 15812454
-archived: 2026-12-02
+revision: 15905545
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Technology"
@@ -24,7 +24,12 @@ tags:
 > | Type | Flash device[^Chapter-5-1] |
 > | Owners | • [[Toro Calican]][^Chapter-5-1]<br>• [[Din Djarin\|The Mandalorian]][^Chapter-5-1] |
 
-A **flash charge** was a device that, when activated, created a brief but intense blinding light, making it useful against enemies using weapon scopes. [[Din Djarin]] and [[Toro Calican]] used flash charges to help capture [[Fennec Shand]] on [[Tatooine]][^Chapter-5-1] in [[9 ABY]][^Date-2] to throw off her aim from her thermal [[Scope|scope]] of her [[785MK Firepuncher-X sniper rifle|modified MK]] [[Sniper rifle|sniper rifle]]. One flash charge was later used by the Mandalorian to distract Calican after he betrayed him and held [[Din Grogu|Grogu]] hostage.[^Chapter-5-1] It also led [[Boba Fett]] to [[Fennec Shand]].[^Gathering-Storm-3]
+> "*Din Djarin sure has a lot of cool weapons tucked away in that Mandalorian armor of his. As much as I like his whistling birds, flamethrowers, and whipcords, his flash charges impress me most. These blinding light bombs allow Mando to evade enemy weapon scopes and distract his foes while he gets a leg up on them. They add a little spice to every battle, just like how this charged tea has extra spice in every sip!*"
+>
+> ―[[Hugo Durant]]
+>
+
+A **flash charge** was a device that, when activated, created a brief but intense blinding light, making it useful against enemies using weapon scopes. [[Din Djarin]] and [[Toro Calican]] used flash charges to help capture [[Fennec Shand]] on [[Tatooine]][^Chapter-5-1] in [[9 ABY]][^Date-3] to throw off her aim from her thermal [[Scope|scope]] of her [[785MK Firepuncher-X sniper rifle|modified MK]] [[Sniper rifle|sniper rifle]]. One flash charge was later used by the Mandalorian to distract Calican after he betrayed him and held [[Din Grogu|Grogu]] hostage.[^Chapter-5-1] It also led [[Boba Fett]] to [[Fennec Shand]].[^Gathering-Storm-4]
 
 ## Appearances
 
@@ -39,13 +44,15 @@ A **flash charge** was a device that, when activated, created a brief but intens
 
 - [The Mandalorian | Official Trailer | Disney+ | Streaming Nov. 12](https://www.youtube.com/watch?v=aOC8E8z_ifw) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200224215240/https://www.youtube.com/watch?v=aOC8E8z_ifw)) ([Posted on StarWars.com](https://web.archive.org/web/20190824211038/https://www.starwars.com/video/the-mandalorian-official-trailer)) (First pictured)
 - [*The Art of Star Wars: The Mandalorian* Season One](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_Mandalorian_(Season_One)>) (Picture only)
+- *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 - [flash charge](https://www.starwars.com/databank/flash-charge) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210126055854/https://www.starwars.com/databank/flash-charge))
 
 ## Notes and references
 
 [^Chapter-5-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 5: The Gunslinger](<https://starwars.fandom.com/wiki/Chapter_5:_The_Gunslinger>)"
-[^Date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 5: The Gunslinger](<https://starwars.fandom.com/wiki/Chapter_5:_The_Gunslinger>)" to [[9 ABY]].
-[^Gathering-Storm-3]: *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 4: The Gathering Storm](<https://starwars.fandom.com/wiki/Chapter_4:_The_Gathering_Storm>)"
+[^Cookbook-2]: *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
+[^Date-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 5: The Gunslinger](<https://starwars.fandom.com/wiki/Chapter_5:_The_Gunslinger>)" to [[9 ABY]].
+[^Gathering-Storm-4]: *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 4: The Gathering Storm](<https://starwars.fandom.com/wiki/Chapter_4:_The_Gathering_Storm>)"
 
 In other languages
 

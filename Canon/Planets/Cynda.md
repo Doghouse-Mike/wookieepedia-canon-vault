@@ -3,8 +3,8 @@ title: "Cynda"
 aliases:
   - "Gorse's moon"
 source: "https://starwars.fandom.com/wiki/Cynda"
-revision: 15482037
-archived: 2026-12-02
+revision: 15894337
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Crystalline moons"
@@ -69,7 +69,7 @@ tags:
 > ―Skelly's final words, towards the moon of Cynda
 >
 
-**Cynda** (pronounced /[sɪndə](https://en.wikipedia.org/wiki/IPA_chart_for_English_dialects)/) was the [[Thorilide|thorilide]]-rich [[Moon|moon]] of the [[Planet|planet]] [[Gorse]], located in the [[Inner Rim Territories|Inner Rim]] of [[The galaxy|the galaxy]]. The moon was vital to the production of [[Turbolaser|turbolasers]] in the [[Galactic Republic]] and, later, the [[Galactic Empire]]. [[Count]] [[Denetrius Vidian]] of the Empire attempted to destroy Cynda in order to further his political power, but the moon and Gorse were saved by rebels led by [[Hera Syndulla]] and [[Kanan Jarrus]].
+**Cynda** was the [[Thorilide|thorilide]]-rich [[Moon|moon]] of the [[Planet|planet]] [[Gorse]], located in the [[Inner Rim Territories|Inner Rim]] of [[The galaxy|the galaxy]]. The moon was vital to the production of [[Turbolaser|turbolasers]] in the [[Galactic Republic]] and, later, the [[Galactic Empire]]. [[Count]] [[Denetrius Vidian]] of the Empire attempted to destroy Cynda in order to further his political power, but the moon and Gorse were saved by rebels led by [[Hera Syndulla]] and [[Kanan Jarrus]].
 
 ## Description
 
@@ -125,7 +125,7 @@ Cynda first appeared in [*A New Dawn*](<https://starwars.fandom.com/wiki/A_New_D
 [^Slice-2]: "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* defines [[The Slice|the Slice]] as the area of [[Realspace|space]] between the [[Perlemian Trade Route]] and the [[Corellian Run]], and *[The Living Force](<https://starwars.fandom.com/wiki/The_Living_Force>)* establishes the edge of the [[Core Worlds]] as the coreward border of the Slice.  [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) places the [[Gorse system]] in grid square O-10, which the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) shows falls within the Slice as defined previously.
 [^Appendix-3]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf)) — Based on corresponding data for the [[Gorse system]]
 [^Visual-Guide-Date-4]: *[Star Wars Rebels: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_The_Visual_Guide>)* states that Kanan and Hera met on Gorse six years prior to the events of *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)*, referring to the events of [*A New Dawn*](<https://starwars.fandom.com/wiki/A_New_Dawn_(novel)>). *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* states that *Rebels* starts in the [[Standard year|year]] [[5 BBY]]. So basic math tells us that the events of *A New Dawn* take place eleven years before the [[Battle of Yavin]], or in 11 BBY.
-[^blog-5]: [Star Wars: A New Dawn](https://www.farawaypress.com/fiction/starwarsanewdawn) on [Faraway Press: The Online Home of John Jackson Miller](https://www.farawaypress.com) ([backup link](https://web.archive.org/web/20210118133642/https://www.farawaypress.com/fiction/starwarsanewdawn))
+[^blog-5]: [Star Wars: A New Dawn](https://www.farawaypress.com/fiction/starwarsanewdawn) on [Faraway Press - The Online Home of John Jackson Miller](https://farawaypress.com) ([backup link](https://web.archive.org/web/20210118133642/https://www.farawaypress.com/fiction/starwarsanewdawn))
 
 In other languages
 
@@ -134,4 +134,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Cynda)
 
 - Related categories:
-- Cynda locations
+- [Cynda locations](<https://starwars.fandom.com/wiki/Category:Cynda_locations>)

@@ -72,7 +72,7 @@ Fortunately for the Cloud-Riders, Solo knew Beckett would betray them. Nest and 
 > ―Han Solo and Benthic
 >
 
-In the face of a changing galaxy, Benthic decided his time would be better spent with the Partisans instead of the Cloud-Riders.[^Star-Wars-67-13] [[Standard year|Years]] later, whilst undertaking a job for [[Jabba Desilijic Tiure]], Solo saw a [[Caelli-Merced]] [[Skyblade-330]] and noted that he hadn't seen one since his run-in with Nest's marauders.[^Choose-Your-Destiny-7] During the [[Galactic Civil War]], Solo reunited with Benthic and talked to him about his change in allegiance, advising him that he could change his ways once more.[^Star-Wars-67-13]
+In the face of a changing galaxy, Benthic decided his time would be better spent with the Partisans instead of the Cloud-Riders.[^Star-Wars-67-13] [[Standard year|Years]] later, whilst undertaking a job for [[Jabba Desilijic Tiure]], Solo saw a Caelli-Merced [[Skyblade-330]] and noted that he hadn't seen one since his run-in with Nest's marauders.[^Choose-Your-Destiny-7] During the [[Galactic Civil War]], Solo reunited with Benthic and talked to him about his change in allegiance, advising him that he could change his ways once more.[^Star-Wars-67-13]
 
 ## Membership
 

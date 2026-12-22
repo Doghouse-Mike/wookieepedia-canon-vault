@@ -3,8 +3,8 @@ title: "Rishi Station"
 aliases:
   - "Rishi moon outpost"
 source: "https://starwars.fandom.com/wiki/Rishi_Station"
-revision: 15717517
-archived: 2026-12-03
+revision: 15890436
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Republic military bases"
@@ -85,6 +85,7 @@ Rishi Station first appeared in the *[Star Wars: The Clone Wars](<https://starwa
 - *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)* (as Rishi station)
 - *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)*
 - *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
+- *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 - *[Star Wars: The Vintage Collection](<https://starwars.fandom.com/wiki/Star_Wars:_The_Vintage_Collection>)* (Pack: [#176: ARC Trooper Echo](https://www.target.com/p/star-wars-the-vintage-collection-arc-trooper-echo/-/A-80420728))  ([backup link](https://web.archive.org/web/20211009060105/https://www.target.com/p/star-wars-the-vintage-collection-arc-trooper-echo/-/A-80420728))
 - *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)

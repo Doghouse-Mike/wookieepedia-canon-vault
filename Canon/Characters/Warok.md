@@ -1,8 +1,8 @@
 ---
 title: "Warok"
 source: "https://starwars.fandom.com/wiki/Warok"
-revision: 15724747
-archived: 2026-12-03
+revision: 15890597
+archived: 2026-12-21
 categories:
   - "Category - Bright Tree tribe"
   - "Category - Canon articles"
@@ -35,7 +35,7 @@ tags:
 
 ## Behind the scenes
 
-Warok was created for [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>). They were first identified through one of the variant covers for [*Star Wars* (2020) 20](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_20>).
+Warok first appeared in the [1983](<https://starwars.fandom.com/wiki/1983>) [original trilogy](<https://starwars.fandom.com/wiki/Original_trilogy>) film, [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>).[^Episode-VI-1] They were first identified through one of the variant covers for [*Star Wars* (2020) 20](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_20>).[^Star-Wars-20-2]
 
 ## Appearances
 
@@ -45,3 +45,4 @@ Warok was created for [*Star Wars*: Episode VI *Return of the Jedi*](<https://st
 ## Notes and references
 
 [^Episode-VI-1]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
+[^Star-Wars-20-2]: [*Star Wars* (2020) 20](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_20>)

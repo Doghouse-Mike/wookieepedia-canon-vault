@@ -1,8 +1,8 @@
 ---
 title: "Listening post"
 source: "https://starwars.fandom.com/wiki/Listening_post"
-revision: 15769877
-archived: 2026-12-02
+revision: 15890440
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Structures"
@@ -41,6 +41,7 @@ A **listening post** was a specialized facility that was dedicated to intercepti
 ## Sources
 
 - ["Duel of the Droids" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191010232304/https://www.starwars.com/series/clone-wars/duel-of-the-droids-episode-guide))
+- *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 - "[Anakin Skywalker](<https://starwars.fandom.com/wiki/Anakin_Skywalker_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - [Ahsoka Tano](https://www.starwars.com/databank/ahsoka-tano) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230807030336/https://www.starwars.com/databank/ahsoka-tano))
 - [Clone Commander Cody](https://www.starwars.com/databank/clone-commander-cody) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230211032621/https://www.starwars.com/databank/clone-commander-cody)) (as communications base)
@@ -57,4 +58,4 @@ In other languages
 - [español](https://starwars.fandom.com/es/wiki/Puesto_de_escucha)
 
 - Related categories:
-- Listening posts
+- [Listening posts](<https://starwars.fandom.com/wiki/Category:Listening_posts>)

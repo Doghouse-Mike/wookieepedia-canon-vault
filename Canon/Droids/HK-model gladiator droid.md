@@ -44,7 +44,7 @@ tags:
 > ―[[Ahsoka Tano]] and [[Myn Weaver]]
 >
 
-The **HK-model gladiator droid**,[^Smuggler-s-Guide-2] also known as **Hunter-Killer assassin droid**[^SWZC-7] or the **HK assassin unit**, was a type of [[Assassin droid|assassin]][^Brotherhood-1] and [[Gladiator droid|gladiator droid]][^Smuggler-s-Guide-2] that dated back to the [[Old Republic-era]]. HK assassin droids were capable of ruthless violence in pursuit of their goals.[^SWZC-7]
+The **HK-model gladiator droid**,[^Smuggler-s-Guide-2] also known as **Hunter-Killer assassin droid**[^SWZC-7] or the **HK assassin unit**, was a type of [[Assassin droid|assassin]][^Brotherhood-1] and [[Gladiator droid|gladiator droid]][^Smuggler-s-Guide-2] that dated back to the Old Republic-era. HK assassin droids were capable of ruthless violence in pursuit of their goals.[^SWZC-7]
 
 [[Hutt]] [[Crime lord|crime lord]] [[Grakkus Jahibakti Tingi]] maintained HK-models that had his medallion. They were later found disassembled in a crate during a raid conducted on a [[Razzi Syndicate]] warehouse by the [[Crimson Dawn]] organization. They were then reassembled to verify parts and presented to Crimson Dawn [[Lieutenant (criminal)|lieutenant]] [[Qi'ra]] as well as their leader [[Dryden Vos]].[^Smuggler-s-Guide-2]
 

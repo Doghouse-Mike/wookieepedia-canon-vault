@@ -42,7 +42,7 @@ Offee and Unduli were rescued by [[Grand Master]] [[Yoda]]. After the ambush, Of
 
 The ambush on Ilum as depicted in *Star Wars* Legends
 
-The ambush at Ilum was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in "[Mace Windu and Other Users of the Force](<https://starwars.fandom.com/wiki/Mace_Windu_and_Other_Users_of_the_Force>)," an issue of [Altaya's](<https://starwars.fandom.com/wiki/De_Agostini>) [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>).[^Force-Users-1]
+The ambush at Ilum was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in "[Mace Windu and Other Users of the Force](<https://starwars.fandom.com/wiki/Mace_Windu_and_Other_Users_of_the_Force>)," an issue of Altaya's [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>).[^Force-Users-1]
 
 In [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>), the [Ambush on Ilum](<https://starwars.fandom.com/wiki/Ambush_on_Ilum>) was an event that comprised of the [fourteenth](<https://starwars.fandom.com/wiki/Chapter_14_(Star_Wars:_Clone_Wars)>),[^Clone-Wars-Chapter-14-3] [fifteenth](<https://starwars.fandom.com/wiki/Chapter_15_(Star_Wars:_Clone_Wars)>),[^Clone-Wars-Chapter-15-2] and [sixteenth](<https://starwars.fandom.com/wiki/Chapter_16_(Star_Wars:_Clone_Wars)>) episodes of the *[Star Wars: Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_Clone_Wars>)*, microseries.[^Chapter-16-4]
 

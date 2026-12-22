@@ -58,7 +58,7 @@ Ultimately, both the orphanage and the once great city surrounding it fell into 
 
 ## Behind the scenes
 
-The orphanage appeared in flashbacks in "[The Orphanage](<https://starwars.fandom.com/wiki/The_Orphanage_(short_story)>)," a short story written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>) as part of the [2020](<https://starwars.fandom.com/wiki/2020>) short horror anthology *[Dark Legends](<https://starwars.fandom.com/wiki/Dark_Legends>)*.[^The-Orphanage-1] It was first identified as the Gaaten orphanage in the English edition of the [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) book "[Darth Maul and Other Followers of the Dark Side](<https://starwars.fandom.com/wiki/Darth_Maul_and_Other_Followers_of_the_Dark_Side>)," released in [2023](<https://starwars.fandom.com/wiki/2023>).[^Maul-2]
+The orphanage appeared in flashbacks in "[The Orphanage](<https://starwars.fandom.com/wiki/The_Orphanage_(short_story)>)," a short story written by [George Mann](<https://starwars.fandom.com/wiki/George_Mann>) as part of the [2020](<https://starwars.fandom.com/wiki/2020>) short horror anthology *[Dark Legends](<https://starwars.fandom.com/wiki/Dark_Legends>)*.[^The-Orphanage-1] It was first identified as the Gaaten orphanage in the English edition of the De Agostini [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) book "[Darth Maul and Other Followers of the Dark Side](<https://starwars.fandom.com/wiki/Darth_Maul_and_Other_Followers_of_the_Dark_Side>)," released in [2023](<https://starwars.fandom.com/wiki/2023>).[^Maul-2]
 
 ## Appearances
 

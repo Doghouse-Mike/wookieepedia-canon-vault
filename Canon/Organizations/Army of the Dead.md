@@ -3,12 +3,13 @@ title: "Army of the Dead"
 aliases:
   - "Nightsister Zombies"
 source: "https://starwars.fandom.com/wiki/Army_of_the_Dead"
-revision: 15804594
-archived: 2026-12-02
+revision: 15894978
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Nightsister culture"
   - "Category - Organizations of Dathomir"
+  - "Category - Zombies"
 counterpart: "Army of the Dead - Legends"
 affiliation:
   - "[[Nightsisters]]"
@@ -55,12 +56,9 @@ The army was summoned by [[Daka]] during the [[Battle of Dathomir]] to combat [[
 ## Sources
 
 - ["Massacre" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/massacre-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200225143352/https://www.starwars.com/series/clone-wars/massacre-episode-guide))
-
-   [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
-
-   [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct) (First identified as Nightsister zombies)
-
-   [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
+- [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct)
+- [Nightsister zombies](https://web.archive.org/web/20140525181112/http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisterzombies) is defunct) (First identified as Nightsister zombies)
+- [Nightsisters](https://web.archive.org/web/20140527225048/http://starwars.com/explore/encyclopedia/groups/nightsisters) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nightsisters) is defunct)
 - [The Nightsisters from Dathomir: A History](<https://starwars.fandom.com/wiki/The_Nightsisters_from_Dathomir:_A_History>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20190909220620/https://www.starwars.com/news/the-nightsisters-from-dathomir-a-history)) ([original link](https://www.starwars.com/news/the-nightsisters-from-dathomir-a-history) is obsolete) (Indirect mention only)
 - *[Star Wars: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills](<https://starwars.fandom.com/wiki/Star_Wars:_How_Not_to_Get_Eaten_by_Ewoks_and_Other_Galactic_Survival_Skills>)* (Indirect mention only)
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 95](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_95>)

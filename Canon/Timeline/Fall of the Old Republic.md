@@ -38,7 +38,7 @@ tags:
 > ―Pre Vizsla explaining the Darksaber's history to Obi-Wan Kenobi
 >
 
-The **fall of the Old Republic**, also called the **dark age**, described a long period of time during the [[Old Republic-era]], in which the [[Galactic Republic|Old Republic]] slowly declined in its power. Eventually, the Old Republic collapsed, and the galaxy entered a dark age, which ended in what was believed to be the [[Jedi-Sith War|final defeat]] of the [[Sith]], followed by the establishment of the modern Galactic Republic.
+The **fall of the Old Republic**, also called the **dark age**, described a long period of time during the Old Republic-era, in which the [[Galactic Republic|Old Republic]] slowly declined in its power. Eventually, the Old Republic collapsed, and the galaxy entered a dark age, which ended in what was believed to be the [[Jedi-Sith War|final defeat]] of the [[Sith]], followed by the establishment of the modern Galactic Republic.
 
 ## History
 

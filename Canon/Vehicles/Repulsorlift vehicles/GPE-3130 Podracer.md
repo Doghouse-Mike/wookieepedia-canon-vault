@@ -1,8 +1,8 @@
 ---
 title: "GPE-3130 Podracer"
 source: "https://starwars.fandom.com/wiki/GPE-3130_Podracer"
-revision: 15812880
-archived: 2026-12-02
+revision: 15890615
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Power Engineering products"
@@ -151,6 +151,7 @@ In the [2022](<https://starwars.fandom.com/wiki/2022>) video game *[LEGO Star Wa
 - *[Star Wars Journeys: The Phantom Menace](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_The_Phantom_Menace>)*
 - *[Star Wars Journeys: Beginnings](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_Beginnings>)*
 - "[The Path of a Podracer](<https://starwars.fandom.com/wiki/The_Path_of_a_Podracer>)" — *[The Prequel Trilogy Stories](<https://starwars.fandom.com/wiki/The_Prequel_Trilogy_Stories>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars_Storybook_Collection>))
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 
 ### Non-canon appearances
 

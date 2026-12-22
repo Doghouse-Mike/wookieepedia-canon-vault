@@ -1,8 +1,8 @@
 ---
 title: "Slap ball"
 source: "https://starwars.fandom.com/wiki/Slap_ball"
-revision: 15819675
-archived: 2026-12-03
+revision: 15906322
+archived: 2026-12-21
 categories:
   - "Category - Ball sports"
   - "Category - Canon articles"
@@ -27,11 +27,13 @@ tags:
 
 **Slap ball** was a game played on the [[Planet|planet]] [[At Attin]] during the [[New Republic Era]].[^No-At-Attin-1]
 
-Around [[9 ABY]],[^SCDate-2] while on [[At Achrann]], the [[Myykian]] [[Neel]] told the [[Human|human]] [[Hayna]] that he was one of the best slap ball players on At Attin.[^No-At-Attin-1] Later that same [[Standard year|year]], Neel played slap ball with [[Fern]] onboard the *[[Onyx Cinder]]* while the [[Skeleton Crew|younglings]] were in [[Hyperspace|hyperspace]] on their way home to At Attin.[^So-Much-Trouble-3]
+By [[3 ABY]][^Date-2], the game was considered to have fallen out of favor in most of the [[Galaxy|galaxy]].[^Outlaws-3]
+
+Around [[9 ABY]],[^SCDate-4] while on [[At Achrann]], the [[Myykian]] [[Neel]] told the [[Human|human]] [[Hayna]] that he was one of the best slap ball players on At Attin.[^No-At-Attin-1] Later that same [[Standard year|year]], Neel played slap ball with [[Fern]] onboard the *[[Onyx Cinder]]* while the [[Skeleton Crew|younglings]] were in [[Hyperspace|hyperspace]] on their way home to At Attin.[^So-Much-Trouble-5]
 
 ## Behind the scenes
 
-Slap ball was first identified in "[Can't Say I Remember No At Attin](<https://starwars.fandom.com/wiki/Can't_Say_I_Remember_No_At_Attin>)," the fourth episode of the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) live-action series *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)*,[^No-At-Attin-1] which was released on [December 17](<https://starwars.fandom.com/wiki/December_17>), [2024](<https://starwars.fandom.com/wiki/2024>).[^Release-4]
+Slap ball was first identified in "[Can't Say I Remember No At Attin](<https://starwars.fandom.com/wiki/Can't_Say_I_Remember_No_At_Attin>)," the fourth episode of the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) live-action series *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)*,[^No-At-Attin-1] which was released on [December 17](<https://starwars.fandom.com/wiki/December_17>), [2024](<https://starwars.fandom.com/wiki/2024>).[^Release-6]
 
 ## Appearances
 
@@ -57,9 +59,11 @@ Slap ball was first identified in "[Can't Say I Remember No At Attin](<https://s
 ## Notes and references
 
 [^No-At-Attin-1]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[Can't Say I Remember No At Attin](<https://starwars.fandom.com/wiki/Can't_Say_I_Remember_No_At_Attin>)"
-[^SCDate-2]: [SWCA 2022: 20 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220527003823/https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase)) states that *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* takes place in the same timeframe as *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* and *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, both of which are dated to [[9 ABY]] per the reasoning here. Therefore, *Skeleton Crew* must take place around 9 [['ABY-BBY' dating system|ABY]] as well.
-[^So-Much-Trouble-3]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[We're Gonna Be In So Much Trouble](<https://starwars.fandom.com/wiki/We're_Gonna_Be_In_So_Much_Trouble>)"
-[^Release-4]: *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1861409832349172011) on [November 26](<https://starwars.fandom.com/wiki/November_26>), [2024](<https://starwars.fandom.com/wiki/2024>)): "Mark your calendars. 🗓️ On December 2, stream the two-episode series premiere of #SkeletonCrew, only on @DisneyPlus." ([backup link](https://web.archive.org/web/20241126140102/https://twitter.com/starwars/status/1861409832349172011)) (screenshot)
+[^Date-2]: [Visit a Galaxy Far, Far Away with our Star Wars liveblog direct from San Diego Comic-Con 2024!](https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic) by [Joshua Lapin-Bertone](https://www.thepopverse.com/authors/joshua-lapin-bertone) on [Popverse](https://www.thepopverse.com) ([July 19](<https://starwars.fandom.com/wiki/July_19>), [2024](<https://starwars.fandom.com/wiki/2024>)): "We're beginning our journey three years after the Battle of Yavin" ([backup link](https://web.archive.org/web/20250122122917/https://www.thepopverse.com/live-star-wars-stories-from-galaxy-far-away-san-diego-comic-con-2024-high-republic)) dates the events of *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* to [[3 ABY]].
+[^Outlaws-3]: *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)*
+[^SCDate-4]: [SWCA 2022: 20 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220527003823/https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase)) states that *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* takes place in the same timeframe as *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* and *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, both of which are dated to [[9 ABY]] per the reasoning here. Therefore, *Skeleton Crew* must take place around 9 [['ABY-BBY' dating system|ABY]] as well.
+[^So-Much-Trouble-5]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[We're Gonna Be In So Much Trouble](<https://starwars.fandom.com/wiki/We're_Gonna_Be_In_So_Much_Trouble>)"
+[^Release-6]: *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* ([@starwars](https://twitter.com/starwars)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/starwars/status/1861409832349172011) on [November 26](<https://starwars.fandom.com/wiki/November_26>), [2024](<https://starwars.fandom.com/wiki/2024>)): "Mark your calendars. 🗓️ On December 2, stream the two-episode series premiere of #SkeletonCrew, only on @DisneyPlus." ([backup link](https://web.archive.org/web/20241126140102/https://twitter.com/starwars/status/1861409832349172011)) (screenshot)
 
 In other languages
 

@@ -25,12 +25,12 @@ tags:
 > | **Production information** | |
 > | Type | [[Repulsorlift]] [[Transport\|transport]][^Hunters-1] |
 > | **Technical specifications** | |
-> | Crew | 1 [[R4 astromech droid]][^Hunters-1] |
+> | Crew | 1 R4 astromech droid[^Hunters-1] |
 > | **Usage** | |
 > | Role(s) | Transporting a payload[^Hunters-1] |
 > | Affiliation | [[Hunters of the Outer Rim]][^Hunters-1] |
 
-**Escort Carriers**[^ArtStation-2] were a type of [[Repulsorcraft|repulsorcraft]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]] during the [[Escort]] game played by the [[Hunters of the Outer Rim]]. These rectangular craft hovered just above the ground, [[Pilot|piloted]] by an [[Color|orange]] and white [[R4 astromech droid]], though it would only move when members of a specific team of [[Hunter (Grand Arena)|Hunters]] within its vicinity, attempting to move it from one side of the battlefield to the other within a time limit while defending it from the enemy team. Two variants of Escort Carriers existed, the [[Gorax Hunt Payload]] deployed within the [[Gorax Hunt]] arena, which sported a large [[Harpoon|harpoon]], and the [[Survivor Salvage Payload]] deployed within the [[Aftermath|Survivor Salvage]] arena, which instead carried the remains of a defunct [[All Terrain Scout Transport|AT-ST]].[^Hunters-1]
+**Escort Carriers**[^ArtStation-2] were a type of [[Repulsorcraft|repulsorcraft]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]] during the [[Escort]] game played by the [[Hunters of the Outer Rim]]. These rectangular craft hovered just above the ground, [[Pilot|piloted]] by an [[Color|orange]] and white R4 astromech droid, though it would only move when members of a specific team of [[Hunter (Grand Arena)|Hunters]] within its vicinity, attempting to move it from one side of the battlefield to the other within a time limit while defending it from the enemy team. Two variants of Escort Carriers existed, the [[Gorax Hunt Payload]] deployed within the [[Gorax Hunt]] arena, which sported a large [[Harpoon|harpoon]], and the [[Survivor Salvage Payload]] deployed within the [[Aftermath|Survivor Salvage]] arena, which instead carried the remains of a defunct [[All Terrain Scout Transport|AT-ST]].[^Hunters-1]
 
 ## Behind the scenes
 

@@ -1,8 +1,8 @@
 ---
 title: "Ban'Ti"
 source: "https://starwars.fandom.com/wiki/Ban'Ti"
-revision: 15329022
-archived: 2026-12-02
+revision: 15887186
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Criminals"
@@ -29,3 +29,7 @@ tags:
 ## Notes and references
 
 [^Tales-1]: *[Star Wars: Tales from the Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge>)*
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%90%E3%83%B3%E3%83%86%E3%82%A3)

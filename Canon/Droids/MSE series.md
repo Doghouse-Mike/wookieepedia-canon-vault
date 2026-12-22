@@ -4,8 +4,8 @@ aliases:
   - "MSE-series Maintenance Droid"
   - "Mouse Droid"
 source: "https://starwars.fandom.com/wiki/MSE_series"
-revision: 15816854
-archived: 2026-12-02
+revision: 15899930
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Droid lines"
@@ -106,6 +106,9 @@ The MSE series droid first appeared as an MSE-6 series repair droid in the first
 
    "[The Uncontained Cargo](<https://starwars.fandom.com/wiki/The_Uncontained_Cargo>)" — [*LEGO Star Wars* 134](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_134>)
 - *[Star Wars: Droid Tycoon](<https://starwars.fandom.com/wiki/Star_Wars:_Droid_Tycoon>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Best Empire Day Ever!](<https://starwars.fandom.com/wiki/Best_Empire_Day_Ever!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 
@@ -149,5 +152,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/MSE%E3%82%B7%E3%83%AA%E3%83%BC%E3%82%BA)
 
 - Related categories:
-- MSE-series droid models
-- MSE-series droids
+- [MSE-series droid models](<https://starwars.fandom.com/wiki/Category:MSE-series_droid_models>)
+- [MSE-series droids](<https://starwars.fandom.com/wiki/Category:MSE-series_droids>)

@@ -1,8 +1,8 @@
 ---
 title: "Anti-clone virus"
 source: "https://starwars.fandom.com/wiki/Anti-clone_virus"
-revision: 15823728
-archived: 2026-12-02
+revision: 15897909
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Separatist projects and operations"
@@ -32,6 +32,7 @@ The anti-clone virus was first mentioned in "[The Unknown](<https://starwars.fan
 ## Sources
 
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 94](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_94>)
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 ## Notes and references
 

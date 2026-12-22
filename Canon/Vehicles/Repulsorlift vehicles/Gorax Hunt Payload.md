@@ -28,12 +28,12 @@ tags:
 > | Model | [[Escort Carrier (Grand Arena)\|Escort Carrier]] |
 > | Type | [[Repulsorlift]] [[Transport\|transport]][^Hunters-1] |
 > | **Technical specifications** | |
-> | Crew | 1 [[R4 astromech droid]][^Hunters-1] |
+> | Crew | 1 R4 astromech droid[^Hunters-1] |
 > | **Usage** | |
 > | Role(s) | Transporting a payload[^Hunters-1] |
 > | Affiliation | [[Hunters of the Outer Rim]][^Hunters-1] |
 
-The **Gorax Hunt Payload** was a variant of the [[Escort Carrier (Grand Arena)|Escort Carriers]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. This [[Repulsorcraft|repulsorcraft]] was [[Pilot|piloted]] by an [[Color|orange]] and white [[R4 astromech droid]], with a large [[Harpoon|harpoon]] equipped on the top, while the front of the craft was protected by a spiky plow and the back featured a big arch attachment. This specific carrier was deployed within the [[Gorax Hunt]] arena during the [[Escort]] game played by the [[Hunters of the Outer Rim]].[^Hunters-1]
+The **Gorax Hunt Payload** was a variant of the [[Escort Carrier (Grand Arena)|Escort Carriers]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. This [[Repulsorcraft|repulsorcraft]] was [[Pilot|piloted]] by an [[Color|orange]] and white R4 astromech droid, with a large [[Harpoon|harpoon]] equipped on the top, while the front of the craft was protected by a spiky plow and the back featured a big arch attachment. This specific carrier was deployed within the [[Gorax Hunt]] arena during the [[Escort]] game played by the [[Hunters of the Outer Rim]].[^Hunters-1]
 
 ## Behind the scenes
 

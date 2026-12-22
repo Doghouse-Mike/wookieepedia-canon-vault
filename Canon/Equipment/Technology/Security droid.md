@@ -5,8 +5,8 @@ aliases:
   - "Security Droid"
   - "Security droids"
 source: "https://starwars.fandom.com/wiki/Security_droid"
-revision: 15818765
-archived: 2026-12-03
+revision: 15899982
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Class four droid models"
@@ -59,6 +59,9 @@ The [[KX-series security droid|KX-series]] was a security droid model used by th
    *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[From Trenches to Wrenches: The Roger Story](<https://starwars.fandom.com/wiki/From_Trenches_to_Wrenches:_The_Roger_Story_(episode)>)" (In flashback(s))
 - *[LEGO Star Wars: The Skywalker Saga](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Skywalker_Saga>)*
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[Vader's Vacation](<https://starwars.fandom.com/wiki/Vader's_Vacation>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Trust Exercise!](<https://starwars.fandom.com/wiki/Trust_Exercise!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 
@@ -96,5 +99,5 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Droide_de_seguran%C3%A7a)
 
 - Related categories:
-- Security droids
-- Security droid models
+- [Security droids](<https://starwars.fandom.com/wiki/Category:Security_droids>)
+- [Security droid models](<https://starwars.fandom.com/wiki/Category:Security_droid_models>)

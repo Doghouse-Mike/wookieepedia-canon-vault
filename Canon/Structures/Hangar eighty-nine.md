@@ -21,7 +21,7 @@ tags:
 > "*Where to?*\
 > "*Hangar eighty-nine. Eastern spaceport. Topside!*"
 >
-> ―A [[Unidentified droid pilot|droid taxi pilot]] and [[Ardent Quay]]
+> ―A droid taxi pilot and [[Ardent Quay]]
 >
 
 **Hangar eighty-nine** was a [[Hangar|docking bay]] located in the [[Coruscant Eastern Spaceport]] on the [[Planet|planet]] [[Coruscant]]. The [[CR90 corvette]] *[[Starfarer]]* started its 643rd tour there[^EyesLikeStars-1] around [[33 ABY]].[^ELSDate-2]

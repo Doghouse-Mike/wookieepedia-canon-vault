@@ -24,7 +24,7 @@ tags:
 
 ## Behind the scenes
 
-Clari-crystal was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>).[^BuildR2-1] The substance was first mentioned in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity as [clari-crystalline](<https://starwars.fandom.com/wiki/Clari-crystalline>) in the [2006](<https://starwars.fandom.com/wiki/2006>) reference book *[The New Essential Guide to Droids](<https://starwars.fandom.com/wiki/The_New_Essential_Guide_to_Droids>)*, which was written by [Daniel Wallace](<https://starwars.fandom.com/wiki/Daniel_Wallace>).[^NEGTD-2]
+Clari-crystal was first mentioned in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) De Agostini magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>).[^BuildR2-1] The substance was first mentioned in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity as [clari-crystalline](<https://starwars.fandom.com/wiki/Clari-crystalline>) in the [2006](<https://starwars.fandom.com/wiki/2006>) reference book *[The New Essential Guide to Droids](<https://starwars.fandom.com/wiki/The_New_Essential_Guide_to_Droids>)*, which was written by [Daniel Wallace](<https://starwars.fandom.com/wiki/Daniel_Wallace>).[^NEGTD-2]
 
 ## Sources
 

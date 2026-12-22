@@ -54,7 +54,7 @@ The [[Coruscant reckoning calendar|C.R.C.]] was another dating system that set i
 
 | **Name** | Begins | Ends |
 | --- | --- | --- |
-| [[Old Republic-era]]/[[Expansionist Period]] | [[25,000 BBY]] |  |
+| Old Republic-era/[[Expansionist Period]] | [[25,000 BBY]] |  |
 | [[Middle Era of the Old Republic]] |  |  |
 | [[Fall of the Old Republic]] |  | [[1032 BBY]] |
 | [[Republic Era]] | [[1032 BBY]] | [[19 BBY]] |

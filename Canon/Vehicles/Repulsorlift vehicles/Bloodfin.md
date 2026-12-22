@@ -3,8 +3,8 @@ title: "Bloodfin"
 aliases:
   - "Sith Speeder"
 source: "https://starwars.fandom.com/wiki/Bloodfin"
-revision: 15704489
-archived: 2026-12-02
+revision: 15906311
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Razalon products"
@@ -136,17 +136,16 @@ Darth Maul's speeder bike first appeared in [*Star Wars*: Episode I *The Phantom
 ### Non-canon appearances
 
 - *[LEGO Star Wars: The Skywalker Saga](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Skywalker_Saga>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Legendary Lightsaber](<https://starwars.fandom.com/wiki/The_Legendary_Lightsaber>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 
-
-   [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
-
-   [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
-
-   [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
-
-   [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (First identified as Sith Speeder)
+- [Darth Maul](https://web.archive.org/web/20140701141524/http://starwars.com/explore/encyclopedia/characters/darthmaul) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/darthmaul) is defunct)
+- [Sith Infiltrator](https://web.archive.org/web/20131111010628/http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithinfiltrator) is defunct)
+- [Sith probe droid](https://web.archive.org/web/20131024192054/http://starwars.com/explore/encyclopedia/technology/sithprobedroid) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithprobedroid) is defunct)
+- [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct) (First identified as Sith Speeder)
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)* (First identified as Bloodfin)
 - [*Star Wars Helmet Collection*: First Order TIE Pilot](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_48>) Databank A-Z: Sabe–The Separatist Council
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
@@ -168,7 +167,7 @@ Darth Maul's speeder bike first appeared in [*Star Wars*: Episode I *The Phantom
 [^TPM-4]: [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>)
 [^SOD4-5]: [*Darth Maul — Son of Dathomir* 4](<https://starwars.fandom.com/wiki/Darth_Maul_—_Son_of_Dathomir_4>)
 [^TSWA-6]: *[The Star Wars Archives: Episodes I–III, 1999–2005](<https://starwars.fandom.com/wiki/The_Star_Wars_Archives:_Episodes_I–III,_1999–2005>)*
-[^SWE-7]:  [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
+[^SWE-7]: [Sith Speeder](https://web.archive.org/web/20131226191256/http://starwars.com/explore/encyclopedia/technology/sithspeeder) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/sithspeeder) is defunct)
 
 In other languages
 

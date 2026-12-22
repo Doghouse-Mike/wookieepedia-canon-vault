@@ -1,8 +1,8 @@
 ---
 title: "332nd Division"
 source: "https://starwars.fandom.com/wiki/332nd_Division"
-revision: 15877548
-archived: 2026-12-02
+revision: 15897117
+archived: 2026-12-21
 categories:
   - "Category - 501st Legion units (Galactic Republic)"
   - "Category - Canon articles"
@@ -215,6 +215,9 @@ A clone trooper of the 332nd Company and overall 332nd Division
 ### Non-canon appearances
 
 - *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Hiding in the Dark](<https://starwars.fandom.com/wiki/Hiding_in_the_Dark>)" — [*LEGO Star Wars* 142](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_142>)
 
 ## Sources
 

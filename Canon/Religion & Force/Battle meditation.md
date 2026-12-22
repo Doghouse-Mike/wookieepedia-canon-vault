@@ -3,8 +3,8 @@ title: "Battle meditation"
 aliases:
   - "Battle Meditation"
 source: "https://starwars.fandom.com/wiki/Battle_meditation"
-revision: 15808941
-archived: 2026-12-02
+revision: 15905633
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Light side powers"
@@ -35,7 +35,7 @@ During the [[Valo Atrocity]], [[Porter Engle]] used a form of battle meditation 
 
 ## Behind the scenes
 
-Battle meditation first appeared in the current [canon](<https://starwars.fandom.com/wiki/Canon>) in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* as part of the move set of Grand Master Yoda,[^GoH-5] who was added on [February 9](<https://starwars.fandom.com/wiki/February_9>), [2016](<https://starwars.fandom.com/wiki/2016>).[^Yoda-trailer-7] It later appeared in the [2021](<https://starwars.fandom.com/wiki/2021>) novel *[The High Republic: The Rising Storm](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm>)* as performed by Porter Engle,[^Rising-Storm-2] but Engle's actions were not outright confirmed to be a form of Battle Meditation until *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)*.[^THR-Char-Encyclopedia-3] In the [Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [battle meditation](<https://starwars.fandom.com/wiki/Battle_meditation/Legends>) was first mentioned in the [1983](<https://starwars.fandom.com/wiki/1983>) novelization of the film *[Star Wars: Episode VI Return of the Jedi](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)*.[^RotJ-n-8]
+Battle meditation first appeared in [canon](<https://starwars.fandom.com/wiki/Canon>) in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* as part of the move set of Grand Master Yoda,[^GoH-5] who was added on [February 9](<https://starwars.fandom.com/wiki/February_9>), [2016](<https://starwars.fandom.com/wiki/2016>).[^Yoda-trailer-7] It later appeared in the [2021](<https://starwars.fandom.com/wiki/2021>) novel *[The High Republic: The Rising Storm](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm>)* as performed by Porter Engle,[^Rising-Storm-2] but Engle's actions were not outright confirmed to be a form of Battle Meditation until *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)*.[^THR-Char-Encyclopedia-3] In the [Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [battle meditation](<https://starwars.fandom.com/wiki/Battle_meditation/Legends>) was first mentioned in the [1983](<https://starwars.fandom.com/wiki/1983>) [novelization](<https://starwars.fandom.com/wiki/Star_Wars:_Return_of_the_Jedi_(novelization)>) of the film *[Star Wars: Episode VI Return of the Jedi](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)*[^RotJ-n-8] and first appeared in *[Heir to the Empire](<https://starwars.fandom.com/wiki/Heir_to_the_Empire>)*, a novel written by [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>)[^HTTE-9] and published by [Bantam Spectra](<https://starwars.fandom.com/wiki/Bantam_Spectra>) in [May](<https://starwars.fandom.com/wiki/May>) [1991](<https://starwars.fandom.com/wiki/1991>).[^ERC-10]
 
 ## Appearances
 
@@ -61,3 +61,5 @@ Battle meditation first appeared in the current [canon](<https://starwars.fandom
 [^Legion-6]: *[Star Wars: Legion](<https://starwars.fandom.com/wiki/Star_Wars:_Legion>)* [Core Set](<https://starwars.fandom.com/wiki/X-Wing_Second_Edition_Core_Set>) Card: [Battle Meditation](https://starwarslegion.fandom.com/wiki/Battle_Meditation)
 [^Yoda-trailer-7]: [Star Wars: Galaxy of Heroes - Grand Master Yoda trailer](https://www.youtube.com/watch?v=DlJm0KByKpA) on the official [Electronic Arts](<https://starwars.fandom.com/wiki/Electronic_Arts>) *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/EAStarWars) ([backup link](https://web.archive.org/web/20200706003209/https://www.youtube.com/watch?v=DlJm0KByKpA))
 [^RotJ-n-8]: [*Star Wars: Return of the Jedi* novelization](<https://starwars.fandom.com/wiki/Star_Wars:_Return_of_the_Jedi_(novelization)>)
+[^HTTE-9]: *[Heir to the Empire](<https://starwars.fandom.com/wiki/Heir_to_the_Empire>)*
+[^ERC-10]: *[The Essential Reader's Companion](<https://starwars.fandom.com/wiki/The_Essential_Reader's_Companion>)*

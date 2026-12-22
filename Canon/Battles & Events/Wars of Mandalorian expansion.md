@@ -17,9 +17,9 @@ tags:
 > [!infobox|battle300] Wars of Mandalorian expansion
 > | | |
 > |---|---|
-> | Date | [[Old Republic-era]][^Note-1] |
+> | Date | Old Republic-era[^Note-1] |
 
-The **wars of Mandalorian expansion**,[^Scum-and-Villainy-2] or **wars of Mandalorian conquest**,[^TOM-104-3] were fought by the [[Mandalorian|Mandalorians]][^Scum-and-Villainy-2] during the [[Old Republic-era]].[^Note-1] During these wars, [[Rally master (2)|rally masters]] using [[Mandalorian rally master armor]] and [[Rally master lance|lances]] served as battlefield [[Commander|commanders]].[^Scum-and-Villainy-2]
+The **wars of Mandalorian expansion**,[^Scum-and-Villainy-2] or **wars of Mandalorian conquest**,[^TOM-104-3] were fought by the [[Mandalorian|Mandalorians]][^Scum-and-Villainy-2] during the Old Republic-era.[^Note-1] During these wars, [[Rally master (2)|rally masters]] using [[Mandalorian rally master armor]] and [[Rally master lance|lances]] served as battlefield [[Commander|commanders]].[^Scum-and-Villainy-2]
 
 ## Sources
 
@@ -28,7 +28,7 @@ The **wars of Mandalorian expansion**,[^Scum-and-Villainy-2] or **wars of Mandal
 
 ## Notes and references
 
-[^Note-1]: *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)* establishes that [[Mandalorian rally master armor]] of the [[Rally master (2)|rally masters]] dated back to the [[Old Republic-era]]. *[Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious](<https://starwars.fandom.com/wiki/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy's_Most_Notorious>)* establishes that the rally masters participated in [[Mandalorian]] wars of expansion, therefore, the Mandalorian wars of expansion must date to the Old Republic-era.
+[^Note-1]: *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)* establishes that [[Mandalorian rally master armor]] of the [[Rally master (2)|rally masters]] dated back to the Old Republic-era. *[Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious](<https://starwars.fandom.com/wiki/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy's_Most_Notorious>)* establishes that the rally masters participated in [[Mandalorian]] wars of expansion, therefore, the Mandalorian wars of expansion must date to the Old Republic-era.
 [^Scum-and-Villainy-2]: *[[Scum and Villainy - Case Files on the Galaxy's Most Notorious|Scum and Villainy: Case Files on the Galaxy's Most Notorious]]*
 [^TOM-104-3]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 104](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_104>)
 

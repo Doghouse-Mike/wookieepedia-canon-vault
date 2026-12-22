@@ -4,8 +4,8 @@ aliases:
   - "AT-DP pilot"
   - "Tank trooper"
 source: "https://starwars.fandom.com/wiki/Imperial_combat_driver"
-revision: 15884523
-archived: 2026-12-02
+revision: 15899941
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Imperial Army specializations"
@@ -77,6 +77,9 @@ While some sources imply that the Imperial combat drivers are only the specific 
 
 - *[Angry Birds Star Wars II](<https://starwars.fandom.com/wiki/Angry_Birds_Star_Wars_II>)*
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[New Year's Hothin' Eve](<https://starwars.fandom.com/wiki/New_Year's_Hothin'_Eve>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Best Empire Day Ever!](<https://starwars.fandom.com/wiki/Best_Empire_Day_Ever!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 
@@ -129,5 +132,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E5%B8%9D%E5%9B%BD%E8%BB%8D%E3%82%B3%E3%83%B3%E3%83%90%E3%83%83%E3%83%88%E3%83%BB%E3%83%89%E3%83%A9%E3%82%A4%E3%83%90%E3%83%BC)
 
 - Related categories:
-- Imperial Army pilots
-- Imperial combat driver variants
+- [Imperial Army pilots](<https://starwars.fandom.com/wiki/Category:Imperial_Army_pilots>)
+- [Imperial combat driver variants](<https://starwars.fandom.com/wiki/Category:Imperial_combat_driver_variants>)

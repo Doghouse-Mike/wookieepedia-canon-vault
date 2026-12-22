@@ -1,8 +1,8 @@
 ---
 title: "Cardo"
 source: "https://starwars.fandom.com/wiki/Cardo"
-revision: 15884862
-archived: 2026-12-02
+revision: 15886346
+archived: 2026-12-21
 categories:
   - "Category - Blacksmiths"
   - "Category - Canon articles"
@@ -58,7 +58,7 @@ Cardo and the knights were eventually recruited by [[Lady]] [[Qi'ra]] to join [[
 
 #### Mission to a hellscape
 
-With the key on their posesion, Qi'ra [[Mission to a dark side hellscape|sent]] the knights to a [[Pit of Kerang|dark side hellscape]] where they served as protectors of [[The Archivist]], who was going there to recover an item for Crimson Dawn. After Ren activated the screaming key with the Force, Cardo and the rest were startled by the agonizing sound that the key produced, which also woke up various petrified dark side creatures that started to attack them. The knights ran through the hellscape while being chased by the creatures, Cardo and his comrades tried to blast the creatures but their blasters didn't cause any damage to them, leaving Ren to do most of the work while the knights protected The Archivist. Cardo and the knights kept fighting until the Archivist used the screaming key to unlock the item which in turn made the creatures become petrified again. Qi'ra was later informed of their success on the mission.[^Crimson-Reign-5-13]
+With the key on their posesion, Qi'ra [[Mission to the Pit of Kerang|sent]] the knights to a [[Pit of Kerang|dark side hellscape]] where they served as protectors of [[The Archivist]], who was going there to recover an item for Crimson Dawn. After Ren activated the screaming key with the Force, Cardo and the rest were startled by the agonizing sound that the key produced, which also woke up various petrified dark side creatures that started to attack them. The knights ran through the hellscape while being chased by the creatures, Cardo and his comrades tried to blast the creatures but their blasters didn't cause any damage to them, leaving Ren to do most of the work while the knights protected The Archivist. Cardo and the knights kept fighting until the Archivist used the screaming key to unlock the item which in turn made the creatures become petrified again. Qi'ra was later informed of their success on the mission.[^Crimson-Reign-5-13]
 
 #### Defending the Vermillion
 
@@ -125,7 +125,7 @@ Cardo was obsessed with weapons and weapon modifications, as such he was the mos
 
 He also carried a blaster pistol in a [[Holster|holster]] around his waist, which he primarily used as a sidearm. Finally, Cardo carried [[Concussion grenade|concussion grenades]] strapped to his chest.[^EpIXVD-11]
 
-Like the rest of the Knights, Cardo wore [[Color|black]] [[Clothing|clothing]], including a [[Fire|flame]]-resistant [[Riftiaworm]]-hide coat and tri-braced [[Plasteel|plasteel]]-armored greaves. Cardo's [[Helmet|helmet]] had the most basic design out of any of the Knights' helms, consisting of a blast furnace plate molded into a helmet shape.[^EpIXVD-11]
+Like the rest of the Knights, Cardo wore [[Color|black]] [[Clothing|clothing]], including a [[Fire|flame]]-resistant [[Riftiaworm]]-hide coat and tri-braced [[Plasteel|plasteel]]-armored greaves. Cardo's [[Helmet|helmet]] had the most basic design out of any of the Knights' helms, consisting of a blast furnace plate molded into a helmet shape.[^EpIXVD-11] Cardo's helmet and clothing were able to resist [[Acid|acid rain]].[^TFoKR-4-15]
 
 ## Behind the scenes
 
@@ -133,7 +133,7 @@ Like the rest of the Knights, Cardo wore [[Color|black]] [[Clothing|clothing]], 
 
 Concept art of Cardo by Glyn Dillon.
 
-Cardo was played by stunt performer [Martin Wilde](<https://starwars.fandom.com/wiki/Martin_Wilde>) in the [2019](<https://starwars.fandom.com/wiki/2019>) movie [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>),[^Instagram-15] although the character is only listed as "Knight of Ren" in the movie's credits.[^Episode-IX-2]
+Cardo was played by stunt performer [Martin Wilde](<https://starwars.fandom.com/wiki/Martin_Wilde>) in the [2019](<https://starwars.fandom.com/wiki/2019>) movie [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>),[^Instagram-16] although the character is only listed as "Knight of Ren" in the movie's credits.[^Episode-IX-2]
 
 ## Appearances
 
@@ -172,7 +172,8 @@ Cardo was played by stunt performer [Martin Wilde](<https://starwars.fandom.com/
 [^WotBH-5-12]: [*War of the Bounty Hunters* 5](<https://starwars.fandom.com/wiki/War_of_the_Bounty_Hunters_5>)
 [^Crimson-Reign-5-13]: [*Crimson Reign* 5](<https://starwars.fandom.com/wiki/Crimson_Reign_5>)
 [^Bounty-Hunters-24-14]: [*Bounty Hunters* 24](<https://starwars.fandom.com/wiki/Bounty_Hunters_24>)
-[^Instagram-15]: [Anton Simpson-Tidy](<https://starwars.fandom.com/wiki/Anton_Simpson-Tidy>) ([@antonsimpsontidy](https://instagram.com/antonsimpsontidy)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/B6kc4XLHjrT) on [December 20](<https://starwars.fandom.com/wiki/December_20>), [2019](<https://starwars.fandom.com/wiki/2019>)): "Now this is cool! The Knights:\<br>[@antonsimpsontidy](<https://starwars.fandom.com/wiki/Anton_Simpson-Tidy>) - [[Vicrul]]\<br>[@tomrodgersstunts](<https://starwars.fandom.com/wiki/Tom_Rodgers>) - [[Trudgen]]\<br>[@ashleybeckofficial](<https://starwars.fandom.com/wiki/Ashley_Beck>) - [[Ushar]]\<br>[@lukazleong](<https://starwars.fandom.com/wiki/Lukaz_Leong>) - [[Ap'lek|Ap'Lek]] \[*sic*\]\<br>[@joe\_kennard](<https://starwars.fandom.com/wiki/Joe_Kennard>) - [[Kuru]]\<br>@wildestunts - **Cardo**\<br>#adamdriver - Kylo Ren\<br>Artwork by @oliverbarrett ." ([backup link](https://megalodon.jp/2026-1014-1726-49/https://www.instagram.com:443/p/B6kc4XLHjrT))
+[^TFoKR-4-15]: [*The Fall of Kylo Ren* 4](<https://starwars.fandom.com/wiki/The_Fall_of_Kylo_Ren_4>)
+[^Instagram-16]: [Anton Simpson-Tidy](<https://starwars.fandom.com/wiki/Anton_Simpson-Tidy>) ([@antonsimpsontidy](https://instagram.com/antonsimpsontidy)) on [Instagram](https://en.wikipedia.org/wiki/Instagram) ([post](https://instagram.com/p/B6kc4XLHjrT) on [December 20](<https://starwars.fandom.com/wiki/December_20>), [2019](<https://starwars.fandom.com/wiki/2019>)): "Now this is cool! The Knights:\<br>[@antonsimpsontidy](<https://starwars.fandom.com/wiki/Anton_Simpson-Tidy>) - [[Vicrul]]\<br>[@tomrodgersstunts](<https://starwars.fandom.com/wiki/Tom_Rodgers>) - [[Trudgen]]\<br>[@ashleybeckofficial](<https://starwars.fandom.com/wiki/Ashley_Beck>) - [[Ushar]]\<br>[@lukazleong](<https://starwars.fandom.com/wiki/Lukaz_Leong>) - [[Ap'lek|Ap'Lek]] \[*sic*\]\<br>[@joe\_kennard](<https://starwars.fandom.com/wiki/Joe_Kennard>) - [[Kuru]]\<br>@wildestunts - **Cardo**\<br>#adamdriver - Kylo Ren\<br>Artwork by @oliverbarrett ." ([backup link](https://megalodon.jp/2026-1014-1726-49/https://www.instagram.com:443/p/B6kc4XLHjrT))
 
 \
 

@@ -4,8 +4,8 @@ aliases:
   - "Imperial Interdictor"
   - "Interdictor (Interdictor-class Star Destroyer)"
 source: "https://starwars.fandom.com/wiki/Interdictor_(Interdictor-class)"
-revision: 15514456
-archived: 2026-12-02
+revision: 15896341
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Interdictor-class heavy cruisers"
@@ -133,6 +133,7 @@ Admiral Titus ordered his crew to power the gravity well projectors, but they in
 - *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
 - *[Star Wars By the Numbers](<https://starwars.fandom.com/wiki/Star_Wars_By_the_Numbers>)*: [Every Type of Ship in Rebels](https://web.archive.org/web/20200116171129/https://www.youtube.com/watch?v=iasSt3JSV4Q) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=iasSt3JSV4Q) is obsolete)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
 - [Brom Titus](https://www.starwars.com/databank/brom-titus) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20180327061652/https://www.starwars.com/databank/brom-titus))
 - [Imperial Interdictor](https://www.starwars.com/databank/imperial-interdictor) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170806144235/https://www.starwars.com/databank/imperial-interdictor))
 

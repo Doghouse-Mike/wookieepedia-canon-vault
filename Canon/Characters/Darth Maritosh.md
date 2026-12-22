@@ -34,7 +34,7 @@ tags:
 > ―Kalrian Diir, on Darth Maritosh
 >
 
-**Darth Maritosh**, known as the **Terror of Stirant**, was a [[Gender|male]] [[Sith Lord]] active during the [[Old Republic-era]]. He trained a young [[Human|human]] woman, who he had named [[Kalrian Diir]] after wiping her memories of her true name, as his [[Sith apprentice]]. Maritosh was described by his apprentice as having clawed fingers and wearing another man's skull as his mask. He was eventually [[Death|killed]] by Diir, who fled to the [[Jedi]] on [[Tython]] in an attempt to be freed from the [[Dark side of the Force|dark side]] and rediscover her true self.[^Legacy-2]
+**Darth Maritosh**, known as the **Terror of Stirant**, was a [[Gender|male]] [[Sith Lord]] active during the Old Republic-era. He trained a young [[Human|human]] woman, who he had named [[Kalrian Diir]] after wiping her memories of her true name, as his [[Sith apprentice]]. Maritosh was described by his apprentice as having clawed fingers and wearing another man's skull as his mask. He was eventually [[Death|killed]] by Diir, who fled to the [[Jedi]] on [[Tython]] in an attempt to be freed from the [[Dark side of the Force|dark side]] and rediscover her true self.[^Legacy-2]
 
 ## Appearances
 

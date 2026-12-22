@@ -1,8 +1,8 @@
 ---
 title: "Skavak"
 source: "https://starwars.fandom.com/wiki/Skavak"
-revision: 14673421
-archived: 2026-12-03
+revision: 15899807
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Con artists"
@@ -11,23 +11,17 @@ categories:
   - "Category - Individuals with unspecified pronouns"
 counterpart: "Skavak - Legends"
 continuity: "Canon"
-kind: "Characters"
+kind: "People"
 tags:
   - fandom/starwars
 ---
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/Skavak/Legends>)
 
-> [!infobox|character] Skavak
-> | | |
-> |---|---|
-> | **Biographical information** | |
-> | Died | Long before the [[Imperial Era]][^Nexus-of-Power-1] |
-
 **Skavak** was a [[Con artist|con artist]] who lived and [[Death|died]] long before the [[Imperial Era|time]] of the [[Galactic Empire]]. A number of [[Map|maps]] that alleged to depict the long-destroyed [[Great Jedi Library]] on the [[Planet|planet]] [[Ossus]] circulated around the [[Black market|black market]], many of which traced back to Skavak.[^Nexus-of-Power-1]
 
 ## Behind the scenes
 
-Skavak was first mentioned in the [2016](<https://starwars.fandom.com/wiki/2016>) *[Star Wars: Force and Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Force_and_Destiny>)* sourcebook *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)*.[^Nexus-of-Power-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, Skavak was first mentioned in the [2010](<https://starwars.fandom.com/wiki/2010>) novel *[The Old Republic: Fatal Alliance](<https://starwars.fandom.com/wiki/The_Old_Republic:_Fatal_Alliance>)* by the name "Shavak."[^Fatal-Alliance-2] He first appeared in the 2011 video game *[Star Wars: The Old Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic>)*, produced by [BioWare](<https://starwars.fandom.com/wiki/BioWare>) in [2011](<https://starwars.fandom.com/wiki/2011>).[^The-Endless-Abyss-3]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), Skavak was mentioned in *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)*, a [2016](<https://starwars.fandom.com/wiki/2016>) sourcebook published by [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>)' *[Star Wars: Force and Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Force_and_Destiny>)* [roleplaying game](<https://starwars.fandom.com/wiki/Roleplaying_game>).[^Nexus-of-Power-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [Skavak](<https://starwars.fandom.com/wiki/Skavak/Legends>) was first mentioned in the [2010](<https://starwars.fandom.com/wiki/2010>) novel *[The Old Republic: Fatal Alliance](<https://starwars.fandom.com/wiki/The_Old_Republic:_Fatal_Alliance>)*, written by [Sean Williams](<https://starwars.fandom.com/wiki/Sean_Williams>), by the name "Shavak."[^Fatal-Alliance-2] The criminal was first identified as "Skavak" and made his first appearance in the [2011](<https://starwars.fandom.com/wiki/2011>) [BioWare](<https://starwars.fandom.com/wiki/BioWare>) video game *[Star Wars: The Old Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic>)*.[^The-Endless-Abyss-3]
 
 ## Sources
 

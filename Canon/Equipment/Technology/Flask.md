@@ -1,8 +1,8 @@
 ---
 title: "Flask"
 source: "https://starwars.fandom.com/wiki/Flask"
-revision: 15708845
-archived: 2026-12-02
+revision: 15895842
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Containers"
@@ -32,15 +32,17 @@ A **flask** was a portable container for liquids. [[Rio Durant]] owned a metal f
 
    *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* — "[Day](<https://starwars.fandom.com/wiki/Day_(episode)>)"
 - *[Mace Windu: The Glass Abyss](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss>)* (and [audiobook](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss_(audiobook)>))
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A Sunny Day in the Void](<https://starwars.fandom.com/wiki/A_Sunny_Day_in_the_Void>)" (First appearance)
 - *[Star Wars Outlaws: Low Red Moon](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws:_Low_Red_Moon>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws:_Low_Red_Moon_(audiobook)>))
 - *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear_(audiobook)>))
-- *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)* (First appearance)
+- *[Solo: A Star Wars Story](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story>)*
 - [*Bounty Hunters* 24](<https://starwars.fandom.com/wiki/Bounty_Hunters_24>)
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 19: The Convert](<https://starwars.fandom.com/wiki/Chapter_19:_The_Convert>)"
 - *[Shadow of the Sith](<https://starwars.fandom.com/wiki/Shadow_of_the_Sith>)* (and [audiobook](<https://starwars.fandom.com/wiki/Shadow_of_the_Sith_(audiobook)>))
 - [*Bloodline*](<https://starwars.fandom.com/wiki/Bloodline_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Bloodline_(audiobook)>))
+- [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>)
 - *[Galaxy's Edge: Black Spire](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_Black_Spire>)* (and [audiobook](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_Black_Spire_(audiobook)>))
 - *[The Jaws of Jakku](<https://starwars.fandom.com/wiki/The_Jaws_of_Jakku>)* (In flashback(s))
 

@@ -1,8 +1,8 @@
 ---
 title: "Eastern swamps"
 source: "https://starwars.fandom.com/wiki/Eastern_swamps"
-revision: 15708084
-archived: 2026-12-02
+revision: 15897915
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Naboo locations"
@@ -46,6 +46,7 @@ The **eastern swamps** were an area on [[Naboo]] that was the only known locatio
 - ["Mystery of a Thousand Moons" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200310025655/https://www.starwars.com/series/clone-wars/mystery-of-a-thousand-moons-episode-guide))
 - [*Star Wars Helmet Collection*: B-wing Pilot](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_67>) Databank A-Z: Vibroblades–Cikatro Vizago
 - *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 - [Padmé Amidala](https://www.starwars.com/databank/padme-amidala) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20201220231129/https://www.starwars.com/databank/padme-amidala)) (Indirect mention only)
 
 ## Notes and references

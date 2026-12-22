@@ -45,7 +45,7 @@ Kestic Station was first mentioned in the new *[Star Wars](<https://starwars.fan
 [^Release-5]: [Base Series 1 is here!](https://web.archive.org/web/20200805135222/https://www.toppsapps.com/swcardtrader/article/545bbb5771100031fdcbef4e) on [Topps Digital's](<https://starwars.fandom.com/wiki/Topps>) [official website](https://play.toppsapps.com) ([March 11](<https://starwars.fandom.com/wiki/March_11>), [2015](<https://starwars.fandom.com/wiki/2015>))  ([original link](https://www.toppsapps.com/swcardtrader/article/545bbb5771100031fdcbef4e) is obsolete)
 [^GG3-6]: *[Galaxy Guide 3: The Empire Strikes Back](<https://starwars.fandom.com/wiki/Galaxy_Guide_3:_The_Empire_Strikes_Back>)*
 [^Pilots-of-the-Alliance-7]: "[Pilots of the Rebel Alliance](<https://starwars.fandom.com/wiki/Pilots_of_the_Rebel_Alliance>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Altaya-8]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-8]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 In other languages
 

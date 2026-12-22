@@ -1,8 +1,8 @@
 ---
 title: "Tey How"
 source: "https://starwars.fandom.com/wiki/Tey_How"
-revision: 15820507
-archived: 2026-12-03
+revision: 15892549
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Communications officers"
@@ -113,8 +113,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 ## Sources
 
 - ["Sphere of Influence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200221175124/https://www.starwars.com/series/clone-wars/sphere-of-influence-episode-guide))
-
-   [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
+- [Trade Federation](https://web.archive.org/web/20140627051516/http://starwars.com/explore/encyclopedia/groups/tradefederation) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/tradefederation) is defunct) (Picture only)
 - [The Trade Federation and Neimoidians: A History](https://web.archive.org/web/20190909220616/https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/news/the-trade-federation-and-neimoidians-a-history) is obsolete)
 - [*Star Wars*, A Family Affair](https://web.archive.org/web/20190415183458/https://www.starwars.com/news/star-wars-a-family-affair) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/news/star-wars-a-family-affair) is obsolete)
 - [*Star Wars: Build the Millennium Falcon* 30](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_30>) [Starship Fact File: Trade Federation Battleships 1](<https://starwars.fandom.com/wiki/Starship_Fact_File>)
@@ -124,6 +123,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 - *[Star Wars Galaxy of Sounds](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_of_Sounds>)* — "[Excitement](<https://starwars.fandom.com/wiki/Excitement>)"
 - "[General Equipment (1)](<https://starwars.fandom.com/wiki/General_Equipment_(1)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*
+- [*Star Wars: Darth Vader* 15](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_15_(magazine)>) [Starships and Equipment: Data Goggles](<https://starwars.fandom.com/wiki/Starships_and_Equipment>) (Picture only)
 - *[Star Wars: The Phantom Menace: A Visual Archive](<https://starwars.fandom.com/wiki/Star_Wars:_The_Phantom_Menace:_A_Visual_Archive>)*
 
 ## Notes and references

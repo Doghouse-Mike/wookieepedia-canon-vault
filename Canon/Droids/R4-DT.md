@@ -11,7 +11,7 @@ categories:
 class:
   - "Astromech droid"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -29,14 +29,14 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^R4-series-1] |
 > | Product line | [[R-series]][^R4-series-1] |
-> | Model | [[R4 astromech droid]][^2025ToppsSWMasterwork-2] |
+> | Model | R4 astromech droid[^2025ToppsSWMasterwork-2] |
 > | Class | [[Astromech droid]][^2025ToppsSWMasterwork-2] |
 > | **Technical specifications** | |
 > | Pronouns | It/its[^2025ToppsSWMasterwork-2] |
 > | Sensor color | [[Color\|Black]][^2025ToppsSWMasterwork-2] |
 > | Plating color | Multi-[[Color\|colored]][^2025ToppsSWMasterwork-2] |
 
-**R4-DT** was an [[R4 astromech droid|R4-series]] [[Astromech droid|astromech droid]][^2025ToppsSWMasterwork-2] manufactured by [[Industrial Automaton]][^R4-series-1] that resided on[^2025ToppsSWMasterwork-2] the [[Planet|planet]][^Part2-3] [[Daiyu]]. The [[Droid|droid]] was covered in multi-[[Color|colored]] graffiti and had the words "RUN" and "So it goes" written on its plating in [[Aurebesh]]. The droid had a black [[Sensor|sensor]].[^2025ToppsSWMasterwork-2] In [[9 BBY]],[^Date-4] R4-DT passed by the [[Daiyu marketplace]] in [[Daiyu City]] alongside a [[Humanoid|humanoid]] individual, and soon after stood by as the humanoid sat with another humanoid. It was at this [[Time|time]] that the [[Youngling|young]] [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] and the [[Jedi]] [[Obi-Wan Kenobi]] walked by R4-DT while being hunted by the [[Galactic Empire]]'s [[Inquisitor|Inquisitors]].[^Part2-3]
+**R4-DT** was an R4-series [[Astromech droid|astromech droid]][^2025ToppsSWMasterwork-2] manufactured by [[Industrial Automaton]][^R4-series-1] that resided on[^2025ToppsSWMasterwork-2] the [[Planet|planet]][^Part2-3] [[Daiyu]]. The [[Droid|droid]] was covered in multi-[[Color|colored]] graffiti and had the words "RUN" and "So it goes" written on its plating in [[Aurebesh]]. The droid had a black [[Sensor|sensor]].[^2025ToppsSWMasterwork-2] In [[9 BBY]],[^Date-4] R4-DT passed by the [[Daiyu marketplace]] in [[Daiyu City]] alongside a [[Humanoid|humanoid]] individual, and soon after stood by as the humanoid sat with another humanoid. It was at this [[Time|time]] that the [[Youngling|young]] [[Princess]] [[Leia Skywalker Organa Solo|Leia Organa]] and the [[Jedi]] [[Obi-Wan Kenobi]] walked by R4-DT while being hunted by the [[Galactic Empire]]'s [[Inquisitor|Inquisitors]].[^Part2-3]
 
 ## Behind the scenes
 
@@ -55,7 +55,7 @@ R4-DT first appeared in "[Part II](<https://starwars.fandom.com/wiki/Part_II>)" 
 
 ## Notes and references
 
-[^R4-series-1]: [*Star Wars: Build Your Own R2-D2* 26](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_26>) [Droid Directory: Imperial Astromechs](<https://starwars.fandom.com/wiki/Droid_Directory>) states that [[R4 astromech droid|R4 astromech droids]] are manufactured by [[Industrial Automaton]] and *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)* establishes R4-series are part of the [[R-series]] line. Since ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Star_Wars:_Obi-Wan_Kenobi>)* — "[Part II](<https://starwars.fandom.com/wiki/Part_II>)" depicts R4-DT as an R4 unit, it can be inferred that it shares these characteristics.
+[^R4-series-1]: [*Star Wars: Build Your Own R2-D2* 26](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_26>) [Droid Directory: Imperial Astromechs](<https://starwars.fandom.com/wiki/Droid_Directory>) states that R4 astromech droids are manufactured by [[Industrial Automaton]] and *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)* establishes R4-series are part of the [[R-series]] line. Since ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Star_Wars:_Obi-Wan_Kenobi>)* — "[Part II](<https://starwars.fandom.com/wiki/Part_II>)" depicts R4-DT as an R4 unit, it can be inferred that it shares these characteristics.
 [^2025ToppsSWMasterwork-2]: 2025 Topps *Star Wars* Masterwork – Short Circuit Card: [R4-DT](https://www.tcdb.com/ViewCard.cfm/sid/647670/cid/37473664/2025-Topps-Star-Wars-Masterwork---Short-Circuit-SHOC-6-R4-DT)  ([backup link](https://web.archive.org/web/20260613130121/https://www.tcdb.com/ViewCard.cfm/sid/647670/cid/37473664/2025-Topps-Star-Wars-Masterwork---Short-Circuit-SHOC-6-R4-DT))
 [^Part2-3]: ![Obi-Wan Kenobi new series logo|43](https://static.wikia.nocookie.net/starwars/images/b/b5/Obi-Wan_Kenobi_new_series_logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Obi-Wan Kenobi](<https://starwars.fandom.com/wiki/Star_Wars:_Obi-Wan_Kenobi>)* — "[Part II](<https://starwars.fandom.com/wiki/Part_II>)"
 [^Date-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Part II](<https://starwars.fandom.com/wiki/Part_II>)" to [[9 BBY]].

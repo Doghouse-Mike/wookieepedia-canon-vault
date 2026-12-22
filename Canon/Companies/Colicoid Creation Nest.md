@@ -3,8 +3,8 @@ title: "Colicoid Creation Nest"
 aliases:
   - "Colicoid Creation Nest/Canon"
 source: "https://starwars.fandom.com/wiki/Colicoid_Creation_Nest"
-revision: 15706262
-archived: 2026-12-02
+revision: 15900442
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems corporations"
@@ -26,11 +26,13 @@ tags:
 > |---|---|
 > | **Organizational information** | |
 > | Primary role(s) | Manufacturing company[^Ultimate-Star-Wars-1] |
-> | Major product(s) | • [[Droch-class boarding ship\|*Droch*-class boarding ship]][^SW-EOSAOV-SE--2]<br>• [[Droid tri-fighter]][^X-Wing-2-Tri-3]<br>• [[Droideka]][^Build-R2-32-4]<br>• [[Droideka Sharpshooter]][^Join-the-Battle-5]<br>• [[Q-series droideka]][^War-Droids-6]<br>• [[P-series droideka]][^War-Droids-6]<br>• [[W-series droideka]][^War-Droids-6]<br>• [[Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Mark One Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Trident-class assault ship\|*Trident*-class assault ship]][^Ultimate-Star-Wars-1] |
+> | Major product(s) | • [[Droch-class boarding ship\|*Droch*-class boarding ship]][^SW-EOSAOV-SE--2]<br>• [[Droid tri-fighter]][^X-Wing-2-Tri-3]<br>• [[Droideka]][^Build-R2-32-4]<br>• [[Droideka Sharpshooter]][^Join-the-Battle-5]<br>• [[Q-series droideka]][^War-Droids-6]<br>• [[P-series droideka]][^War-Droids-6]<br>• [[W-series droideka]][^War-Droids-6]<br>• [[Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Mark One Pistoeka sabotage droid]][^Ultimate-Star-Wars-1]<br>• [[Scorpenek annihilator droid]][^OSWM-124-7]<br>• [[Trident-class assault ship\|*Trident*-class assault ship]][^Ultimate-Star-Wars-1] |
 > | **Chronological and political information** | |
 > | Affiliation | [[Confederacy of Independent Systems]][^Ultimate-Star-Wars-1] |
 
-The **Colicoid Creation Nest**, also known simply as **Colicoid Creation** was a manufacturing company operated by the [[Colicoid|Colicoids]][^Ultimate-Star-Wars-1] of [[Colla IV]].[^Character-Encyclopedia-7] During the [[Clone Wars]],[^Ultimate-Star-Wars-1] it notably produced [[Droideka|Droidekas]],[^Build-R2-32-4] [[Pistoeka sabotage droid|Pistoeka sabotage droids]],[^Ultimate-Star-Wars-1] [[Droid tri-fighter|Droid tri-fighters]],[^X-Wing-2-Tri-3] and [[Trident-class assault ship|*Trident*-class assault ships]] for the [[Confederacy of Independent Systems]].[^Ultimate-Star-Wars-1]
+The **Colicoid Creation Nest**, also known simply as **Colicoid Creation** was a manufacturing company operated by the [[Colicoid|Colicoids]][^Ultimate-Star-Wars-1] of [[Colla IV]].[^Character-Encyclopedia-8] During the [[Clone Wars]],[^Ultimate-Star-Wars-1] it notably produced [[Droideka|Droidekas]],[^Build-R2-32-4] [[Pistoeka sabotage droid|Pistoeka sabotage droids]],[^Ultimate-Star-Wars-1] [[Droid tri-fighter|Droid tri-fighters]],[^X-Wing-2-Tri-3] [[Trident-class assault ship|*Trident*-class assault ships]],[^Ultimate-Star-Wars-1] and [[Scorpenek annihilator droid|Scorpenek annihilator droids]][^OSWM-124-7] for the [[Confederacy of Independent Systems]].[^Ultimate-Star-Wars-1]
+
+Aside from the Pistoeka sabotage droid, most Colicoid products were known for surviving a long time in combat.[^OSWM-124-7]
 
 ## Sources
 
@@ -54,6 +56,7 @@ The **Colicoid Creation Nest**, also known simply as **Colicoid Creation** was a
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>)
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 121](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_121>)
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 ## Notes and references
 
@@ -63,7 +66,8 @@ The **Colicoid Creation Nest**, also known simply as **Colicoid Creation** was a
 [^Build-R2-32-4]: [*Star Wars: Build Your Own R2-D2* 32](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_32>) [Droid Directory: Droideka – Destroyer Droid](<https://starwars.fandom.com/wiki/Droid_Directory>)
 [^Join-the-Battle-5]: *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 [^War-Droids-6]: "[Battle Droids and Other Droids of War](<https://starwars.fandom.com/wiki/Battle_Droids_and_Other_Droids_of_War>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Character-Encyclopedia-7]: *[Star Wars Character Encyclopedia: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars_Character_Encyclopedia:_Updated_and_Expanded>)*
+[^OSWM-124-7]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
+[^Character-Encyclopedia-8]: *[Star Wars Character Encyclopedia: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars_Character_Encyclopedia:_Updated_and_Expanded>)*
 
 In other languages
 
@@ -73,4 +77,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Colicoid_Creation_Nest)
 
 - Related categories:
-- Colicoid Creation Nest products
+- [Colicoid Creation Nest products](<https://starwars.fandom.com/wiki/Category:Colicoid_Creation_Nest_products>)

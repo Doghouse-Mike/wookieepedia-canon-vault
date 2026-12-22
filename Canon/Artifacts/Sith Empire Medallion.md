@@ -27,7 +27,7 @@ tags:
 > | **Usage and history** | |
 > | Affiliation | Sith Empire[^Squadrons-1] |
 
-The **Sith Empire Medallion** was a medallion with the emblem of the ancient [[Sith Empire]]. It was a keepsake from the [[Old Republic-era|Old Republic]], for those loyal to Imperial ideals across the ages.[^Squadrons-1]
+The **Sith Empire Medallion** was a medallion with the emblem of the ancient [[Sith Empire]]. It was a keepsake from the Old Republic, for those loyal to Imperial ideals across the ages.[^Squadrons-1]
 
 ## Behind the scenes
 

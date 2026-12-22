@@ -22,7 +22,7 @@ tags:
 > | | |
 > |---|---|
 > | Concurrent | [[Mandalorian-Jedi War]][^MandoVG-1] |
-> | Date | [[Old Republic-era]][^MandoVG-1] |
+> | Date | Old Republic-era[^MandoVG-1] |
 
 An ancient **war** was fought between the [[Galactic Republic]] and the [[Mandalorian|Mandalorians]][^Gauntlet-fighter-2] as part of the wider [[Mandalorian-Jedi War]][^MandoVG-1] at some point prior to the formation of the Mandalorian [[Death Watch]] group.[^Gauntlet-fighter-2] Brought on by the Mandalorian peoples' refusal to integrate into the expanding Republic whom the Mandalorians saw as encroaching on their [[Mandalore sector|territory]],[^MandoVG-1] the war saw ancient [[Armor|armored]] [[Mandalorian warrior|Mandalorian warriors]][^Gauntlet-fighter-2] fight against the [[Jedi]] of the era.[^MandoVG-1] Following the conclusion of the conflict, the tradition of the Mandalorian warriors was carried on by Death Watch.[^Gauntlet-fighter-2]
 

@@ -60,7 +60,7 @@ tags:
 > | Armament | • [[Turbolaser]] cannons (48)[^Databank-3]<br>• [[Ion cannon\|Ion cannons]] (20)[^Databank-3]<br>• [[Tractor beam]] [[Tractor beam projector\|projectors]] (6)[^Databank-3] |
 > | Complement | • 10 [[Squadron\|squadrons]] of [[Starfighter\|starfighters]][^UltimateSW-1]<br>• [[Danger Squadron]][^BF2-4]<br>• [[T-65B X-wing starfighter\|T-65B X-wing starfighters]][^BF2-4]<br>• [[RZ-1 A-wing interceptor\|RZ-1 A-wing interceptors]][^BF2-4]<br>• At least 2 [[A - SF-01 B-wing starfighter\|A/SF-01 B-wing starfighters]][^BF2-4] |
 > | Escape craft | Equipped[^Tarkin-5] |
-> | Crew | • Over 5,000[^UltimateSW-1]<br>• [[New Republic officer\|New Republic officers]][^BF2-4]<br>• [[New Republic pilot\|New Republic pilots]][^BF2-4]<br>• [[New Republic soldier\|New Republic soldiers]][^BF2-4]<br>• [[R-series]] [[Astromech droid\|astromech droids]][^BF2-4]<br>• [[R2-series astromech droid\|R2-series astromech droids]][^BF2-4]<br>• [[R4 astromech droid\|R4 astromech droids]][^BF2-4]<br>• [[GNK-series power droid\|GNK-series power droids]][^BF2-4] |
+> | Crew | • Over 5,000[^UltimateSW-1]<br>• [[New Republic officer\|New Republic officers]][^BF2-4]<br>• [[New Republic pilot\|New Republic pilots]][^BF2-4]<br>• [[New Republic soldier\|New Republic soldiers]][^BF2-4]<br>• [[R-series]] [[Astromech droid\|astromech droids]][^BF2-4]<br>• [[R2-series astromech droid\|R2-series astromech droids]][^BF2-4]<br>• R4 astromech droids[^BF2-4]<br>• [[GNK-series power droid\|GNK-series power droids]][^BF2-4] |
 > | Communication systems | Communications center[^BF2-4] |
 > | **Usage** | |
 > | Role(s) | [[Command ship]][^BF2-4] |

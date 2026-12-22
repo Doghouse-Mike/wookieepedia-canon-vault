@@ -1,8 +1,8 @@
 ---
 title: "Cratinus"
 source: "https://starwars.fandom.com/wiki/Cratinus"
-revision: 15811265
-archived: 2026-12-02
+revision: 15888281
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Criminals"
@@ -58,12 +58,12 @@ Cratinus wore an [[Ubdurian traveling smock]] with a black [[Cloak|cloak]], a gr
 
 ## Behind the scenes
 
-![Concept art was initially produced for only Parshee.|180](https://static.wikia.nocookie.net/starwars/images/a/af/Ubdurian_concept_art.png/revision/latest/scale-to-width-down/800)
+![Concept art was initially produced for only Prashee.|180](https://static.wikia.nocookie.net/starwars/images/a/af/Ubdurian_concept_art.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Concept art was initially produced for only Parshee.
+> Concept art was initially produced for only Prashee.
 
-Concept art was initially produced for only Parshee.
+Concept art was initially produced for only Prashee.
 
 Cratinus was designed by senior sculptor [Luke Fisher](<https://starwars.fandom.com/wiki/Luke_Fisher>) for the film [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>),[^Dee-Tails-interview-5] which was released on [December 18](<https://starwars.fandom.com/wiki/December_18>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Release-Date-6] The character was portrayed by [Dee Tails](<https://starwars.fandom.com/wiki/Dee_Tails>),[^Dee-Tails-interview-5] who was credited as a creature and droid puppeteer. He was not identified in the film,[^TFA-2] but was named in *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*, written by [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>)[^TFAVD-1] and released the same day as the film.[^New-Books-7]
 

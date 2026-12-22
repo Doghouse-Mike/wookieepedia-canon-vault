@@ -24,7 +24,7 @@ tags:
 > | Type | [[Fleet]][^Nomad-Droids-EG-1] |
 > | **Crew information** | |
 > | Commanding officer(s) | [[Jedi General]] [[Plo Koon]][^Nomad-Droids-2] |
-> | Notable officer(s) | • [[Admiral]] [[Barton Coburn]][^Escape-from-Kadavo-3]<br>• [[Clone Commander]] [[Wolffe]][^Holocron-Heist-4]<br>• [[Clone Captain]] [[Jag]][^Episode-III-5] |
+> | Notable officer(s) | • [[Admiral]] [[Barton Coburn]][^Escape-from-Kadavo-3]<br>• [[Clone Commander]] [[Wolffe]][^Holocron-Heist-4]<br>• [[Clone Captain]] Jag[^Episode-III-5] |
 > | **Unit information** | |
 > | Notable ground units | [[104th Battalion]][^Holocron-Heist-4] |
 > | **Historical information** | |

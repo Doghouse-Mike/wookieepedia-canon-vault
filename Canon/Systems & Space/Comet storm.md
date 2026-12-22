@@ -45,7 +45,7 @@ When traveling in [[Hyperspace|hyperspace]], the presence of a comet storm nearb
 
 ## History
 
-During the [[Clone Wars]], the [[Galactic Republic]]'s [[D-Squad]] encountered a comet storm near the planet [[Abafar]] while returning from a [[Mission to steal a Separatist encryption module|mission to steal a Separatist encryption module]]. After [[D-Squad's Maxillipede shuttle|their Maxillipede shuttle]] was damaged by the storm, the [[Droid|droids]] and [[Colonel]] [[Meebur Gascon]] [[Escape from Abafar|crash landed]] on the planet. They were stranded in the desolate [[The Void (2)|Void]] for some time before finding refuge at the remote [[City|city]] of [[Pons Ora]].[^sunny-1]
+During the [[Clone Wars]], the [[Galactic Republic]]'s [[D-Squad]] encountered a comet storm near the planet [[Abafar]] while returning from a [[Mission to steal a Separatist encryption module|mission to steal a Separatist encryption module]]. After [[D-Squad's Maxillipede shuttle|their Maxillipede shuttle]] was damaged by the storm, the [[Droid|droids]] and [[Colonel]] [[Meebur Gascon]] crash landed on the planet. They were stranded in the desolate [[The Void (2)|Void]] for some time before finding refuge at the remote [[City|city]] of [[Pons Ora]].[^sunny-1]
 
 ## Appearances
 

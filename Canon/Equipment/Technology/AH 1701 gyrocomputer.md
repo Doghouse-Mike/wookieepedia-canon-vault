@@ -35,7 +35,7 @@ Despite its success, the collaboration between Incom and CEC was criticized by m
 
 ## Behind the scenes
 
-The AH 1701 gyrocomputer was first mentioned in the [25th issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_25>) of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, which was published in [June 24](<https://starwars.fandom.com/wiki/June_24>), [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-25-1]
+The AH 1701 gyrocomputer was first mentioned in the [25th issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_25>) of De Agostini's *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, which was published in [June 24](<https://starwars.fandom.com/wiki/June_24>), [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-25-1]
 
 ## Sources
 

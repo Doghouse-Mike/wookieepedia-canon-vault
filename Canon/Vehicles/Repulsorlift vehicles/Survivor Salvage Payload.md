@@ -28,12 +28,12 @@ tags:
 > | Model | [[Escort Carrier (Grand Arena)\|Escort Carrier]][^ArtStation-1] |
 > | Type | [[Repulsorlift]] [[Transport\|transport]][^Hunters-2] |
 > | **Technical specifications** | |
-> | Crew | 1 [[R4 astromech droid]][^Hunters-2] |
+> | Crew | 1 R4 astromech droid[^Hunters-2] |
 > | **Usage** | |
 > | Role(s) | Transporting a payload[^Hunters-2] |
 > | Affiliation | [[Hunters of the Outer Rim]][^Hunters-2] |
 
-The **Survivor Salvage Payload** was a variant of the [[Escort Carrier (Grand Arena)|Escort Carriers]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. This [[Repulsorcraft|repulsorcraft]] was [[Pilot|piloted]] by an [[Color|orange]] and white [[R4 astromech droid]], carrying the legless remains of an [[All Terrain Scout Transport|AT-ST]] strapped to the top. This specific carrier was deployed within the [[Aftermath|Survivor Salvage]] arena during the [[Escort]] game played by the [[Hunters of the Outer Rim]].[^Hunters-2]
+The **Survivor Salvage Payload** was a variant of the [[Escort Carrier (Grand Arena)|Escort Carriers]] utilized within the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. This [[Repulsorcraft|repulsorcraft]] was [[Pilot|piloted]] by an [[Color|orange]] and white R4 astromech droid, carrying the legless remains of an [[All Terrain Scout Transport|AT-ST]] strapped to the top. This specific carrier was deployed within the [[Aftermath|Survivor Salvage]] arena during the [[Escort]] game played by the [[Hunters of the Outer Rim]].[^Hunters-2]
 
 ## Behind the scenes
 

@@ -4,8 +4,8 @@ aliases:
   - "Kaliida Neb."
   - "Kaliida Nebula system"
 source: "https://starwars.fandom.com/wiki/Kaliida_Nebula"
-revision: 15494066
-archived: 2026-12-02
+revision: 15901531
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Juris sector locations"
@@ -58,6 +58,7 @@ Following the [[Battle of Mako-Ta|assault on the Mako-Ta Space Docks]] during th
 - [*Star Wars* (2015) 61](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_61>)
 - [*Star Wars* (2015) 62](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_62>)
 - [*Star Wars* (2015) 67](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_67>)
+- *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (Mentioned only)
 - [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) (Mentioned only)
 
 ## Sources

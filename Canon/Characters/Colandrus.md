@@ -1,8 +1,8 @@
 ---
 title: "Colandrus"
 source: "https://starwars.fandom.com/wiki/Colandrus"
-revision: 15811091
-archived: 2026-12-02
+revision: 15897805
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Republic senators"
@@ -39,7 +39,7 @@ Hearing Palpatine—whom he did not recognize under the hood he was wearing—la
 
 ## Behind the scenes
 
-Colandrus first appeared in the comic [*Obi-Wan and Anakin* 3](<https://starwars.fandom.com/wiki/Obi-Wan_and_Anakin_3>) during a flashback.
+Colandrus first appeared in a flashback in the [third issue](<https://starwars.fandom.com/wiki/Obi-Wan_and_Anakin_3>) of *[Star Wars: Obi-Wan and Anakin](<https://starwars.fandom.com/wiki/Star_Wars:_Obi-Wan_and_Anakin>)*. The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Marco Checchetto](<https://starwars.fandom.com/wiki/Marco_Checchetto>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Part-III-1] on [March 23](<https://starwars.fandom.com/wiki/March_23>), [2016](<https://starwars.fandom.com/wiki/2016>).[^Marvel-3]
 
 ## Appearances
 
@@ -50,6 +50,7 @@ Colandrus first appeared in the comic [*Obi-Wan and Anakin* 3](<https://starwars
 
 [^Part-III-1]: [*Obi-Wan and Anakin* 3](<https://starwars.fandom.com/wiki/Obi-Wan_and_Anakin_3>)
 [^Comic-Announced-2]: [Exclusive: Jedi get spotlight in 'Star Wars: Obi-Wan & Anakin'](https://www.usatoday.com/story/life/movies/2015/10/10/exclusive-star-wars-obi-wan-anakin-comic-book/73726522) by Truitt, Brian on [*USA Today*](https://en.wikipedia.org/wiki/USA_Today) ([October 10](<https://starwars.fandom.com/wiki/October_10>), [2015](<https://starwars.fandom.com/wiki/2015>)) ([backup link](https://web.archive.org/web/20200819065457/https://www.usatoday.com/story/life/movies/2015/10/10/exclusive-star-wars-obi-wan-anakin-comic-book/73726522))
+[^Marvel-3]: [Obi-Wan and Anakin (2016) #3](https://www.marvel.com/comics/issue/57732/obi-wan_and_anakin_2016_3) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190213003441/https://www.marvel.com/comics/issue/57732/obi-wan_and_anakin_2016_3))
 
 In other languages
 

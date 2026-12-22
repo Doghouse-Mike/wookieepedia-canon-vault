@@ -5,8 +5,8 @@ aliases:
   - "Loth kitten"
   - "Lothcat"
 source: "https://starwars.fandom.com/wiki/Loth-cat"
-revision: 15816073
-archived: 2026-12-02
+revision: 15898958
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -19,7 +19,7 @@ categories:
 counterpart: "Loth-cat - Legends"
 designation: "Non-sentient"
 classification:
-  - "Feline"
+  - "Tooka"
 homeworld:
   - "[[Lothal]]"
 habitat:
@@ -46,7 +46,7 @@ tags:
 > |---|---|
 > | **Biological classification** | |
 > | Designation | [[Sentience\|Non-sentient]][^Helmet-Collection-36-1] |
-> | Classification | [[Feline]][^Tooka-Databank-2] |
+> | Classification | [[Tooka]][^Bestiary-2] |
 > | **Physical characteristics** | |
 > | Average height | 0.54 [[Meter\|meters]] (1 [[Foot\|ft]] 9 in)[^Life-Size-3] |
 > | Average length | 0.94 [[Meter\|meters]][^Star-Wars-Rebels-Head-to-Head-4] (3 [[Foot\|ft]] 1 [[List of measurement units#Length\|in]])[^SWECG-5] |
@@ -76,7 +76,7 @@ tags:
 
 An angered Loth-cat
 
-Loth-cats were [[Sentience|non-sentient]],[^Helmet-Collection-36-1] [[Diet|carnivorous]] felines, preying mostly on loth-rats and other small herbivores of Lothal's plains.[^Bestiary-13] Although, they would also eat [[Insect|insects]] and [[Bird|birds]].[^Epic-Battles-9] Loth-cats were very persistent hunters and would stalk their prey for [[Standard hour|hours]], or even [[Standard day|days]]. Loth-cats led solitary lives, coming together only to mate and raise kits.[^Bestiary-13] Loth-cats, when cornered, were very dangerous, and would fight against their would-be predators, most of the time going for the face, until they escaped or the aggressor backed off. They wouldn't typically attack creatures larger than themselves. Although it was very difficult, loth-cats could be domesticated, and they made good, albeit destructive, pets. With enough time and patience, they could even be taught to hunt and retrieve for their owners.[^NoP-6]
+Loth-cats were [[Sentience|non-sentient]],[^Helmet-Collection-36-1] [[Diet|carnivorous]] subspecies of the feline [[Tooka|tooka]], preying mostly on loth-rats and other small herbivores of Lothal's plains.[^Bestiary-2] Although, they would also eat [[Insect|insects]] and [[Bird|birds]].[^Epic-Battles-9] Loth-cats were very persistent hunters and would stalk their prey for [[Standard hour|hours]], or even [[Standard day|days]]. Loth-cats led solitary lives, coming together only to mate and raise kits.[^Bestiary-2] Loth-cats, when cornered, were very dangerous, and would fight against their would-be predators, most of the time going for the face, until they escaped or the aggressor backed off. They wouldn't typically attack creatures larger than themselves. Although it was very difficult, loth-cats could be domesticated, and they made good, albeit destructive, pets. With enough time and patience, they could even be taught to hunt and retrieve for their owners.[^NoP-6]
 
 ## History
 
@@ -96,19 +96,19 @@ Loth-cats were [[Sentience|non-sentient]],[^Helmet-Collection-36-1] [[Diet|carni
 
 A trio of Loth-cats in the fields of Lothal
 
-Loth-[[Cat|cats]] could be found in the grasslands on the planet Lothal where they used the [[Grass|grass]] as cover while hunting [[Diet|herbivores]].[^VE-8] Loth-cats markings were camouflaged in Lothal's tall grass.[^Epic-Battles-9] One Loth-cat was once surprised by a drink carton falling on its head, seemingly from nowhere. In truth, the carton had fallen from the [[Spectres|rebel]] [[Starship|ship]] *[[Ghost]]*, flying high above the grasslands.[^Rise-of-the-Old-Masters-15]
+Loth-[[Cat|cats]] could be found in the grasslands on the planet Lothal where they used the [[Grass|grass]] as cover while hunting [[Diet|herbivores]].[^VE-8] Loth-cats markings were camouflaged in Lothal's tall grass.[^Epic-Battles-9] One Loth-cat was once surprised by a drink carton falling on its head, seemingly from nowhere. In truth, the carton had fallen from the [[Spectres|rebel]] [[Starship|ship]] *[[Ghost]]*, flying high above the grasslands.[^Rise-of-the-Old-Masters-14]
 
-On another occasion, [[Kanan Jarrus]] attempted to [[Jedi training (2)|teach]] his [[Padawan]] learner, [[Ezra Bridger]], to feel the [[Living Force|living Force]] through connection with a Loth-cat. Ezra failed the exercise, however, due to his distraction and irritation at the fact that it was [[Empire Day]], and his own fifteenth [[Birthday|birthday]]. The Loth-cat instead attacked Bridger.[^Empire-Day-14]
+On another occasion, [[Kanan Jarrus]] attempted to [[Jedi training (2)|teach]] his [[Padawan]] learner, [[Ezra Bridger]], to feel the [[Living Force|living Force]] through connection with a Loth-cat. Ezra failed the exercise, however, due to his distraction and irritation at the fact that it was [[Empire Day]], and his own fifteenth [[Birthday|birthday]]. The Loth-cat instead attacked Bridger.[^Empire-Day-13]
 
 ![A sleeping Loth-cat|240](https://static.wikia.nocookie.net/starwars/images/f/f6/Sleepy_Loth-cat.jpg/revision/latest/scale-to-width-down/800)
 
 A sleeping Loth-cat
 
-Some [[Time|time]] later, while [[Scout|scouting]] out an [[Imperial Communications Center]], Bridger demonstrated mastery of the same trick in causing a Loth-cat to attack an [[Galactic Empire|Imperial]] [[Dwarf probe droid|dwarf probe droid]] as a distraction, allowing himself and his companions to escape.[^Call-to-Action-16]
+Some [[Time|time]] later, while [[Scout|scouting]] out an [[Imperial Communications Center]], Bridger demonstrated mastery of the same trick in causing a Loth-cat to attack an [[Galactic Empire|Imperial]] [[Dwarf probe droid|dwarf probe droid]] as a distraction, allowing himself and his companions to escape.[^Call-to-Action-15]
 
-Some time later, two Loth-cats were surprised in the grasslands by the [[R4 courier droid]] [[264]] falling from the sky. The droid was not destroyed, and righted itself, finding itself in curious company.[^Rebel-Resolve-17]
+Some time later, two Loth-cats were surprised in the grasslands by the [[R4 courier droid]] [[264]] falling from the sky. The droid was not destroyed, and righted itself, finding itself in curious company.[^Rebel-Resolve-16]
 
-Bridger first saw a rare [[White Loth-cat|white Loth-cat]] in a [[Force vision|vision]], and it led him to the conclusion that by following it, he would be able to find clues about his [[Parent|parents]]' fate.[^Legacy-10] Later Bridger and [[Sabine Wren]] [[Theft of the TIE Defender Elite|attempted]] to gather information about an [[TIE - D Defender Elite|TIE/D Defender Elite]], only to have the [[TIE series|TIE's]] [[Stormtrooper|guards]] attacked by a group of pair of loth-cats. A white cat also appeared with a [[Loth-wolf|loth-wolf]].[^Flight-of-the-Defender-18]
+Bridger first saw a rare [[White Loth-cat|white Loth-cat]] in a [[Force vision|vision]], and it led him to the conclusion that by following it, he would be able to find clues about his [[Parent|parents]]' fate.[^Legacy-10] Later Bridger and [[Sabine Wren]] [[Theft of the TIE Defender Elite|attempted]] to gather information about an [[TIE - D Defender Elite|TIE/D Defender Elite]], only to have the [[TIE series|TIE's]] [[Stormtrooper|guards]] attacked by a group of pair of loth-cats. A white cat also appeared with a [[Loth-wolf|loth-wolf]].[^Flight-of-the-Defender-17]
 
 ## Loth-cats in the galaxy
 
@@ -116,21 +116,21 @@ Bridger first saw a rare [[White Loth-cat|white Loth-cat]] in a [[Force vision|v
 
 A Loth-cat on Sorgan
 
-Around [[9 ABY]],[^TMDate-19] a Loth-cat resided within a [[Sorgan Common House|common house]] on the [[Planet|planet]] [[Sorgan]]. It snarled at [[Din Grogu|Grogu]] from under a table as he passed by.[^Chapter-4-20] During the same year,[^AhsokaDate-21] a Loth-cat resided in the [[LothalNet comm tower E-272]], where it lived together with Sabine Wren,[^Part-One-22] who named it [[Murley]].[^MurleyDB-23]
+Around [[9 ABY]],[^TMDate-18] a Loth-cat resided within a [[Sorgan Common House|common house]] on the [[Planet|planet]] [[Sorgan]]. It snarled at [[Din Grogu|Grogu]] from under a table as he passed by.[^Chapter-4-19] During the same year,[^AhsokaDate-20] a Loth-cat resided in the [[LothalNet comm tower E-272]], where it lived together with Sabine Wren,[^Part-One-21] who named it [[Murley]].[^MurleyDB-22]
 
-Around [[34 ABY]],[^GEDate-24] Loth-cats were imported to the planet [[Batuu]] and sold as pets in the [[Creature Stall]] at [[Black Spire Outpost]].[^GE-25]
+Around [[34 ABY]],[^GEDate-23] Loth-cats were imported to the planet [[Batuu]] and sold as pets in the [[Creature Stall]] at [[Black Spire Outpost]].[^GE-24]
 
 ## Behind the scenes
 
-Loth-cats were created for the [canon](<https://starwars.fandom.com/wiki/Canon>) animated series *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)*, first appearing in the fifth episode of the [first season](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Season_One>), "[Rise of the Old Masters](<https://starwars.fandom.com/wiki/Rise_of_the_Old_Masters>)",[^Rise-of-the-Old-Masters-15] released in [October](<https://starwars.fandom.com/wiki/October>) [2014](<https://starwars.fandom.com/wiki/2014>).[^Insider-156-26]
+Loth-cats were created for the [canon](<https://starwars.fandom.com/wiki/Canon>) animated series *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)*, first appearing in the fifth episode of the [first season](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Season_One>), "[Rise of the Old Masters](<https://starwars.fandom.com/wiki/Rise_of_the_Old_Masters>)",[^Rise-of-the-Old-Masters-14] released in [October](<https://starwars.fandom.com/wiki/October>) [2014](<https://starwars.fandom.com/wiki/2014>).[^Insider-156-25]
 
-They later also appeared in the Creature Stall gift shop at the [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) theme land[^GE-25] and made live-action appearances in the television series *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)*[^Chapter-4-20] and the [first season](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) of *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*.[^Part-One-22] During a panel at [Celebration Japan](<https://starwars.fandom.com/wiki/Celebration_Japan_(2025)>) on [April 20](<https://starwars.fandom.com/wiki/April_20>), [2025](<https://starwars.fandom.com/wiki/2025>), *Rebels* and *Ahsoka* creator [Dave Filoni](<https://starwars.fandom.com/wiki/Dave_Filoni>) confirmed that Murley would return for [*Ahsoka* Season 2](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>) and also revealed the introduction of Loth kitten. Filoni explained that these young Loth-cats would, as they were not yet able to walk, roll around instead. [[Ahsoka Tano]] actor [Rosario Dawson](<https://starwars.fandom.com/wiki/Rosario_Dawson>) also described them as "little Loth balls".[^Ahsoka-5-Things-27]
+They later also appeared in the Creature Stall gift shop at the [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) theme land[^GE-24] and made live-action appearances in the television series *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)*[^Chapter-4-19] and the [first season](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) of *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*.[^Part-One-21] During a panel at [Celebration Japan](<https://starwars.fandom.com/wiki/Celebration_Japan_(2025)>) on [April 20](<https://starwars.fandom.com/wiki/April_20>), [2025](<https://starwars.fandom.com/wiki/2025>), *Rebels* and *Ahsoka* creator [Dave Filoni](<https://starwars.fandom.com/wiki/Dave_Filoni>) confirmed that Murley would return for [*Ahsoka* Season 2](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>) and also revealed the introduction of Loth kitten. Filoni explained that these young Loth-cats would, as they were not yet able to walk, roll around instead. [[Ahsoka Tano]] actor [Rosario Dawson](<https://starwars.fandom.com/wiki/Rosario_Dawson>) also described them as "little Loth balls".[^Ahsoka-5-Things-26]
 
-Filoni has said that he pronounces them both as "Loath-cat" with a long "o" sound and "Loth-cat" with a short "o" and a hard "th" sound.[^Filoni-SWCE2016-28]
+Filoni has said that he pronounces them both as "Loath-cat" with a long "o" sound and "Loth-cat" with a short "o" and a hard "th" sound.[^Filoni-SWCE2016-27]
 
 ### Inconsistencies
 
-The *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)* sourcebook for [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>)' *[Star Wars: Force and Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Force_and_Destiny>)* [roleplaying game](<https://starwars.fandom.com/wiki/Roleplaying_game>)[^NoP-6] as well as *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)* say the Loth-cats lived solitary lives, coming together only to mate and raise kits.[^Bestiary-13] Meanwhile, the reference book *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* says the Loth-cats lived in family groups,[^SWECG-5] while *[Star Wars Rebels: Visual Guide: Epic Battles](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Visual_Guide:_Epic_Battles>)* states both parents raised their litters of kittens together in underground dens, protecting them from [[Sabercat|Sabercats]] and Loth-wolves.[^Epic-Battles-9]
+The *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)* sourcebook for [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>)' *[Star Wars: Force and Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Force_and_Destiny>)* [roleplaying game](<https://starwars.fandom.com/wiki/Roleplaying_game>)[^NoP-6] as well as *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)* say the Loth-cats lived solitary lives, coming together only to mate and raise kits.[^Bestiary-2] Meanwhile, the reference book *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* says the Loth-cats lived in family groups,[^SWECG-5] while *[Star Wars Rebels: Visual Guide: Epic Battles](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Visual_Guide:_Epic_Battles>)* states both parents raised their litters of kittens together in underground dens, protecting them from [[Sabercat|Sabercats]] and Loth-wolves.[^Epic-Battles-9]
 
 ## Appearances
 
@@ -161,7 +161,7 @@ The *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)* source
 ## Notes and references
 
 [^Helmet-Collection-36-1]: [*Star Wars Helmet Collection*: Boushh](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_36>) Databank A-Z: Cut Lawquane–Lothal
-[^Tooka-Databank-2]: [Tooka](https://www.starwars.com/databank/tooka) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20201101043637/https://www.starwars.com/databank/tooka))
+[^Bestiary-2]: *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
 [^Life-Size-3]: *[Star Wars Life Size](<https://starwars.fandom.com/wiki/Star_Wars_Life_Size>)*
 [^Star-Wars-Rebels-Head-to-Head-4]: *[Star Wars Rebels: Head to Head](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Head_to_Head>)*
 [^SWECG-5]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
@@ -172,22 +172,21 @@ The *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)* source
 [^Legacy-10]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Legacy](<https://starwars.fandom.com/wiki/Legacy_(episode)>)"
 [^Databank-11]: [Loth-cat](https://www.starwars.com/databank/loth-cat) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20201029020545/https://www.starwars.com/databank/loth-cat))
 [^A-New-Hero-12]: *[Star Wars Rebels: A New Hero](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_A_New_Hero>)*
-[^Bestiary-13]: *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
-[^Empire-Day-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Empire Day](<https://starwars.fandom.com/wiki/Empire_Day_(episode)>)"
-[^Rise-of-the-Old-Masters-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rise of the Old Masters](<https://starwars.fandom.com/wiki/Rise_of_the_Old_Masters>)"
-[^Call-to-Action-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Call to Action](<https://starwars.fandom.com/wiki/Call_to_Action>)"
-[^Rebel-Resolve-17]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rebel Resolve](<https://starwars.fandom.com/wiki/Rebel_Resolve>)"
-[^Flight-of-the-Defender-18]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Flight of the Defender](<https://starwars.fandom.com/wiki/Flight_of_the_Defender>)"
-[^TMDate-19]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 12: The Siege](<https://starwars.fandom.com/wiki/Chapter_12:_The_Siege>)" to [[9 ABY]].
-[^Chapter-4-20]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 4: Sanctuary](<https://starwars.fandom.com/wiki/Chapter_4:_Sanctuary>)"
-[^AhsokaDate-21]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) places the events of "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[9 ABY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. The preceding episodes also take place after the events of *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Since "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)" takes place shortly after "Part Seven: Dreams and Madness," the events of [*Ahsoka* Season 1](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) must take place in 9 ABY.
-[^Part-One-22]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)"
-[^MurleyDB-23]: [Murley](https://www.starwars.com/databank/murley) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20231123192858/https://www.starwars.com/databank/murley))
-[^GEDate-24]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) to [[34 ABY]].
-[^GE-25]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Creature Stall]] at [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>)
-[^Insider-156-26]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[*Star Wars Rebels* Recounted](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Recounted>)" — [*Star Wars Insider* 156](<https://starwars.fandom.com/wiki/Star_Wars_Insider_156>)
-[^Ahsoka-5-Things-27]: [5 Things We Learned at the *Star Wars* Celebration Japan *Ahsoka* Panel](https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250420022618/https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2))
-[^Filoni-SWCE2016-28]: [Dave Filoni Interview | Star Wars Celebration Europe 2016](https://www.youtube.com/watch?v=QYWHjT1n5so) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230307230409/https://www.youtube.com/watch?v=QYWHjT1n5so))
+[^Empire-Day-13]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Empire Day](<https://starwars.fandom.com/wiki/Empire_Day_(episode)>)"
+[^Rise-of-the-Old-Masters-14]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rise of the Old Masters](<https://starwars.fandom.com/wiki/Rise_of_the_Old_Masters>)"
+[^Call-to-Action-15]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Call to Action](<https://starwars.fandom.com/wiki/Call_to_Action>)"
+[^Rebel-Resolve-16]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Rebel Resolve](<https://starwars.fandom.com/wiki/Rebel_Resolve>)"
+[^Flight-of-the-Defender-17]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Flight of the Defender](<https://starwars.fandom.com/wiki/Flight_of_the_Defender>)"
+[^TMDate-18]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 12: The Siege](<https://starwars.fandom.com/wiki/Chapter_12:_The_Siege>)" to [[9 ABY]].
+[^Chapter-4-19]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 4: Sanctuary](<https://starwars.fandom.com/wiki/Chapter_4:_Sanctuary>)"
+[^AhsokaDate-20]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) places the events of "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[9 ABY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. The preceding episodes also take place after the events of *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)*, which *Star Wars: Timelines* dates to 9 [['ABY-BBY' dating system|ABY]]. Since "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)" takes place shortly after "Part Seven: Dreams and Madness," the events of [*Ahsoka* Season 1](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) must take place in 9 ABY.
+[^Part-One-21]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)"
+[^MurleyDB-22]: [Murley](https://www.starwars.com/databank/murley) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20231123192858/https://www.starwars.com/databank/murley))
+[^GEDate-23]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) to [[34 ABY]].
+[^GE-24]: ![GalaxysEdgeLogo icon|52](https://static.wikia.nocookie.net/starwars/images/b/b3/GalaxysEdgeLogo_icon.png/revision/latest/scale-to-width-down/800) [[Creature Stall]] at [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>)
+[^Insider-156-25]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[*Star Wars Rebels* Recounted](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Recounted>)" — [*Star Wars Insider* 156](<https://starwars.fandom.com/wiki/Star_Wars_Insider_156>)
+[^Ahsoka-5-Things-26]: [5 Things We Learned at the *Star Wars* Celebration Japan *Ahsoka* Panel](https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250420022618/https://www.starwars.com/news/star-wars-celebration-2025-ahsoka-season-2))
+[^Filoni-SWCE2016-27]: [Dave Filoni Interview | Star Wars Celebration Europe 2016](https://www.youtube.com/watch?v=QYWHjT1n5so) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230307230409/https://www.youtube.com/watch?v=QYWHjT1n5so))
 
 ## External links
 
@@ -206,4 +205,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Gato_de_Lothal)
 
 - Related categories:
-- Loth-cats
+- [Loth-cats](<https://starwars.fandom.com/wiki/Category:Loth-cats>)

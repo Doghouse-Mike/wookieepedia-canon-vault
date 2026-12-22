@@ -1,8 +1,8 @@
 ---
 title: "KX9 laser cannon"
 source: "https://starwars.fandom.com/wiki/KX9_laser_cannon"
-revision: 15712691
-archived: 2026-12-02
+revision: 15897156
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Starship-mounted laser cannons"
@@ -77,6 +77,7 @@ The **KX9 laser cannon**,[^SWCT-X-wing-1] also known as the **KX-9 Laser Cannon*
 - "[Republic, Rebel, and Resistance Starfighters](<https://starwars.fandom.com/wiki/Republic,_Rebel,_and_Resistance_Starfighters>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - [*Star Wars: The Mandalorian*: Guide to Season One](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian:_Guide_to_Season_One>)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
 
 ## Notes and references
 

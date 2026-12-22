@@ -1,8 +1,8 @@
 ---
 title: "Yoda's second lightsaber"
 source: "https://starwars.fandom.com/wiki/Yoda's_second_lightsaber"
-revision: 15725346
-archived: 2026-12-03
+revision: 15891998
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Green lightsabers"
@@ -88,15 +88,23 @@ In the *[Disney Gallery: The Book of Boba Fett](<https://starwars.fandom.com/wik
 > ―Matt Martin, on the Yoda lightsaber discrepancy
 >
 
-*Star Wars: Complete Locations* depicted Yoda's first lightsaber as being stored in a box in Yoda's Hut by the time of the events of [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>).[^CL-2016-5] This was at the time, however, viewed as a contradiction, as the same lightsaber was destroyed in the [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Darth Vader* (2017) 1](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_1>).[^DV-1-8] When asked about this, writer [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) mused that perhaps Yoda built a new one, that he had more than one or that Darth Sidious built a fake to make a point.[^Soule-s-Tweet-17] [Lucasfilm Story Group](<https://starwars.fandom.com/wiki/Lucasfilm_Story_Group>)'s [Matt Martin](<https://starwars.fandom.com/wiki/Matt_Martin>) later stated that they were aware of the discrepancy, but that it was not an error as Yoda likely had more than a few lightsabers during his lifetime.[^Martin-s-Tweet-16] *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)* later confirmed the lightsaber in *Darth Vader* was not a fake.[^USWNE-18]
+![Yoda is depicted with his lightsaber on Dagobah in the art print "Done For Now You Are" by .|300](https://static.wikia.nocookie.net/starwars/images/6/64/Acme-DoneNowYouAre.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Yoda is depicted with his lightsaber on Dagobah in the art print "Done For Now You Are" by .
+
+Yoda is depicted with his lightsaber on Dagobah in the art print "Done For Now You Are" by Jon Siva.
+
+*Star Wars: Complete Locations* depicted Yoda's first lightsaber as being stored in a box in Yoda's Hut by the time of the events of [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>).[^CL-2016-5] This was at the time, however, viewed by some as a contradiction,[^Martin-s-Tweet-16] as the same lightsaber was destroyed in the [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Darth Vader* (2017) 1](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_1>).[^DV-1-8] When asked about this, writer [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) mused that perhaps Yoda built a new one, that he had more than one or that Darth Sidious built a fake to make a point.[^Soule-s-Tweet-17] [Lucasfilm Story Group](<https://starwars.fandom.com/wiki/Lucasfilm_Story_Group>)'s [Matt Martin](<https://starwars.fandom.com/wiki/Matt_Martin>) later stated that they were aware of the discrepancy, but that it was not an error as Yoda likely had more than a few lightsabers during his lifetime.[^Martin-s-Tweet-16] *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)* later confirmed the lightsaber in *Darth Vader* was not a fake.[^USWNE-18]
 
 The discrepancy was seemingly solved in the 2022 comic [*Crimson Reign* 3](<https://starwars.fandom.com/wiki/Crimson_Reign_3>), which stated that *one* of Yoda's lightsabers was destroyed during the celebration.[^Crimson-Reign-3-3] The short story "[Masters](<https://starwars.fandom.com/wiki/Masters>)," however, later established that Sidious wanted to collect Yoda's first lightsaber after his death and store it within the Imperial Palace as a trophy,[^Masters-7] which would suggest that Sidious did not have it destroyed as depicted in *Darth Vader* 1.[^DV-1-8]
 
-*[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* later confirmed that Mas Amedda destroyed the lightsaber which Yoda lost in the fight against Sidious, and the lightsaber that was offered to Grogu was a spare lightsaber found in Yoda's hut.[^CGttSWG-19]
+*[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* later confirmed that Mas Amedda destroyed the lightsaber which Yoda lost in the fight against Sidious, and the lightsaber that was offered to Grogu was a spare lightsaber found in Yoda's hut.[^CGttSWG-19] *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*, an updated release of *Complete Locations*, updated its text to say the box held "one of Yoda's lightsabers."[^CLNE-20] Soule explained that Yoda, like other Jedi, had multiple lightsabers,[^Yoda-owned-at-least-two-21][^Owned-more-than-one-22] a fact that was also established in *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)*.[^Yoda-s-Mission-23]
 
 ## Appearances
 
 - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 6: From the Desert Comes a Stranger](<https://starwars.fandom.com/wiki/Chapter_6:_From_the_Desert_Comes_a_Stranger>)" (First appearance)
+- [*The Book of Boba Fett* 6](<https://starwars.fandom.com/wiki/The_Book_of_Boba_Fett_6>)
 - *[Where I Go, He Goes](<https://starwars.fandom.com/wiki/Where_I_Go,_He_Goes>)* (In flashback(s))
 
 ## Sources
@@ -108,6 +116,7 @@ The discrepancy was seemingly solved in the 2022 comic [*Crimson Reign* 3](<http
 
    *[Disney Gallery: The Mandalorian](<https://starwars.fandom.com/wiki/Disney_Gallery:_The_Mandalorian>)* — "[The Book of Boba Fett](<https://starwars.fandom.com/wiki/Disney_Gallery:_The_Book_of_Boba_Fett>)"
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*
 - [Yoda's Lightsaber](https://www.starwars.com/databank/yoda-s-lightsaber) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20160116065011/https://www.starwars.com/databank/yoda-s-lightsaber)) (Picture only)
 
 ## Notes and references
@@ -127,10 +136,18 @@ The discrepancy was seemingly solved in the 2022 comic [*Crimson Reign* 3](<http
 [^TFABG-13]: [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>)
 [^BOBF-7-14]: *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 7: In the Name of Honor](<https://starwars.fandom.com/wiki/Chapter_7:_In_the_Name_of_Honor>)"
 [^Disney-Gallery-15]: ![DisneyGallery-TheMandalorian-logo|43](https://static.wikia.nocookie.net/starwars/images/8/81/DisneyGallery-TheMandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Disney Gallery: The Mandalorian](<https://starwars.fandom.com/wiki/Disney_Gallery:_The_Mandalorian>)* — "[The Book of Boba Fett](<https://starwars.fandom.com/wiki/Disney_Gallery:_The_Book_of_Boba_Fett>)"
-[^Martin-s-Tweet-16]: [Matt Martin](<https://starwars.fandom.com/wiki/Matt_Martin>) ([@missingwords](https://twitter.com/missingwords)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/missingwords/status/1094999689349353473)): "Yup we were aware of that. It's not an error though, it was clear from RotS that he didn't leave Coruscant with that saber. A 900 year old Jedi has probably had more than a few sabers in his life." ([backup link](https://web.archive.org/web/20200810122259/https://twitter.com/missingwords/status/1094999689349353473))
+[^Martin-s-Tweet-16]: [Matt Martin](<https://starwars.fandom.com/wiki/Matt_Martin>) ([@missingwords](https://twitter.com/missingwords)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/missingwords/status/1094999689349353473)): "Yup we were aware of that. It's not an error though, it was clear from RotS that he didn't leave Coruscant with that saber. A 900 year old Jedi has probably had more than a few sabers in his life." ([backup link](https://web.archive.org/web/20200810122259/https://twitter.com/missingwords/status/1094999689349353473)) (In response to: "Hey Matt! I was reading my Complete Locations book and I think that I found a continuity error: Yoda's lightsaber is depicted here as being present on Yoda's Hut by the time of TESB, but in @CharlesSoule's Dark Lord of the Sith comic books, it was burned in the first issue?")
 [^Soule-s-Tweet-17]: [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/1094940389306499072)): "He built a new one. Or he had more than one. Or Palpatine made up a fake one to make a point. Y'know? Errors, seek not. Stories, enjoy you should!" ([backup link](https://web.archive.org/web/20190918194118/https://twitter.com/CharlesSoule/status/1094940389306499072))
 [^USWNE-18]: *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
 [^CGttSWG-19]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+[^CLNE-20]: *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*
+[^Yoda-owned-at-least-two-21]: [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/2128497712777842737)): "I've also gotten questions (seriously) about how Luke Skywalker could offer Yoda's lightsaber to Grogu during THE MANDALORIAN Season 3, when we clearly saw Mas Amedda destroy it during my DARTH VADER series. Answer: Like many Jedi, Yoda owned (at least) two." (*[backup link](https://ghostarchive.org/archive/F5SjF)*)
+[^Owned-more-than-one-22]: [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) ([@CharlesSoule](https://twitter.com/CharlesSoule)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/CharlesSoule/status/2128522004420833783)): "Didn’t say Yoda had a backup. Said he owned more than one. Luke built a new one when he lost his first one. Obi-Wan built at least three (I believe.) Anakin built new ones as needed. High Republic Jedi did the same." (*[backup link](https://ghostarchive.org/archive/RZ9Eu)*)
+[^Yoda-s-Mission-23]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Yoda's Mission](<https://starwars.fandom.com/wiki/Yoda's_Mission>)"
+
+## External links
+
+- [Done For Now You Are](https://www.acmearchivesdirect.com/collections/star-wars-artwork/products/done-for-now-you-are-jon-siva) on [Acme Archives Direct](<https://starwars.fandom.com/wiki/Acme_Archives_Direct>)'s [official website](https://www.acmearchivesdirect.com) (**[backup link](https://web.archive.org/web/20261209053635/https://www.acmearchivesdirect.com/collections/star-wars-artwork/products/done-for-now-you-are-jon-siva)**)
 
 In other languages
 

@@ -3,8 +3,8 @@ title: "Red Company"
 aliases:
   - "Red unit (41st Elite Corps)"
 source: "https://starwars.fandom.com/wiki/Red_Company"
-revision: 15717173
-archived: 2026-12-02
+revision: 15895406
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Grand Army of the Republic companies"
@@ -63,7 +63,7 @@ Red Company was led by a [[Unidentified unit commander|unit commander]], who ser
 
 ## Behind the scenes
 
-The Red Company first appeared, albeit unnamed, in the theatrical [2005](<https://starwars.fandom.com/wiki/2005>) [Skywalker saga](<https://starwars.fandom.com/wiki/Star_Wars_saga>) film [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>).[^Episode-III-1] It was identified in the [60th edition](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_60>) of *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>).[^HC-60-2]
+The Red Company first appeared, albeit unnamed, in the theatrical [2005](<https://starwars.fandom.com/wiki/2005>) [Skywalker saga](<https://starwars.fandom.com/wiki/Star_Wars_saga>) film [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>).[^Episode-III-1] It was identified in the [60th edition](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_60>) of *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* by [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>).[^HC-60-2]
 
 ## Appearances
 
@@ -100,4 +100,5 @@ The Red Company first appeared, albeit unnamed, in the theatrical [2005](<https:
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Compa%C3%B1%C3%ADa_Roja)
 - [Türkçe](https://starwarsturkiye.com/wiki/K%C4%B1z%C4%B1l_B%C3%B6l%C3%BCk)

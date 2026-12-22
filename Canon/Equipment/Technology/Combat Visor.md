@@ -1,8 +1,8 @@
 ---
 title: "Combat Visor"
 source: "https://starwars.fandom.com/wiki/Combat_Visor"
-revision: 15295329
-archived: 2026-12-02
+revision: 15889246
+archived: 2026-12-21
 categories:
   - "Category - Apparel for combat"
   - "Category - Canon articles"
@@ -33,3 +33,7 @@ The game [Tales from the Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_W
 
 [^LastCall-1]: *[Star Wars: Tales from the Galaxy's Edge – Last Call](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge_–_Last_Call>)*
 [^date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) to [[34 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B3%E3%83%B3%E3%83%90%E3%83%83%E3%83%88%E3%83%BB%E3%83%90%E3%82%A4%E3%82%B6%E3%83%BC)

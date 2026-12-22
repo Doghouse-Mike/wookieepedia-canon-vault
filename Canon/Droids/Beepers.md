@@ -31,7 +31,7 @@ tags:
 > ―Kai Brightstar to Beepers
 >
 
-**Beepers** was an [[Astromech droid|astromech droid]] from the [[Old Republic-era]]. During the [[High Republic Era]], he served the [[Droid|droid]] mechanic [[Rek Minuu]] before learning of Minuu's [[Thief|thievery]] of droid parts. Beepers left Minuu and joined the [[Jedi Initiate|Jedi Initiates]] [[Kai Brightstar]], [[Nubs]], and [[Lys Solay]] at [[Dotti's Droid Workshop]]—alongside fellow astromechs [[Dozer]] and [[Gigi]]—[^DroidFriends-1]sometime between [[232 BBY]] and [[230 BBY]].[^Date-3] At the workshop, [[Dotti]] replaced Beepers' old [[Vocabulator|vocabulator]] with a new one.[^DroidFriends-1]
+**Beepers** was an [[Astromech droid|astromech droid]] from the Old Republic-era. During the [[High Republic Era]], he served the [[Droid|droid]] mechanic [[Rek Minuu]] before learning of Minuu's [[Thief|thievery]] of droid parts. Beepers left Minuu and joined the [[Jedi Initiate|Jedi Initiates]] [[Kai Brightstar]], [[Nubs]], and [[Lys Solay]] at [[Dotti's Droid Workshop]]—alongside fellow astromechs [[Dozer]] and [[Gigi]]—[^DroidFriends-1]sometime between [[232 BBY]] and [[230 BBY]].[^Date-3] At the workshop, [[Dotti]] replaced Beepers' old [[Vocabulator|vocabulator]] with a new one.[^DroidFriends-1]
 
 ## Appearances
 

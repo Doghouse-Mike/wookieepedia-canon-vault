@@ -30,7 +30,7 @@ tags:
 > | **Technical specifications** | |
 > | Pronouns | He/him[^SWZC-1] |
 
-A **Hunter-Killer assassin droid** who dated back to the days of the [[Old Republic-era]] was still active in [[The galaxy|the galaxy]][^SWZC-1] in [[18 BBY]][^SWZCDate-2] during the [[Imperial Era]], by which time the [[Droid|droid]] had lost an [[Limb|arm]] that he desired to get back. The droid's arm had, by that point, fallen into the depths of the [[Planet|planet]] [[Lotho Minor]].[^SWZC-1]
+A **Hunter-Killer assassin droid** who dated back to the days of the Old Republic-era was still active in [[The galaxy|the galaxy]][^SWZC-1] in [[18 BBY]][^SWZCDate-2] during the [[Imperial Era]], by which time the [[Droid|droid]] had lost an [[Limb|arm]] that he desired to get back. The droid's arm had, by that point, fallen into the depths of the [[Planet|planet]] [[Lotho Minor]].[^SWZC-1]
 
 The droid was a member of the [HK-series assassin droid](<https://starwars.fandom.com/wiki/HK-series_assassin_droid>) line, which was rarely seen by the time of the Imperial Era. He had a ruthless, violent personality and little taste for negotiation. He spoke in a chilling monotone.[^SWZC-1]
 

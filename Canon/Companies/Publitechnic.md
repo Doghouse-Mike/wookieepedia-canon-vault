@@ -27,7 +27,7 @@ tags:
 
 ## Behind the scenes
 
-Publitechnic was mentioned within [canon](<https://starwars.fandom.com/wiki/Canon>) through the [Droid Directory](<https://starwars.fandom.com/wiki/Droid_Directory>) section of the magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>), which was published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) in [2017](<https://starwars.fandom.com/wiki/2017>).[^BuildR2-38-1]
+Publitechnic was mentioned within [canon](<https://starwars.fandom.com/wiki/Canon>) through the [Droid Directory](<https://starwars.fandom.com/wiki/Droid_Directory>) section of the magazine [*Star Wars: Build Your Own R2-D2* 38](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_38>), which was published by De Agostini in [2017](<https://starwars.fandom.com/wiki/2017>).[^BuildR2-38-1]
 
 ## Sources
 

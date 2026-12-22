@@ -1,8 +1,8 @@
 ---
 title: "Micah Giiett"
 source: "https://starwars.fandom.com/wiki/Micah_Giiett"
-revision: 15883509
-archived: 2026-12-02
+revision: 15905035
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Individuals of unspecified gender"
@@ -23,11 +23,11 @@ tags:
 > | **Chronological & political information** | |
 > | Affiliation(s) | [[Jedi Order]][^Panini-1] |
 
-**Micah Giiett** was an individual who served as a [[Jedi Master]] in the [[Jedi Order]] during the [[Clone Wars]][^Panini-1] between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]].[^Timelines-2] They acted as a mentor to [[Jedi General]] [[Bultar Swan]] during the conflict.[^Panini-1]
+**Micah Giiett** was an individual who served as a [[Jedi Master]] in the [[Jedi Order]] during the [[Clone Wars]][^Panini-1] fought between the [[Galactic Republic]] and the [[Confederacy of Independent Systems]] from [[22 BBY]] to [[19 BBY]].[^Timelines-2] They acted as a mentor to [[Jedi General]] [[Bultar Swan]] during the conflict.[^Panini-1]
 
 ## Behind the scenes
 
-In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), Micah Giiett was mentioned in [Panini](<https://starwars.fandom.com/wiki/Panini>)'s [*Star Wars Magazine* 2](<https://starwars.fandom.com/wiki/Star_Wars_Magazine_2_(Panini)>),[^Panini-1] which was released on [May 27](<https://starwars.fandom.com/wiki/May_27>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Date-3] The [character](<https://starwars.fandom.com/wiki/Micah_Giiett/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where he first appeared in the [first issue](<https://starwars.fandom.com/wiki/Jedi_Council:_Acts_of_War_1>) of the *[Star Wars: Jedi Council: Acts of War](<https://starwars.fandom.com/wiki/Star_Wars:_Jedi_Council:_Acts_of_War>)* [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series. The issue was written by [Randy Stradley](<https://starwars.fandom.com/wiki/Randy_Stradley>), illustrated by [Davidé Fabbri](<https://starwars.fandom.com/wiki/Davidé_Fabbri>), and published by [Dark Horse Comics](<https://starwars.fandom.com/wiki/Dark_Horse_Comics>)[^JCAoW-4] on [June 21](<https://starwars.fandom.com/wiki/June_21>), [2000](<https://starwars.fandom.com/wiki/2000>).[^Marvel-5]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), Micah Giiett was mentioned in the [second issue](<https://starwars.fandom.com/wiki/Star_Wars_Magazine_2_(Panini)>) of [Panini](<https://starwars.fandom.com/wiki/Panini>)'s [*Star Wars Magazine*](<https://starwars.fandom.com/wiki/Star_Wars_Magazine_(Panini)>),[^Panini-1] which was released on [May 27](<https://starwars.fandom.com/wiki/May_27>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Date-3] The [character](<https://starwars.fandom.com/wiki/Micah_Giiett/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where he first appeared in the [first issue](<https://starwars.fandom.com/wiki/Jedi_Council:_Acts_of_War_1>) of the *[Star Wars: Jedi Council: Acts of War](<https://starwars.fandom.com/wiki/Star_Wars:_Jedi_Council:_Acts_of_War>)* [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series. The issue was written by [Randy Stradley](<https://starwars.fandom.com/wiki/Randy_Stradley>), illustrated by [Davidé Fabbri](<https://starwars.fandom.com/wiki/Davidé_Fabbri>), and published by [Dark Horse Comics](<https://starwars.fandom.com/wiki/Dark_Horse_Comics>)[^JCAoW-4] on [June 21](<https://starwars.fandom.com/wiki/June_21>), [2000](<https://starwars.fandom.com/wiki/2000>).[^Marvel-5]
 
 ## Sources
 

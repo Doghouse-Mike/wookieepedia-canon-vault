@@ -17,7 +17,7 @@ affiliation:
   - "[[Jedi Order]]"
   - "[[Galactic Republic]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -37,7 +37,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^manu-and-degree-1] |
 > | Product line | [[R-series]][^SWCT-2] |
-> | Model | Modified [[R4 astromech droid]][^SWCT-2] |
+> | Model | Modified R4 astromech droid[^SWCT-2] |
 > | Class | [[Astromech droid]][^Rise-of-the-Separatists-3] |
 > | Degree | [[Class two droid]][^manu-and-degree-1] |
 > | **Technical specifications** | |
@@ -46,13 +46,13 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Jedi Order]][^Complete-Vehicles-5]<br>• [[Galactic Republic]][^AotC-4] |
 
-The **R4-P Astromech**[^Delta-7-6] was a model of [[R-series]] [[Astromech droid|astromech droid]][^SWCT-2] manufactured by [[Industrial Automaton]].[^manu-and-degree-1] It was a modified [[R4 astromech droid|R4-series]][^SWCT-2] that could be permanently integrated[^Rise-of-the-Separatists-3] into the customized [[Jedi]] version[^Complete-Vehicles-5] of the [[Kuat Systems Engineering]] [[Delta-7 Aethersprite-class light interceptor|Delta-7 *Aethersprite*-class light interceptor]], allowing the [[Starfighter|starfighter]] to interface with KSE's [[Syliure-31 hyperspace docking ring]].[^Rise-of-the-Separatists-3]
+The **R4-P Astromech**[^Delta-7-6] was a model of [[R-series]] [[Astromech droid|astromech droid]][^SWCT-2] manufactured by [[Industrial Automaton]].[^manu-and-degree-1] It was a modified R4-series[^SWCT-2] that could be permanently integrated[^Rise-of-the-Separatists-3] into the customized [[Jedi]] version[^Complete-Vehicles-5] of the [[Kuat Systems Engineering]] [[Delta-7 Aethersprite-class light interceptor|Delta-7 *Aethersprite*-class light interceptor]], allowing the [[Starfighter|starfighter]] to interface with KSE's [[Syliure-31 hyperspace docking ring]].[^Rise-of-the-Separatists-3]
 
 [[Jedi Master]] [[Obi-Wan Kenobi]]'s companion [[R4-P17]] was a [[Droid|droid]] of this model.[^Guardians-of-the-Republic-7]
 
 ## Behind the scenes
 
-Despite bearing the [[R4 astromech droid|R4]] prefix, the R4-P model possessed the dome-shaped head[^Delta-7-6] of a standard [[R2-series astromech droid]][^Downfall-of-a-Droid-8] rather than the cone-shaped one of standard R4 units.[^R4-FB-9]
+Despite bearing the R4 prefix, the R4-P model possessed the dome-shaped head[^Delta-7-6] of a standard [[R2-series astromech droid]][^Downfall-of-a-Droid-8] rather than the cone-shaped one of standard R4 units.[^R4-FB-9]
 
 ## Appearances
 

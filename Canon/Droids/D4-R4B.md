@@ -16,7 +16,7 @@ affiliation:
   - "[[Alliance to Restore the Republic]]"
   - "[[Massassi Group]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -34,7 +34,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^Stats-1] |
 > | Product line | [[R-series]][^UVG-2] |
-> | Model | [[R4 astromech droid]][^Geektionary-3] |
+> | Model | R4 astromech droid[^Geektionary-3] |
 > | Class | [[Astromech droid]][^UVG-2] |
 > | **Technical specifications** | |
 > | Height | 1.15 [[Meter\|meters]] (3 [[Foot\|ft]] 9 in)[^Stats-1] |
@@ -44,11 +44,11 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Alliance to Restore the Republic]][^UVG-2]<br>• [[Massassi Group]][^UVG-2] |
 
-**D4-R4B**, also known as "**Arforb**," was a grouchy [[R4 astromech droid]] that served in the [[Alliance to Restore the Republic]]. The [[Astromech droid|astromech droid]] was stationed in the [[Great Temple]] on the [[Moon|moon]] [[Yavin 4]] where it excelled at ground maintenance in order to compensate for a programming glitch that meant it was afraid of flying, meaning it was not assigned [[Starfighter|starfighter]] duty. In [[1 BBY]], the [[Droid|droid]] was in one of the temple's [[Hangar|hangars]] on several occasions when the criminal [[Jyn Erso]] passed through.
+**D4-R4B**, also known as "**Arforb**," was a grouchy R4 astromech droid that served in the [[Alliance to Restore the Republic]]. The [[Astromech droid|astromech droid]] was stationed in the [[Great Temple]] on the [[Moon|moon]] [[Yavin 4]] where it excelled at ground maintenance in order to compensate for a programming glitch that meant it was afraid of flying, meaning it was not assigned [[Starfighter|starfighter]] duty. In [[1 BBY]], the [[Droid|droid]] was in one of the temple's [[Hangar|hangars]] on several occasions when the criminal [[Jyn Erso]] passed through.
 
 ## Biography
 
-D4-R4B, nicknamed "Arforb," was an [[R4 astromech droid]][^Geektionary-3] that served in the [[Massassi Group]] of the [[Alliance to Restore the Republic]] based in the [[Great Temple]] on the [[Moon|moon]] [[Yavin 4]]. One of dozens of[^UVG-2] [[Industrial Automaton]]'s[^Stats-1] [[R-series]] [[Astromech droid|astromech droids]] in the base's [[Droid|droid]] labor pool, D4-R4B had a programming glitch that made it afraid of flying. As such, the droid was not assigned [[Starfighter|starfighter]] duty, but excelled at ground maintenance to compensate for its shortcomings.[^UVG-2]
+D4-R4B, nicknamed "Arforb," was an R4 astromech droid[^Geektionary-3] that served in the [[Massassi Group]] of the [[Alliance to Restore the Republic]] based in the [[Great Temple]] on the [[Moon|moon]] [[Yavin 4]]. One of dozens of[^UVG-2] [[Industrial Automaton]]'s[^Stats-1] [[R-series]] [[Astromech droid|astromech droids]] in the base's [[Droid|droid]] labor pool, D4-R4B had a programming glitch that made it afraid of flying. As such, the droid was not assigned [[Starfighter|starfighter]] duty, but excelled at ground maintenance to compensate for its shortcomings.[^UVG-2]
 
 In [[1 BBY]],[^Date-4] D4-R4B was stood in one of the Great Temple's [[Hangar|hangars]] when the criminal [[Jyn Erso]] was escorted through the room by a member of the Alliance's [[Unidentified Rebel MP|military police]]. Soon after, the R4 unit was stood with fellow astromech[^Rogue-One-5] [[R2-BHD]][^UVG-2] beside a [[T-65 X-wing starfighter]] in the hangar when Erso was led back through by [[Rebel Alliance Intelligence Service|Alliance Intelligence]] agent [[Captain]] [[Cassian Jeron Andor|Cassian Andor]] before they [[Operation Fracture|departed]] for the moon [[Jedha]]. Sometime later, D4-R4B was stood in the mouth of the hangar as Erso and Andor boarded the [[Mission to Eadu|stolen]] [[Galactic Empire|Imperial]] [[Zeta-class Heavy Cargo Shuttle|cargo shuttle]] [[SW-0608]] in order to [[Battle of Scarif|travel]] to the [[Planet|planet]] [[Scarif]].[^Rogue-One-5]
 
@@ -83,7 +83,7 @@ D4-R4B was created for the [Anthology Series](<https://starwars.fandom.com/wiki/
 
 ## Notes and references
 
-[^Stats-1]: [*Star Wars: Build Your Own R2-D2* 82](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_82>) [Droid Directory: R2-D2 Astromech, Part 5](<https://starwars.fandom.com/wiki/Droid_Directory>) establishes the [[Droid|droid]] [[M5-BZ]] to be an [[R4 astromech droid]]. *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)* states that M5-BZ is manufactured by [[Industrial Automaton]] and stands 1.15 [[Meter|meters]] (3 [[Foot|ft]] 9 in) tall. These traits must also apply to other R4 units, which includes D4-R4B according to *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)*.
+[^Stats-1]: [*Star Wars: Build Your Own R2-D2* 82](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_82>) [Droid Directory: R2-D2 Astromech, Part 5](<https://starwars.fandom.com/wiki/Droid_Directory>) establishes the [[Droid|droid]] [[M5-BZ]] to be an R4 astromech droid. *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)* states that M5-BZ is manufactured by [[Industrial Automaton]] and stands 1.15 [[Meter|meters]] (3 [[Foot|ft]] 9 in) tall. These traits must also apply to other R4 units, which includes D4-R4B according to *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)*.
 [^UVG-2]: *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
 [^Geektionary-3]: *[Star Wars: Geektionary: The Galaxy from A - Z](<https://starwars.fandom.com/wiki/Star_Wars:_Geektionary:_The_Galaxy_from_A_-_Z>)*
 [^Date-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)* to [[1 BBY]].

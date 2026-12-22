@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-Magnetising cluster bombs first appeared in the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Shattered Empire* 2](<https://starwars.fandom.com/wiki/Shattered_Empire_2>), which was written by [Greg Rucka](<https://starwars.fandom.com/wiki/Greg_Rucka>) and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Shattered-Empire-2-1] on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-4] They were later identified in [*Star Wars Helmet Collection* 26](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_26>), a magazine published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) in [2016](<https://starwars.fandom.com/wiki/2016>).[^HC26-2]
+Magnetising cluster bombs first appeared in the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Shattered Empire* 2](<https://starwars.fandom.com/wiki/Shattered_Empire_2>), which was written by [Greg Rucka](<https://starwars.fandom.com/wiki/Greg_Rucka>) and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Shattered-Empire-2-1] on [October 7](<https://starwars.fandom.com/wiki/October_7>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-4] They were later identified in [*Star Wars Helmet Collection* 26](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_26>), a magazine published by De Agostini in [2016](<https://starwars.fandom.com/wiki/2016>).[^HC26-2]
 
 ## Appearances
 

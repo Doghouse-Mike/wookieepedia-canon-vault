@@ -4,8 +4,8 @@ aliases:
   - "Cumulus Class Corsair"
   - "Cumulus-class Corsair"
 source: "https://starwars.fandom.com/wiki/Cumulus-class_corsair"
-revision: 15706781
-archived: 2026-12-02
+revision: 15898417
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Capital ship classes"
@@ -51,14 +51,19 @@ tags:
 > | **Usage** | |
 > | Affiliation | [[Gorian Shard's pirate crew]][^Chapter-21-1] |
 
+> "*When it comes to warships, pirates love* Cumulus*-class Corsairs because they really pack a punch.*"
+>
+> ―[[Hugo Durant]]
+>
+
+The ***Cumulus*-class corsair** was a type of [[Corsair|corsair]] [[Starship|starship]] favored by [[Pirate|pirates]] due to the power they held.[^Cookbook-3] [[Gorian Shard's pirate Corsair|One]] was used by the [[Pirate King]] [[Gorian Shard]][^Chapter-21-1] approximately five [[Standard year|years]] after the [[Battle of Endor]].[^MandoDate-4]
+
+## Description
+
 > "*Pirate King Gorian Shard is captaining a Cumulus Class Corsair carrying a complement of snubfighters. It has aerial bombardment capabilities.*"
 >
 > ―Bo-Katan Kryze
 >
-
-The ***Cumulus*-class corsair** was a type of [[Corsair|corsair]] ship used by the [[Pirate King]] [[Gorian Shard]][^Chapter-21-1] approximately five [[Standard year|years]] after the [[Battle of Endor]].[^MandoDate-3]
-
-## Description
 
 The Cumulus class was a roughly cruciform or [[Dagger|dagger]]-shaped [[Warship|warship]] with a prominent blade-shaped prow with a small command Tower in the aft with a compact Bridge with red lighting.[^Chapter-21-1]
 
@@ -68,7 +73,7 @@ It was armed with four [[Quad laser cannon|quad laser cannons]], fourteen ventra
 
 A [[Gorian Shard's pirate Corsair|Cumulus]] in service to the [[Pirate Nation]], specifically [[Gorian Shard's pirate crew|Gorian Shard's gang]], took part in the [[Pirate siege on Nevarro|pirate siege on Nevarro]]. Despite its capabilities, the ship was eventually brought down and destroyed by [[Din Djarin's N-1 starfighter]] and [[Gauntlet (Bo-Katan Kryze)|Bo-Katan Kryze's Gauntlet starfighter]] during the siege, which ultimately resulted in Gorian Shard's death.[^Chapter-21-1]
 
-One *Cumulus*-class vessel was present within[^Barrier-4] the [[Outer Rim Territories]] [[Shadowport|shadowport]][^Smuggler-s-Guide-5] [[Borgo Prime]][^Barrier-4] around [[9 ABY]].[^9-ABY-Date-6]
+One *Cumulus*-class vessel was present within[^Barrier-5] the [[Outer Rim Territories]] [[Shadowport|shadowport]][^Smuggler-s-Guide-6] [[Borgo Prime]][^Barrier-5] around [[9 ABY]].[^9-ABY-Date-7]
 
 ## Appearances
 
@@ -93,15 +98,17 @@ One *Cumulus*-class vessel was present within[^Barrier-4] the [[Outer Rim Territ
 - [Who Arrrrr the Pirates in the New Republic?](https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20241125142720/https://www.starwars.com/news/who-are-the-pirates-of-the-new-republic))
 - [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>)
 - *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
+- *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 
 ## Notes and references
 
 [^Chapter-21-1]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 21: The Pirate](<https://starwars.fandom.com/wiki/Chapter_21:_The_Pirate>)"
 [^SecondEdition-2]: [*Star Wars Encyclopedia of Starfighters and Other Vehicles*, second edition](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles_(second_edition)>)
-[^MandoDate-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 16: The Rescue](<https://starwars.fandom.com/wiki/Chapter_16:_The_Rescue>)" to [[9 ABY]]. In addition, ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) also dates "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to 9 [['ABY-BBY' dating system|ABY]] per *Timelines*. "Part Seven: Dreams and Madness" takes place after the [[Liberation of Mandalore|liberation of Mandalore]], which is the main event depicted in "[Chapter 23: The Spies](<https://starwars.fandom.com/wiki/Chapter_23:_The_Spies>)" and "[Chapter 24: The Return](<https://starwars.fandom.com/wiki/Chapter_24:_The_Return>)," the final two episodes of [*The Mandalorian* Season Three](<https://starwars.fandom.com/wiki/The_Mandalorian_Season_Three>). Therefore, the events of "[Chapter 21: The Pirate](<https://starwars.fandom.com/wiki/Chapter_21:_The_Pirate>)" must take place in 9 ABY as well.
-[^Barrier-4]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[Way, Way Out Past the Barrier](<https://starwars.fandom.com/wiki/Way,_Way_Out_Past_the_Barrier>)"
-[^Smuggler-s-Guide-5]: *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
-[^9-ABY-Date-6]: [SWCA 2022: 20 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220527003823/https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase)) states that *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* takes place in the same timeframe as *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* and *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, both of which are dated to [[9 ABY]] per the reasoning here. Therefore, *Skeleton Crew* must take place around 9 [['ABY-BBY' dating system|ABY]] as well.
+[^Cookbook-3]: *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
+[^MandoDate-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of "[Chapter 16: The Rescue](<https://starwars.fandom.com/wiki/Chapter_16:_The_Rescue>)" to [[9 ABY]]. In addition, ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) also dates "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)" to nine [[Standard year|years]] after the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to 9 [['ABY-BBY' dating system|ABY]] per *Timelines*. "Part Seven: Dreams and Madness" takes place after the [[Liberation of Mandalore|liberation of Mandalore]], which is the main event depicted in "[Chapter 23: The Spies](<https://starwars.fandom.com/wiki/Chapter_23:_The_Spies>)" and "[Chapter 24: The Return](<https://starwars.fandom.com/wiki/Chapter_24:_The_Return>)," the final two episodes of [*The Mandalorian* Season Three](<https://starwars.fandom.com/wiki/The_Mandalorian_Season_Three>). Therefore, the events of "[Chapter 21: The Pirate](<https://starwars.fandom.com/wiki/Chapter_21:_The_Pirate>)" must take place in 9 ABY as well.
+[^Barrier-5]: ![SkeletonCrew-FinalLogo|41](https://static.wikia.nocookie.net/starwars/images/5/5a/SkeletonCrew-FinalLogo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* — "[Way, Way Out Past the Barrier](<https://starwars.fandom.com/wiki/Way,_Way_Out_Past_the_Barrier>)"
+[^Smuggler-s-Guide-6]: *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
+[^9-ABY-Date-7]: [SWCA 2022: 20 Highlights from Lucasfilm's Studio Showcase](https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220527003823/https://www.starwars.com/news/swca-2022-20-highlights-from-lucasfilms-studio-showcase)) states that *[Star Wars: Skeleton Crew](<https://starwars.fandom.com/wiki/Star_Wars:_Skeleton_Crew>)* takes place in the same timeframe as *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* and *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, both of which are dated to [[9 ABY]] per the reasoning here. Therefore, *Skeleton Crew* must take place around 9 [['ABY-BBY' dating system|ABY]] as well.
 
 In other languages
 

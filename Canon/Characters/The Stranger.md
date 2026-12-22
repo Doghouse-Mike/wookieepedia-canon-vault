@@ -7,8 +7,8 @@ aliases:
   - "Smilo Ren"
   - "The Master"
 source: "https://starwars.fandom.com/wiki/The_Stranger"
-revision: 15820647
-archived: 2026-12-03
+revision: 15895057
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Fallen Jedi"
@@ -383,7 +383,7 @@ He was armed with a single red-bladed [[The Stranger's lightsaber|lightsaber]], 
 
 ### Overview
 
-Qimir was created for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) live-action series [*The Acolyte*](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)[^Characters-Revealed-30] and first appeared in the show's first and second episodes, "[Lost / Found](<https://starwars.fandom.com/wiki/Lost_/_Found>)"[^Lost-Found-19] and "[Revenge / Justice](<https://starwars.fandom.com/wiki/Revenge_/_Justice>),"[^Revenge-Justice-9] which were released on [June 4](<https://starwars.fandom.com/wiki/June_4>), [2024](<https://starwars.fandom.com/wiki/2024>).[^Characters-Revealed-30] The character was first depicted, however, in the first official trailer for the series, which was uploaded on [March 19](<https://starwars.fandom.com/wiki/March_19>) of the same year,[^Trailer-31] and the name "Qimir" was first revealed in the [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) article "[The Acolyte Characters Revealed - First Look](https://www.starwars.com/news/the-acolyte-databank)," which was posted on the same day.[^First-Look-32]
+Qimir was created for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) live-action series [*The Acolyte*](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>).[^Characters-Revealed-30] The character was first depicted in the first official trailer for the series, which was uploaded on [March 19](<https://starwars.fandom.com/wiki/March_19>) of the same year,[^Trailer-31] and the name "Qimir" was first revealed in the [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) article "[The Acolyte Characters Revealed - First Look](https://www.starwars.com/news/the-acolyte-databank)," which was posted on the same day.[^First-Look-32] He made his first full appearance in the show's first and second episodes, "[Lost / Found](<https://starwars.fandom.com/wiki/Lost_/_Found>)"[^Lost-Found-19] and "[Revenge / Justice](<https://starwars.fandom.com/wiki/Revenge_/_Justice>),"[^Revenge-Justice-9] which were released on [June 4](<https://starwars.fandom.com/wiki/June_4>), [2024](<https://starwars.fandom.com/wiki/2024>).[^Characters-Revealed-30]
 
 ### Portrayal by Manny Jacinto
 
@@ -426,7 +426,7 @@ The [[The Stranger's helmet|helmet's]] final design and creation was done by [Ne
 
 ### Teases and plans
 
-> "*It was in the design of the character, as well as knowing that we were going to introduce Darth Plagueis, who has to end up with Palpatine as his apprentice. Following the Rule of Two—a precept that limited the Sith to just two at any given time, a master and an apprentice—one way to keep it going it is if the Stranger is the first Knight of Ren, part of a Sith-adjacent cult that we know eventually survives.*"
+> "*It was in the design of the character, as well as knowing that we were going to introduce Darth Plagueis, who has to end up with Palpatine as his apprentice. Following the Rule of Two—a precept that limited the Sith to just two at any given time, a master and an apprentice—one way to keep it going is if the Stranger is the first Knight of Ren, part of a Sith-adjacent cult that we know eventually survives.*"
 >
 > ―Leslye Headland
 >

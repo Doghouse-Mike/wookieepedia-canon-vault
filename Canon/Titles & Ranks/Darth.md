@@ -1,8 +1,8 @@
 ---
 title: "Darth"
 source: "https://starwars.fandom.com/wiki/Darth"
-revision: 15880971
-archived: 2026-12-02
+revision: 15891561
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Sith ranks"
@@ -266,7 +266,7 @@ The title "Darth" first appeared in [George Lucas](<https://starwars.fandom.com/
 [^Episode-III-11]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
 [^Sidious-DB-12]: [Emperor Palpatine/Darth Sidious](https://www.starwars.com/databank/emperor-palpatine-darth-sidious) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20230208150427/https://www.starwars.com/databank/emperor-palpatine-darth-sidious))
 [^Sacrifice-13]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Sacrifice](<https://starwars.fandom.com/wiki/Sacrifice_(episode)>)"
-[^Sith-SWE-14]:  [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
+[^Sith-SWE-14]: [Sith](https://web.archive.org/web/20140611233856/http://starwars.com/explore/encyclopedia/groups/sith) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/sith) is defunct)
 [^Gaze-of-Stone-15]: "[Gaze of Stone](<https://starwars.fandom.com/wiki/Gaze_of_Stone>)" — *[Myths & Fables](<https://starwars.fandom.com/wiki/Myths_&_Fables>)*
 [^A-Life-Immortal-16]: "[A Life Immortal](<https://starwars.fandom.com/wiki/A_Life_Immortal>)" — *[Dark Legends](<https://starwars.fandom.com/wiki/Dark_Legends>)*
 [^Master-Apprentice-17]: *[Master & Apprentice](<https://starwars.fandom.com/wiki/Master_&_Apprentice>)*
@@ -274,7 +274,7 @@ The title "Darth" first appeared in [George Lucas](<https://starwars.fandom.com/
 [^TSWB-19]: *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)*
 [^Dooku-JL-20]: *[Dooku: Jedi Lost](<https://starwars.fandom.com/wiki/Dooku:_Jedi_Lost>)*
 [^Kindling-21]: "[The Kindling](<https://starwars.fandom.com/wiki/The_Kindling>)" — *[Life Day Treasury](<https://starwars.fandom.com/wiki/Life_Day_Treasury>)*
-[^Bane-SWE-22]:  [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
+[^Bane-SWE-22]: [Darth Bane](https://web.archive.org/web/20140614023011/http://starwars.com/explore/encyclopedia/characters/darth-bane) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/darth-bane) is defunct)
 [^HC-2-23]: [*Star Wars Helmet Collection*: Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_2>) Databank A-Z: Alzoc III–Antilles
 [^BMF-44-24]: [*Star Wars: Build the Millennium Falcon* 44](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_44>) [Starship Fact File: Sith Infiltrator — *Scimitar*](<https://starwars.fandom.com/wiki/Starship_Fact_File>)
 [^TROS-EE-25]: *[Star Wars: The Rise of Skywalker: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_Expanded_Edition>)*
@@ -323,4 +323,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%94%D0%B0%D1%80%D1%82)
 
 - Related categories:
-- Darths
+- [Darths](<https://starwars.fandom.com/wiki/Category:Darths>)

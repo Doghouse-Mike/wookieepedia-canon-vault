@@ -26,7 +26,7 @@ In [[21 BBY]],[^21-BBY-2] following the [[Second Battle of Geonosis]] during the
 
 ## Behind the scenes
 
-The attacks on hyperspace routes were mentioned in "[The Clone Wars Begin](<https://starwars.fandom.com/wiki/The_Clone_Wars_Begin>)," a [2021](<https://starwars.fandom.com/wiki/2021>) issue of [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>)'s [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) line of reference magazines.[^Clone-Wars-1]
+The attacks on hyperspace routes were mentioned in "[The Clone Wars Begin](<https://starwars.fandom.com/wiki/The_Clone_Wars_Begin>)," a [2021](<https://starwars.fandom.com/wiki/2021>) issue of De Agostini's [*Star Wars Encyclopedia*](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>) line of reference magazines.[^Clone-Wars-1]
 
 ## Sources
 

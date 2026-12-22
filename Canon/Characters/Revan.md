@@ -1,8 +1,8 @@
 ---
 title: "Revan"
 source: "https://starwars.fandom.com/wiki/Revan"
-revision: 15881241
-archived: 2026-12-03
+revision: 15898300
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Individuals of unspecified gender"
@@ -81,7 +81,14 @@ The cut scene of Revan is set in the [[Well of the Dark Side]] on the planet [[M
 
 ### LEGO media
 
-Revan, referred to once more as Darth Revan, appears in *[LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebuild_the_Galaxy_-_Pieces_of_the_Past>)*,[^Meet-Darth-Revan-13] a non-canon four part series that aired on [Disney+](<https://starwars.fandom.com/wiki/Disney+>) on [September 19](<https://starwars.fandom.com/wiki/September_19>), [2025](<https://starwars.fandom.com/wiki/2025>).[^Pieces-of-the-Past-Release-Date-14]
+> "*And Darth Revan, not as familiar with your work, but based on your clothes I'm thinking Old Republic?*"\
+> *\[Revan ignites lightsaber\]*\
+> "*Not much of a talker! Ok.*"
+>
+> ―Sig Greebling, to Darth Revan
+>
+
+Revan, referred to once more as Darth Revan, appears in *[LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebuild_the_Galaxy_-_Pieces_of_the_Past>)*,[^Meet-Darth-Revan-14] a non-canon four part series that aired on [Disney+](<https://starwars.fandom.com/wiki/Disney+>) on [September 19](<https://starwars.fandom.com/wiki/September_19>), [2025](<https://starwars.fandom.com/wiki/2025>).[^Pieces-of-the-Past-Release-Date-15]
 
 ## Appearances
 
@@ -119,8 +126,9 @@ Revan, referred to once more as Darth Revan, appears in *[LEGO Star Wars: Rebuil
 [^Echoes-10]: ![SWTOR mini|57](https://static.wikia.nocookie.net/starwars/images/a/ae/SWTOR_mini.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Old Republic: Onslaught](<https://starwars.fandom.com/wiki/Star_Wars:_The_Old_Republic:_Onslaught>)* — Mission: "Echoes of Oblivion" on Odessen
 [^TCW-S3-11]: [*Star Wars: The Clone Wars* The Complete Season Three](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_The_Complete_Season_Three>)
 [^12]: [Sam Witwer](<https://starwars.fandom.com/wiki/Sam_Witwer>) ([@SamWitwer](https://twitter.com/SamWitwer)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/SamWitwer/status/1963273913145622551)): "George cut it because he wanted to make sure it was clear - there are no Sith ghosts. They cannot conceive of anything beyond death." ([backup link](https://web.archive.org/web/20250903161231/https://twitter.com/SamWitwer/status/1963273913145622551))
-[^Meet-Darth-Revan-13]: [LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past | Meet Darth Revan | Disney+](https://www.youtube.com/watch?v=xnXFmyCiWp8) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250904214842/https://www.youtube.com/watch?v=xnXFmyCiWp8))
-[^Pieces-of-the-Past-Release-Date-14]: [*LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past* Will Feature LEGO BrickHeadz Ahsoka and… Jaxxon?!](https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250419061039/https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past))
+[^PartTwo-13]: *[LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebuild_the_Galaxy_-_Pieces_of_the_Past>)* — "[Part Two](<https://starwars.fandom.com/wiki/Part_Two_(Pieces_of_the_Past)>)"
+[^Meet-Darth-Revan-14]: [LEGO Star Wars: Rebuild the Galaxy - Pieces of the Past | Meet Darth Revan | Disney+](https://www.youtube.com/watch?v=xnXFmyCiWp8) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250904214842/https://www.youtube.com/watch?v=xnXFmyCiWp8))
+[^Pieces-of-the-Past-Release-Date-15]: [*LEGO Star Wars: Rebuild the Galaxy: Pieces of the Past* Will Feature LEGO BrickHeadz Ahsoka and… Jaxxon?!](https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250419061039/https://www.starwars.com/news/star-wars-celebration-2025-lego-star-wars-rebuild-the-galaxy-pieces-of-the-past))
 
 In other languages
 

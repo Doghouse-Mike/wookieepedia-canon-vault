@@ -76,7 +76,7 @@ In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends
 [^Knights-of-Fate-4]: *[Knights of Fate](<https://starwars.fandom.com/wiki/Knights_of_Fate>)*
 [^Timelines-5]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^Imperial-Heist-6]: *[Star Wars Rebels: Imperial Heist](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Imperial_Heist>)*
-[^Altaya-7]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-7]: [Official Star Wars Encyclopedia](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 [^Dark-Force-Rising-8]: *[Dark Force Rising](<https://starwars.fandom.com/wiki/Dark_Force_Rising>)*
 [^TERC-9]: *[The Essential Reader's Companion](<https://starwars.fandom.com/wiki/The_Essential_Reader's_Companion>)*
 [^Sourcebook-10]: *[Dark Force Rising Sourcebook](<https://starwars.fandom.com/wiki/Dark_Force_Rising_Sourcebook>)*

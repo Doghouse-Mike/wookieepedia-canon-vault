@@ -34,7 +34,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Zam Wesell]][^AOTC-2]<br>• [[Galactic Empire]][^Rebel-Resolve-3]<br>• [[Imperial Press Corps]][^Rebel-Resolve-3]<br>• [[Pyke Syndicate]][^Solo-4] |
 
-**Courier droids**, also called **messenger droids**, were [[Droid|droids]] used to physically transport messages between locations. Several distinct models of messenger droids saw manufacturing, including the [[ASN courier droid]], and the [[KUP24 messenger droid|KUP24 messenger]]. [[R4 courier droid|Modified]] [[R4 astromech droid|R4-series astromech droids]] saw use as courier droids by the [[Galactic Empire]].
+**Courier droids**, also called **messenger droids**, were [[Droid|droids]] used to physically transport messages between locations. Several distinct models of messenger droids saw manufacturing, including the [[ASN courier droid]], and the [[KUP24 messenger droid|KUP24 messenger]]. [[R4 courier droid|Modified]] R4-series astromech droids saw use as courier droids by the [[Galactic Empire]].
 
 ## Models
 
@@ -52,7 +52,7 @@ The [[KUP24 messenger droid|KUP24 messenger]] was a small, flattened model that 
 
 An Imperial R4 courier droid
 
-The [[Galactic Empire]]'s [[Imperial Press Corps]] employed modified [[R4 astromech droid|R4-series astromech droids]] as [[R4 courier droid|courier droids]] with the purpose of carrying sensitive information between distanced locations while avoiding networks.[^Courier-Droid-9] R4 courier droids were specifically programmed by the Empire to be devoid of personality,[^Battle-to-the-End-10] and sported specialized markings denoting their courier status.[^Courier-Droid-9]
+The [[Galactic Empire]]'s [[Imperial Press Corps]] employed modified R4-series astromech droids as [[R4 courier droid|courier droids]] with the purpose of carrying sensitive information between distanced locations while avoiding networks.[^Courier-Droid-9] R4 courier droids were specifically programmed by the Empire to be devoid of personality,[^Battle-to-the-End-10] and sported specialized markings denoting their courier status.[^Courier-Droid-9]
 
 ## Appearances
 

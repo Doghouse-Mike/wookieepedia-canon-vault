@@ -56,7 +56,7 @@ Having his mind made, Katuunko contacted Dooku and stated his intention to join 
 
 ## Behind the scenes
 
-The Ambush on Rugosa first appeared in "[Ambush](<https://starwars.fandom.com/wiki/Ambush>),"[^Ambush-2] the first episode of the animated television series *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)'* [first season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_One>), which originally aired on [October 3](<https://starwars.fandom.com/wiki/October_3>), [2008](<https://starwars.fandom.com/wiki/2008>).[^Ambush-Ep-Guide-6] The ambush was later first identified the thirty-eighth issue of the [Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>) magazine series published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) in [2017](<https://starwars.fandom.com/wiki/2017>).[^HC-38-4]
+The Ambush on Rugosa first appeared in "[Ambush](<https://starwars.fandom.com/wiki/Ambush>),"[^Ambush-2] the first episode of the animated television series *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)'* [first season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_One>), which originally aired on [October 3](<https://starwars.fandom.com/wiki/October_3>), [2008](<https://starwars.fandom.com/wiki/2008>).[^Ambush-Ep-Guide-6] The ambush was later first identified the thirty-eighth issue of the [Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>) magazine series published by De Agostini in [2017](<https://starwars.fandom.com/wiki/2017>).[^HC-38-4]
 
 ## Appearances
 

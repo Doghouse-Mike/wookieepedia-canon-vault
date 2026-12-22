@@ -52,7 +52,7 @@ The Isatabith rain forest was first mentioned in the [2015](<https://starwars.fa
 [^Galactic-Atlas-2]: *[Star Wars: Galactic Atlas: Updated Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas:_Updated_Edition>)*
 [^Date-3]: *[Star Wars: Galactic Atlas: Updated Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas:_Updated_Edition>)* established that [[Alderaan]] was [[Destruction of Alderaan|destroyed]] in [[1 BBY]]. As the Isatabith [[Water|rain]] [[Forest|forest]] was located on Alderaan, it must have been destroyed as well.
 [^Encyclopedia-4]: "[Core Worlds, Colonies, the Inner Rim and Expansion Region](<https://starwars.fandom.com/wiki/Core_Worlds,_Colonies,_the_Inner_Rim_and_Expansion_Region>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Altaya-5]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on [Altaya](<https://starwars.fandom.com/wiki/De_Agostini>)'s [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
+[^Altaya-5]: [Encyclopédie Star Wars](https://www.altaya.fr/livres-bd/encyclopedie-star-wars) on Altaya's [official French website](https://www.altaya.fr) ([backup link](https://web.archive.org/web/20230327015212/https://www.altaya.fr/livres-bd/encyclopedie-star-wars))
 
 In other languages
 

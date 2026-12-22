@@ -1,8 +1,8 @@
 ---
 title: "Clone Youth Brigade"
 source: "https://starwars.fandom.com/wiki/Clone_Youth_Brigade"
-revision: 15705641
-archived: 2026-12-02
+revision: 15897585
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Grand Army of the Republic brigades"
@@ -59,6 +59,7 @@ The **Clone Youth Brigade** was a [[Brigade|brigade]] within the [[Grand Army of
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 121](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_121>)
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 122](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_122>)
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 123](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_123>)
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 ## Notes and references
 
@@ -72,4 +73,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Klon_Gen%C3%A7lik_Tugay%C4%B1)
 
 - Related categories:
-- Clone Youth Brigade members
+- [Clone Youth Brigade members](<https://starwars.fandom.com/wiki/Category:Clone_Youth_Brigade_members>)

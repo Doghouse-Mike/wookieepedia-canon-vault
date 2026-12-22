@@ -3,8 +3,8 @@ title: "Squad leader"
 aliases:
   - "Squadron Leader"
 source: "https://starwars.fandom.com/wiki/Squad_leader"
-revision: 15819950
-archived: 2026-12-03
+revision: 15896764
+archived: 2026-12-21
 categories:
   - "Category - Alliance to Restore the Republic ranks"
   - "Category - Canon articles"
@@ -18,16 +18,18 @@ tags:
 ---
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/Squadron_Leader/Legends>)
 
-![An Imperial shoretrooper squad leader|200](https://static.wikia.nocookie.net/starwars/images/a/a8/Shoretrooper_Squad_Leader_-_Hasbro.png/revision/latest/scale-to-width-down/800)
+> "*Squad leaders, we've picked up a new group of signals. Enemy fighters coming your way.*"
+>
+> ―[[Del Goren]], to Red and [[Gold Leader]]
+>
+
+![An Imperial shoretrooper squad leader|200](https://static.wikia.nocookie.net/starwars/images/8/81/Shoretrooper_-_Rogue_One.png/revision/latest/scale-to-width-down/800)
 
 An Imperial shoretrooper squad leader
 
-> "*Squad leaders, we've picked up a new group of signals. Enemy fighters coming your way.*"
->
-> ―Del Goren, to Red and [[Jon Vander|Gold leaders]]
->
+**Squad leaders**, also referred to as **squadron leaders** were the designated leaders of [[Starfighter|starfighter]] [[Squadron|squadrons]][^Episode-IV-1] or other types of military units, such as the [[Alliance to Restore the Republic]]'s [[Scout|special recon]] [[Squad|squad]] known as the [[Shrikes]].[^SR-2] Squad leaders in the [[Stormtrooper Corps]] were [[Stormtrooper Commander|Stormtrooper Commanders]] who were always found on the frontlines of any combat situation, leading their soldiers from the frontline.[^HonoStudio-3] [[Coastal defender stormtrooper]] squad leaders had their own unique [[Armor|armor]] coloration—compared to the average coastal defender, a squad leader had added [[Color|blue]] markings on their amor's chest and shoulders. Further, they did not wear an armor skirt, instead donning a [[Kama|kama]], nor did they wear an ammo pouch.[^ScarifStormtrooper-4]
 
-**Squad leaders**, also referred to as **squadron leaders** were the designated leaders of either [[Starfighter|starfighter]] [[Squadron|squadrons]][^Episode-IV-1] or military units such as the [[Alliance to Restore the Republic]]'s [[Scout|special recon]] [[Squad|squad]] known as the [[Shrikes]] or even the [[Galactic Empire|Imperial]] [[Scarif Deployment]].[^SR-2] Squad leaders in the [[Stormtrooper Corps]] were [[Stormtrooper Commander|Stormtrooper Commanders]] who were always found on the frontlines of any combat situation, leading their soldiers from the frontline.[^HonoStudio-3]
+[[Wedge Antilles]] became a squadron leader in the [[Rebel Alliance Starfighter Corps]][^BtPotDS--5] as [[Red Leader]], the leader of [[Red Squadron (Rebel Alliance)|Red Squadron]],[^Rendezvous-Point-6] and [[Rogue Leader]], the leader of [[Rogue Squadron]].[^Rebel-Files-7] [[Luke Skywalker]], his former squadron leader,[^Rendezvous-Point-6] was very pleased to see Antilles become a squadron leader himself.[^BtPotDS--5] Antilles found that [[Starfighter combat|starfighter combat]] changed for him when he became a squadron leader: battles became more complex because, rather than just focusing on himself, his [[Wingmate|wingmate]], and mission goals, Antilles needed to know where each and every one of his [[Pilot|pilots]] were, keeping a particular [[Eye|eye]] on his newest recruits while trusting his more experienced comrades to handle themselves.[^Star-Pilots-8]
 
 ## Appearances
 
@@ -48,6 +50,11 @@ An Imperial shoretrooper squad leader
 [^Episode-IV-1]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
 [^SR-2]: *[Smuggler's Run: A Han Solo & Chewbacca Adventure](<https://starwars.fandom.com/wiki/Smuggler's_Run:_A_Han_Solo_&_Chewbacca_Adventure>)*
 [^HonoStudio-3]: ![SideshowLogo2021|44](https://static.wikia.nocookie.net/starwars/images/b/b3/SideshowLogo2021.svg/revision/latest) [Honō Studio Action Figures](<https://starwars.fandom.com/wiki/Sideshow_Collectibles>) (Pack: [#09: Stormtrooper Squad Leader](https://www.sideshow.com/collectibles/star-wars-stormtrooper-squad-leader-hono-studio-914235))  ([backup link](https://web.archive.org/web/20261005013512/https://www.sideshow.com/collectibles/star-wars-stormtrooper-squad-leader-hono-studio-914235))
+[^ScarifStormtrooper-4]: [Rogue One: A Star Wars Story Introduces the Scarif Stormtrooper](https://web.archive.org/web/20180723114754/https://pulse.hasbro.com/news/rogue-one-star-wars-story-introduces-scarif-stormtrooper) on [Hasbro](<https://starwars.fandom.com/wiki/Hasbro>)'s [official website](https://starwars.hasbro.com/en-us)  ([original link](https://pulse.hasbro.com/news/rogue-one-star-wars-story-introduces-scarif-stormtrooper) is obsolete)
+[^BtPotDS--5]: *[Return of the Jedi: Beware the Power of the Dark Side!](<https://starwars.fandom.com/wiki/Return_of_the_Jedi:_Beware_the_Power_of_the_Dark_Side!>)*
+[^Rendezvous-Point-6]: "[Rendezvous Point](<https://starwars.fandom.com/wiki/Rendezvous_Point_(short_story)>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
+[^Rebel-Files-7]: *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
+[^Star-Pilots-8]: *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
 
 In other languages
 

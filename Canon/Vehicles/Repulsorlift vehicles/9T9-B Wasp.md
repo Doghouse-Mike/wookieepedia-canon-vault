@@ -3,8 +3,8 @@ title: "9T9-B Wasp"
 aliases:
   - "KT9 Wasp"
 source: "https://starwars.fandom.com/wiki/9T9-B_Wasp"
-revision: 15403031
-archived: 2026-12-02
+revision: 15890570
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Keizar-Volvec products"
@@ -56,6 +56,7 @@ The **9T9-B *Wasp***, also known as the **Voltec KT9 *Wasp***,[^EV-1] was a [[Po
 
 - [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>) (First appearance)
 - *[Star Wars Journeys: The Phantom Menace](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_The_Phantom_Menace>)*
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 
 ## Sources
 

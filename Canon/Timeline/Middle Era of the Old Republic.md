@@ -22,10 +22,10 @@ tags:
 > |---|---|
 > | **Chronological information** | |
 > | Jurisdiction | [[The galaxy]][^Guardians-of-the-Whills-1] |
-> | Preceding | [[Old Republic-era]][^Official-Guide-2] |
+> | Preceding | Old Republic-era[^Official-Guide-2] |
 > | Subsequent | Eventually the [[Fall of the Old Republic\|Dark Age]][^Propaganda-3] |
 
-The **Middle Era of the Old Republic** was a [[Time|time]] period in which the [[Galactic Republic|Old Republic]] existed during the wider [[Old Republic-era]].[^Guardians-of-the-Whills-1] It was eventually followed by the [[Fall of the Old Republic|Dark Age]].[^Propaganda-3] By the time of the [[Clone Wars]], the [[Rodian]] [[Tok (Rodian)|Tok]] was passionate about [[Bith]] [[Opera|operas]] from the Middle Era of the Old Republic.[^Guardians-of-the-Whills-1]
+The **Middle Era of the Old Republic** was a [[Time|time]] period in which the [[Galactic Republic|Old Republic]] existed during the wider Old Republic-era.[^Guardians-of-the-Whills-1] It was eventually followed by the [[Fall of the Old Republic|Dark Age]].[^Propaganda-3] By the time of the [[Clone Wars]], the [[Rodian]] [[Tok (Rodian)|Tok]] was passionate about [[Bith]] [[Opera|operas]] from the Middle Era of the Old Republic.[^Guardians-of-the-Whills-1]
 
 ## Appearances
 

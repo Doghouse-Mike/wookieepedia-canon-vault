@@ -14,7 +14,7 @@ affiliation:
   - "[[Resistance]]"
   - "[[Black Squadron (Resistance)]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 product_line:
   - "[[R-series]]"
 equipment:
@@ -32,7 +32,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Product line | [[R-series]][^PD5-1] |
-> | Model | [[R4 astromech droid]][^PD5-1] |
+> | Model | R4 astromech droid[^PD5-1] |
 > | Class | [[Astromech droid]][^PD5-1] |
 > | **Technical specifications** | |
 > | Sensor color | [[Color\|Black]][^PD5-1] |
@@ -47,7 +47,7 @@ tags:
 > ―R4 to BB-8
 >
 
-**R4** was a [[Color|green]] and gold colored [[R4 astromech droid|R4]] [[Astromech droid|astromech droid]] who served in the [[Resistance]]. During [[Black Squadron (Resistance)|Black Squadron's]] [[Mission to Megalox Beta|mission]] to [[Megalox]], R4 participaetd in Operation Upside, working with [[BB-8]], [[O-R10N]], and [[R2-HA]] in an attempt to free [[Grakkus Jahibakti Tingi|Grakkus]] the [[Hutt]].
+**R4** was a [[Color|green]] and gold colored R4 [[Astromech droid|astromech droid]] who served in the [[Resistance]]. During [[Black Squadron (Resistance)|Black Squadron's]] [[Mission to Megalox Beta|mission]] to [[Megalox]], R4 participaetd in Operation Upside, working with [[BB-8]], [[O-R10N]], and [[R2-HA]] in an attempt to free [[Grakkus Jahibakti Tingi|Grakkus]] the [[Hutt]].
 
 ## Biography
 
@@ -88,7 +88,7 @@ The astromechs infiltrated the generator room on [[Deck Twelve]] and [[Slicer|sl
 
 R4 had rocket boosters that allowed it to fly
 
-The nerdy R4,[^Twitter-6] a [[Color|green-and-gold]] plated [[R4 astromech droid|R4 astromech]], featured rocket boosters, a black [[Photoreceptor|photoreceptor]], and programming to operate computer systems.[^PD5-1]
+The nerdy R4,[^Twitter-6] a [[Color|green-and-gold]] plated R4 astromech, featured rocket boosters, a black [[Photoreceptor|photoreceptor]], and programming to operate computer systems.[^PD5-1]
 
 ## Behind the scenes
 

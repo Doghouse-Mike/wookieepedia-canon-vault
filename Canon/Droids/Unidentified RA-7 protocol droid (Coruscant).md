@@ -39,7 +39,7 @@ tags:
 > ―This droid yelling when seeing an astromech droid getting stunned
 >
 
-A **RA-7 protocol droid** was on [[Coruscant]] with an[^EP-2] [[R4 astromech droid]][^EP-AD-3] in [[21 BBY]][^Date-4] during the [[Clone Wars]]. The [[RA-7 protocol droid]] and [[Astromech droid|astromech droid]] were both in a dark alley in the [[Lower market districts|lower market districts]] of Coruscant. When [[Assassin droid|assassin droid]] [[HELIOS-3E]] and [[Techno-service droid|techno-service droid]] [[Todo 360]] were pursuing [[R2-series astromech droid]] [[R2-D2]], HELIOS-3E, thinking he had discovered R2, stunned the RA-7's astromech [[Droid|droid]] companion. The RA-7 was startled and ran away, believing that the astromech had been [[Death|killed]][^EP-2]
+A **RA-7 protocol droid** was on [[Coruscant]] with an[^EP-2] R4 astromech droid[^EP-AD-3] in [[21 BBY]][^Date-4] during the [[Clone Wars]]. The [[RA-7 protocol droid]] and [[Astromech droid|astromech droid]] were both in a dark alley in the [[Lower market districts|lower market districts]] of Coruscant. When [[Assassin droid|assassin droid]] [[HELIOS-3E]] and [[Techno-service droid|techno-service droid]] [[Todo 360]] were pursuing [[R2-series astromech droid]] [[R2-D2]], HELIOS-3E, thinking he had discovered R2, stunned the RA-7's astromech [[Droid|droid]] companion. The RA-7 was startled and ran away, believing that the astromech had been [[Death|killed]][^EP-2]
 
 ## Appearances
 

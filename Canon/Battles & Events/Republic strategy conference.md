@@ -23,7 +23,7 @@ tags:
 >
 > | | |
 > |---|---|
-> | Previous | [[Escape from Abafar]][^MIA-1] |
+> | Previous | Escape from Abafar[^MIA-1] |
 > | Concurrent | [[Carida incident (2)\|Carida incident]][^PONR-2] |
 > | Conflict | [[Clone Wars]][^PONR-2] |
 > | Date | [[20 BBY]][^Timelines-3] |

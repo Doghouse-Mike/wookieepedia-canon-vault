@@ -4,8 +4,8 @@ aliases:
   - "Data Goggles"
   - "Data-goggles"
 source: "https://starwars.fandom.com/wiki/Data_goggles"
-revision: 15034227
-archived: 2026-12-02
+revision: 15892551
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Goggles"
@@ -65,6 +65,7 @@ tags:
 - *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
 - *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
 - *[The Art of Star Wars: The Rise of Skywalker](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_Rise_of_Skywalker>)*
+- [*Star Wars: Darth Vader* 15](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_15_(magazine)>) [Starships and Equipment: Data Goggles](<https://starwars.fandom.com/wiki/Starships_and_Equipment>)
 
 ## Notes and references
 

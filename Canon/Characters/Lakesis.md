@@ -1,8 +1,8 @@
 ---
 title: "Lakesis"
 source: "https://starwars.fandom.com/wiki/Lakesis"
-revision: 15815680
-archived: 2026-12-02
+revision: 15891446
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Clan mothers"
@@ -56,12 +56,15 @@ Lakesis
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)" (First appearance)
+- [*Ahsoka* 6](<https://starwars.fandom.com/wiki/Ahsoka_6>)
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)"
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)"
+- [*Ahsoka* 8](<https://starwars.fandom.com/wiki/Ahsoka_8>)
+- *[Star Wars: Ahsoka — Escape from Thrawn](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka_—_Escape_from_Thrawn>)*
 - *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
 
 ### Non-canon appearances

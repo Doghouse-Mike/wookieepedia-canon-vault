@@ -5,8 +5,8 @@ aliases:
   - "Consular-class space cruiser/Canon"
   - "Republic diplomatic cruiser"
 source: "https://starwars.fandom.com/wiki/Consular-class_light_cruiser"
-revision: 15871947
-archived: 2026-12-02
+revision: 15902226
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Corellian Engineering Corporation products"
@@ -142,10 +142,8 @@ With the onset of the [[Clone Wars]], numerous *Consular*-class cruisers were co
 
 ## Sources
 
-
-   [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct) (First identified as Republic Cruiser)
-
-   [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
+- [Republic Cruiser](https://web.archive.org/web/20140223205705/http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/republicdiplomaticcruiser) is defunct) (First identified as Republic Cruiser)
+- [Republic frigate](https://web.archive.org/web/20140223004652/http://starwars.com/explore/encyclopedia/technology/republicfrigate) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/republicfrigate) is defunct)
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 - [*Star Wars Helmet Collection*: Snowtrooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_29>) Databank A-Z: Jelucan–Lord Junn (Picture only)
 - [*Star Wars: Build the Millennium Falcon* 83](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_83>) [Starship Fact File: *Pelta*-class Medical Frigate](<https://starwars.fandom.com/wiki/Starship_Fact_File>) (First identified as *Consular*-class corvette)
@@ -180,4 +178,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Cruzador_classe_Consular)
 
 - Related categories:
-- Consular-class light cruisers
+- [Consular-class light cruisers](<https://starwars.fandom.com/wiki/Category:Consular-class_light_cruisers>)

@@ -3,8 +3,8 @@ title: "Desilijic"
 aliases:
   - "Tiure family"
 source: "https://starwars.fandom.com/wiki/Desilijic"
-revision: 15811672
-archived: 2026-12-02
+revision: 15906382
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Kajidics"
@@ -47,20 +47,24 @@ The matriarch and patriarch of the Tiure family were [[Mama]][^Super-Graphic-16]
 
 ## Family tree
 
-|  | |  | | [[Mama]][^Super-Graphic-16] ♀ | | | | | |  | | [[Papa]][^Super-Graphic-16] ♂ | | | | | |  | |  | |  | |  | |  | |  | |  | |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|  | |  | |  | |  | |  | |  | |  | |  | | [[Flarga]][^Race-for-Jabba-s-Bounty-21] ♀ | | | | | |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+|
+|  | |  | |  | |  |  |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  |  |  | |
+|  |  |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  |
+|  | |  | | [[Mama]][^Super-Graphic-16] ♀ | | | | | |  | | [[Papa]][^Super-Graphic-16] ♂ | | | | | |  | |  | |  | | Unknown | | | | | |  | |
 |  |  |
-|  | |  |  |  | |  | |  | |  |  |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |
+|  | |  |  |  | |  | |  | |  |  |  | |  | |  | |  |  |  | |  | |  | |  |  |  | |
 |  |  |  | |  | |  | |  |  |  | |  | |  | |  |
-| [[Ziro Desilijic Tiure]][^Super-Graphic-16] ♂ | | | | | |  | | [[Ebor]][^Super-Graphic-16] ♂ | | | | | |  | | [[Jabba Desilijic Tiure's father\|Jabba's father]][^Super-Graphic-16] ♂ | | | | | |  | | [[Jabba Desilijic Tiure's mother\|Jabba's mother]][^Character-Encyclopedia-21] ♀ | | | | | |  | |
+| [[Ziro Desilijic Tiure]][^Super-Graphic-16] ♂ | | | | | |  | | [[Ebor]][^Super-Graphic-16] ♂ | | | | | |  | | [[Jabba Desilijic Tiure's father\|Jabba's father]][^Super-Graphic-16] ♂ | | | | | |  | | [[Jabba Desilijic Tiure's mother\|Jabba's mother]][^Character-Encyclopedia-22] ♀ | | | | | |  | |
 |  |  |
 |  | |  |  |  | |  | |  | |  | |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  |  |  | |
 |  |  |  | |  | |  | |  |
-| [[Hiro]][^GEStaff-5] ♂ | | | | | |  | |  | |  | |  | |  | |  | |  | | [[Jabba Desilijic Tiure]][^Super-Graphic-16] ♂ | | | | | |  | | [[Crakka]][^RTVC-4-20] ♀ | | | | | |  | | [[Unidentified Hutt sister]][^Chapter-2-12] ♀ | | | | | |  | | [[Unidentified Hutt brother]][^Chapter-2-12] ♂ | | | | | |  | |
+| [[Hiro]][^GEStaff-5] ♂ | | | | | |  | |  | |  | |  | |  | |  | |  | | [[Jabba Desilijic Tiure]][^Super-Graphic-16] ♂ | | | | | |  | | [[Crakka]][^RTVC-4-20] ♀ | | | | | |  | | [[Unidentified Hutt sister]][^Chapter-2-12] ♀ | | | | | |  | | [[Unidentified Hutt brother]][^Chapter-2-12] ♂ | | | | | |  | | [[Drukka]][^Race-for-Jabba-s-Bounty-21] | | | | | |
 |
 |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  | |  |  |  | |  | |  | |  | |  | |  | |  | |
 |
-|  | |  | |  | |  | |  | |  | |  | |  | |  | |  | | [[Rotta]][^Super-Graphic-16] ♂ | | | | | |  | | [[Gorga Desilijic Aarrpo]][^Super-Graphic-16] ♂ | | | | | |  | | [[Graballa]][^Insider-19] ♂ | | | | | |  | |
+|  | |  | |  | |  | |  | |  | |  | |  | |  | |  | | [[Rotta]][^Super-Graphic-16] ♂ | | | | | |  | | [[Gorga Desilijic Aarrpo]][^Super-Graphic-16] ♂ | | | | | |  | | [[Graballa]][^Insider-19] | | | | | |  | |
 |
 
 ## Appearances
@@ -143,7 +147,8 @@ The matriarch and patriarch of the Tiure family were [[Mama]][^Super-Graphic-16]
 [^RottaDB-18]: [Rotta the Hutt](https://www.starwars.com/databank/rotta-the-hutt) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20260425021025/https://www.starwars.com/databank/rotta-the-hutt))
 [^Insider-19]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Crime and Punishment](<https://starwars.fandom.com/wiki/Crime_and_Punishment>)" — [*Star Wars Insider* 209](<https://starwars.fandom.com/wiki/Star_Wars_Insider_209>)
 [^RTVC-4-20]: [*Star Wars Adventures: Return to Vader's Castle* 4](<https://starwars.fandom.com/wiki/Star_Wars_Adventures:_Return_to_Vader's_Castle_4>)
-[^Character-Encyclopedia-21]: *[Star Wars Character Encyclopedia: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars_Character_Encyclopedia:_Updated_and_Expanded>)*
+[^Race-for-Jabba-s-Bounty-21]: *[Smugglers and Scoundrels: The Race for Jabba's Bounty](<https://starwars.fandom.com/wiki/Smugglers_and_Scoundrels:_The_Race_for_Jabba's_Bounty>)*
+[^Character-Encyclopedia-22]: *[Star Wars Character Encyclopedia: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars_Character_Encyclopedia:_Updated_and_Expanded>)*
 
 ## External links
 
@@ -156,4 +161,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Desilijic)
 
 - Related categories:
-- Desilijic kajidic
+- [Desilijic kajidic](<https://starwars.fandom.com/wiki/Category:Desilijic_kajidic>)

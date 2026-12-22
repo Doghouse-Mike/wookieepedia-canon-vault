@@ -1,8 +1,8 @@
 ---
 title: "30 BBY"
 source: "https://starwars.fandom.com/wiki/30_BBY"
-revision: 15752829
-archived: 2026-12-02
+revision: 15899285
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Years in the Republic Era"
@@ -47,7 +47,7 @@ tags:
 
 ## Notes and references
 
-[^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). Since the invasion is dated to [[32 BBY]], two years prior, by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*, and Palpatine is still Chancellor 8 years later in [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>), then Palpatine is obviously still the chancellor in 30 BBY.
+[^Chancellor-1]: Palpatine was elected [[Supreme Chancellor]] as the result of a Vote of No Confidence due to the [[Invasion of Naboo]], as shown in [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>). Since the invasion is dated to [[32 BBY]], two years prior, by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*, and Palpatine is still Chancellor eight years later in [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>), he remained in office during 30 BBY.
 [^Di-Birth-2]: *[Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious](<https://starwars.fandom.com/wiki/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy's_Most_Notorious>)* establishes that [[Rinnrivin Di]] was 57 [[Standard year|standard years]] old in the year [[27 ABY|8004]] [[Coruscant reckoning calendar|C.R.C.]]. From this his [[Reproduction|birth]] can be calculated to the year around 7947 C.R.C.; because *Scum and Villainy* also states that the [[Escape from Cloud City]] took place in 7980 C.R.C., and *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates that event to [[3 ABY]], around 7947 C.R.C. converts to around 30 ABY.
 [^Era1-3]: *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)* dates the beginning and end of the [[Republic Era]] respectively to approximately 25,000 [[Standard year|years]] and nineteen years before the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to around [[25,000 BBY]] and [[19 BBY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.
 [^Scum-and-Villainy-4]: *[Star Wars: Scum and Villainy: Case Files on the Galaxy's Most Notorious](<https://starwars.fandom.com/wiki/Star_Wars:_Scum_and_Villainy:_Case_Files_on_the_Galaxy's_Most_Notorious>)* dates the [[Plot to assassinate Senator Amidala|assassination attempt]] on [[Padmé Amidala Naberrie|Padmé Amidala]] on [[Coruscant]] and the [[Carbon-freezing|carbon-freezing]] of [[Han Solo]]—events that *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* places in the [[Standard year|years]] [[22 BBY]] and [[3 ABY]] of the [['ABY-BBY' dating system]], respectively—to 7955.442.1 and 7980.421.2 in the [[Coruscant reckoning calendar]], therefore establishing a difference of approximately 7,977 years between the two dating systems.

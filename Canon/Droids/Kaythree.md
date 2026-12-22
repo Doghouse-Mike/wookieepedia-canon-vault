@@ -59,7 +59,7 @@ tags:
 
 Kaythree before it and the *Romary* explode
 
-Kaythree first appeared in [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>)'s *[Star Wars: Poe Dameron](<https://starwars.fandom.com/wiki/Star_Wars:_Poe_Dameron>)* comic book series on [May 17](<https://starwars.fandom.com/wiki/May_17>) [2017](<https://starwars.fandom.com/wiki/2017>).[^Marvel-5] The character's initial depiction with an [[R4 astromech droid]] dome in [*Poe Dameron* 15](<https://starwars.fandom.com/wiki/Poe_Dameron_15>) differs from its final appearance in [*Poe Dameron* 16](<https://starwars.fandom.com/wiki/Poe_Dameron_16>) with a [[C-series]] dome.[^Poe-Dameron-16-2]
+Kaythree first appeared in [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>)'s *[Star Wars: Poe Dameron](<https://starwars.fandom.com/wiki/Star_Wars:_Poe_Dameron>)* comic book series on [May 17](<https://starwars.fandom.com/wiki/May_17>) [2017](<https://starwars.fandom.com/wiki/2017>).[^Marvel-5] The character's initial depiction with an R4 astromech droid dome in [*Poe Dameron* 15](<https://starwars.fandom.com/wiki/Poe_Dameron_15>) differs from its final appearance in [*Poe Dameron* 16](<https://starwars.fandom.com/wiki/Poe_Dameron_16>) with a [[C-series]] dome.[^Poe-Dameron-16-2]
 
 ## Appearances
 

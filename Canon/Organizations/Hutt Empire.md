@@ -24,7 +24,7 @@ tags:
 > | **Historical information** | |
 > | Date established | By several [[Millennium\|millennia]] before the [[Imperial Era]][^Friends-1] |
 
-The **Hutt Empire** was an [[Politics|empire]] which shared its name with the [[Hutt]] [[Species|species]] that was a major power in the [[Outer Rim Territories]] during the [[Old Republic-era]]. [[Millennium|Millennia]] before the [[Imperial Era]], the [[Zygerrian Slave Empire]] supplied [[Slavery|enslaved]] individuals to the Hutt Empire.[^Friends-1]
+The **Hutt Empire** was an [[Politics|empire]] which shared its name with the [[Hutt]] [[Species|species]] that was a major power in the [[Outer Rim Territories]] during the Old Republic-era. [[Millennium|Millennia]] before the [[Imperial Era]], the [[Zygerrian Slave Empire]] supplied [[Slavery|enslaved]] individuals to the Hutt Empire.[^Friends-1]
 
 ## Behind the scenes
 

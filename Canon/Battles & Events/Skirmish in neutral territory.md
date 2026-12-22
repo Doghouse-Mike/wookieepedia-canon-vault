@@ -1,8 +1,8 @@
 ---
 title: "Skirmish in neutral territory"
 source: "https://starwars.fandom.com/wiki/Skirmish_in_neutral_territory"
-revision: 15718702
-archived: 2026-12-03
+revision: 15889899
+archived: 2026-12-21
 categories:
   - "Category - Battles of Janix"
   - "Category - Battles of the campaign to rebuild the Shadow Collective"
@@ -204,6 +204,7 @@ The skirmish appeared in "[Chapter 1: The Dark Revenge](<https://starwars.fandom
 - [Star Wars: Maul - Shadow Lord | Official Trailer | Streaming April 6 on Disney+](https://www.youtube.com/watch?v=DkVepshZhGc) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260316162653/https://www.youtube.com/watch?v=DkVepshZhGc))
 - [Watch the Official Trailer for *Star Wars: Maul – Shadow Lord*](https://www.starwars.com/news/star-wars-maul-shadow-lord-trailer) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260316171924/https://www.starwars.com/news/star-wars-maul-shadow-lord-trailer))
 - [Inside the Making of *Star Wars: Maul – Shadow Lord* - Update](https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260506155830/https://www.starwars.com/news/star-wars-maul-shadow-lord-trivia))
+- [*Star Wars: Darth Vader* 117](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_117>) [Galactic Villains: Looti Vario](<https://starwars.fandom.com/wiki/Galactic_Villains>)
 - [Nico Deemis](https://www.starwars.com/databank/nico-deemis) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20260406115817/https://www.starwars.com/databank/nico-deemis))
 
 ## Notes and references

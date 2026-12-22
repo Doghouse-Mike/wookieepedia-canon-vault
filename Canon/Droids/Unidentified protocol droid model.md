@@ -1,8 +1,8 @@
 ---
 title: "Unidentified protocol droid model"
 source: "https://starwars.fandom.com/wiki/Unidentified_protocol_droid_model"
-revision: 15821701
-archived: 2026-12-03
+revision: 15886229
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Protocol droid models"
@@ -27,7 +27,7 @@ A **model** of [[Protocol droid|protocol droid]] was in use during the [[New Rep
 
 ## Appearances
 
-- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Appears in hologram)
 - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 1: Stranger in a Strange Land](<https://starwars.fandom.com/wiki/Chapter_1:_Stranger_in_a_Strange_Land>)" (First appearance)
 - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 2: The Tribes of Tatooine](<https://starwars.fandom.com/wiki/Chapter_2:_The_Tribes_of_Tatooine>)"
 - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 4: The Gathering Storm](<https://starwars.fandom.com/wiki/Chapter_4:_The_Gathering_Storm>)"

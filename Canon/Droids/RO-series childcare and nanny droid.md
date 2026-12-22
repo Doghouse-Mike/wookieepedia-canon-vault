@@ -88,7 +88,7 @@ Several RO-series droids worked in [[Jedi Temple medical bay]] in the [[Imperial
 
 ## Behind the scenes
 
-The RO-series childcare and nanny droid first appeared in "[Children of the Force](<https://starwars.fandom.com/wiki/Children_of_the_Force>)," the third episode of *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* [Season Two](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Two>),[^CotF-2] which aired on [October 9](<https://starwars.fandom.com/wiki/October_9>), [2009](<https://starwars.fandom.com/wiki/2009>)[^EPGUIDE-5] The droid model was first named in the [2016](<https://starwars.fandom.com/wiki/2016>) magazine *[Star Wars: Build Your Own R2-D2 33](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_33>)*, which was published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>).[^BR2D2-1]
+The RO-series childcare and nanny droid first appeared in "[Children of the Force](<https://starwars.fandom.com/wiki/Children_of_the_Force>)," the third episode of *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* [Season Two](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Two>),[^CotF-2] which aired on [October 9](<https://starwars.fandom.com/wiki/October_9>), [2009](<https://starwars.fandom.com/wiki/2009>)[^EPGUIDE-5] The droid model was first named in the [2016](<https://starwars.fandom.com/wiki/2016>) magazine *[Star Wars: Build Your Own R2-D2 33](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_R2-D2_33>)*, which was published by De Agostini.[^BR2D2-1]
 
 ## Appearances
 

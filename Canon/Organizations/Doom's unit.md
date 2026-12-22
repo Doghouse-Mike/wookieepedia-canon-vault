@@ -1,8 +1,8 @@
 ---
 title: "Doom's unit"
 source: "https://starwars.fandom.com/wiki/Doom's_unit"
-revision: 15664345
-archived: 2026-12-02
+revision: 15897405
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Grand Army of the Republic units"
@@ -61,6 +61,7 @@ Upon Tiplar's death, the [[Clone trooper|clone troopers]] lost their momentum an
 - *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*
 - ["Aftermath" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20210507132620/https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide)) (Picture only)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [Hot Toys Television Masterpiece Series](<https://starwars.fandom.com/wiki/Hot_Toys>) (Sixth Scale Figure: [#194: Clone Commander Doom](https://www.sideshow.com/collectibles/star-wars-clone-commander-doom-hot-toys-916208))  ([backup link](https://web.archive.org/web/20261215042049/https://www.sideshow.com/collectibles/star-wars-clone-commander-doom-hot-toys-916208))
 - [Clone Commander Doom](https://www.starwars.com/databank/clone-commander-doom) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170622161813/https://www.starwars.com/databank/clone-commander-doom))
 - [Clone Troopers](https://www.starwars.com/databank/clone-troopers) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20221025132907/https://www.starwars.com/databank/clone-troopers)) (Picture only)
 

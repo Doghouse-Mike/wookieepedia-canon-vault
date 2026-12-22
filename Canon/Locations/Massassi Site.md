@@ -1,8 +1,8 @@
 ---
 title: "Massassi Site"
 source: "https://starwars.fandom.com/wiki/Massassi_Site"
-revision: 15816367
-archived: 2026-12-02
+revision: 15899986
+archived: 2026-12-21
 categories:
   - "Category - Alliance to Restore the Republic locations"
   - "Category - Canon articles"
@@ -69,6 +69,9 @@ The Massassi Site made its debut in [*Star Wars*: Episode IV *A New Hope*](<http
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[Sabotaging the Empire](<https://starwars.fandom.com/wiki/Sabotaging_the_Empire>)" — [*LEGO Star Wars* 109](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_109>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Trust Exercise!](<https://starwars.fandom.com/wiki/Trust_Exercise!>)" — [*LEGO Star Wars* 143](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_143>)
 
 ## Sources
 
@@ -115,4 +118,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%9E%E3%82%B5%E3%83%83%E3%82%B7%E9%81%BA%E8%B7%A1)
 
 - Related categories:
-- Massassi Site locations
+- [Massassi Site locations](<https://starwars.fandom.com/wiki/Category:Massassi_Site_locations>)

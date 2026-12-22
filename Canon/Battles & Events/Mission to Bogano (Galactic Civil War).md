@@ -1,8 +1,8 @@
 ---
 title: "Mission to Bogano (Galactic Civil War)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Bogano_(Galactic_Civil_War)"
-revision: 15505553
-archived: 2026-12-02
+revision: 15898525
+archived: 2026-12-21
 categories:
   - "Category - Battles of Bogano"
   - "Category - Canon articles"
@@ -46,7 +46,7 @@ A **mission** was undertaken by [[Alliance to Restore the Republic]] operatives 
 [^Episode-IV-1]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
 [^Episode-V-2]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 [^Twin-Tale-1-3]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[The Princess and the Bog, A Twin Tale, Part 1](<https://starwars.fandom.com/wiki/The_Princess_and_the_Bog,_A_Twin_Tale,_Part_1>)" — [*Star Wars Adventures* (2020) 7](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_7>)
-[^Date-note-4]: "[The Princess and the Bog, A Twin Tale, Part 2](<https://starwars.fandom.com/wiki/The_Princess_and_the_Bog,_A_Twin_Tale,_Part_2>)" takes place after the [[Royal Award Ceremony]], which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to the [[Standard year|year]] [[0 ABY]], and before the establishment of [[Echo Base]] on [[Hoth]], which *Galatic Atlas* dates to [[3 ABY]]. Therefore, "The Princess and the Bog" must take place between those years.
+[^Date-note-4]: "[The Princess and the Bog, A Twin Tale, Part 2](<https://starwars.fandom.com/wiki/The_Princess_and_the_Bog,_A_Twin_Tale,_Part_2>)" takes place after the [[Royal Award Ceremony]], which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to the [[Standard year|year]] [[0 ABY]], and before the establishment of [[Echo Base]] on [[Hoth]], which *Galactic Atlas* dates to [[3 ABY]]. Therefore, "The Princess and the Bog" must take place between those years.
 [^Twin-Tale-2-5]: ![IDWAdventures2020LogoSmaller|102](https://static.wikia.nocookie.net/starwars/images/4/4e/IDWAdventures2020LogoSmaller.png/revision/latest/scale-to-width-down/800) "[The Princess and the Bog, A Twin Tale, Part 2](<https://starwars.fandom.com/wiki/The_Princess_and_the_Bog,_A_Twin_Tale,_Part_2>)" — [*Star Wars Adventures* (2020) 8](<https://starwars.fandom.com/wiki/Star_Wars_Adventures_(2020)_8>)
 
 \

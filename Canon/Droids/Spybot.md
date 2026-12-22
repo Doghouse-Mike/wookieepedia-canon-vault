@@ -1,8 +1,8 @@
 ---
 title: "Spybot"
 source: "https://starwars.fandom.com/wiki/Spybot"
-revision: 15733888
-archived: 2026-12-03
+revision: 15904807
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Droids with he - him pronouns"
@@ -149,7 +149,7 @@ After escaping the Inquisitors, the First Brother had a [[Stormtrooper Commander
 
 ## Personality and traits
 
-Strictly loyal to his master Maul, Spybot had a personality unique from other droids. Sinister and cocky, The droid often spoke to himself while completing his various tasks,[^Databank-4] ranging from surveillance and sabotage to direct combat.[^DarkRevenge-3] Spybot is perhaps one of the few individuals that Maul has shown affection for, other than his mother and brother, being the closest thing to a pet the Shadow Lord has had.
+Strictly loyal to his master Maul, Spybot had a personality unique from other droids. Sinister and cocky,[^Databank-4] Spybot had a personality quirk[^Topps-13] where the droid often spoke to himself while completing his various tasks,[^Databank-4] ranging from surveillance and sabotage to direct combat.[^DarkRevenge-3] Spybot is perhaps one of the few individuals that Maul has shown affection for, other than his mother and brother, being the closest thing to a pet the Shadow Lord has had.
 
 ## Skills and abilities
 
@@ -159,7 +159,7 @@ Spybot also spoke in [[Binary]], which Rook Kast often translated what he said.[
 
 ## Behind the scenes
 
-Spybot first appeared in the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) television show *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)*. The character was voiced by [David W. Collins](<https://starwars.fandom.com/wiki/David_W._Collins>).[^Announcement-13]
+Spybot first appeared in the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) television show *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)*. The character was voiced by [David W. Collins](<https://starwars.fandom.com/wiki/David_W._Collins>).[^Announcement-14]
 
 ## Appearances
 
@@ -196,6 +196,7 @@ Spybot first appeared in the [Disney+](<https://starwars.fandom.com/wiki/Disney+
 - *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)* — [Celebration Japan](<https://starwars.fandom.com/wiki/Celebration_Japan_(2025)>) exclusive trailer (First pictured)
 - [Star Wars: Maul – Shadow Lord Teaser Trailer and First Poster Arrive](https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260122200931/https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art))
 - [Booshkeedoo! Sounds, Style, and Spybot in *Star Wars: Maul – Shadow Lord*](https://www.starwars.com/news/star-wars-maul-shadow-lord-sound-design-and-spybot) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260428074044/https://www.starwars.com/news/star-wars-maul-shadow-lord-sound-design-and-spybot))
+- [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: [Spybot](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405177/2026-Topps-Chrome-Star-Wars-161-Spybot)  ([backup link](https://web.archive.org/web/20261220185306/https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405177/2026-Topps-Chrome-Star-Wars-161-Spybot))
 - [Spybot](https://www.starwars.com/databank/spybot) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20260406115723/https://www.starwars.com/databank/spybot))
 
 ## Notes and references
@@ -212,7 +213,8 @@ Spybot first appeared in the [Disney+](<https://starwars.fandom.com/wiki/Disney+
 [^Call-to-Oblivion-10]: ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)* — "[Chapter 7: Call to Oblivion](<https://starwars.fandom.com/wiki/Chapter_7:_Call_to_Oblivion>)"
 [^The-Creeping-Fear-11]: ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)* — "[Chapter 8: The Creeping Fear](<https://starwars.fandom.com/wiki/Chapter_8:_The_Creeping_Fear>)"
 [^The-Dark-Lord-12]: ![Maul-Shadow-Lord-final-logo|40](https://static.wikia.nocookie.net/starwars/images/5/59/Maul-Shadow-Lord-final-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Maul - Shadow Lord](<https://starwars.fandom.com/wiki/Star_Wars:_Maul_-_Shadow_Lord>)* — "[Chapter 10: The Dark Lord](<https://starwars.fandom.com/wiki/Chapter_10:_The_Dark_Lord>)"
-[^Announcement-13]: [Star Wars: Maul – Shadow Lord Teaser Trailer and First Poster Arrive](https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260122200931/https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art))
+[^Topps-13]: [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: [Spybot](https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405177/2026-Topps-Chrome-Star-Wars-161-Spybot)  ([backup link](https://web.archive.org/web/20261220185306/https://www.tcdb.com/ViewCard.cfm/sid/681793/cid/40405177/2026-Topps-Chrome-Star-Wars-161-Spybot))
+[^Announcement-14]: [Star Wars: Maul – Shadow Lord Teaser Trailer and First Poster Arrive](https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260122200931/https://www.starwars.com/news/star-wars-maul-shadow-lord-first-trailer-poster-art))
 
 In other languages
 

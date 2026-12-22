@@ -1,8 +1,8 @@
 ---
 title: "Star Courier"
 source: "https://starwars.fandom.com/wiki/Star_Courier"
-revision: 15820000
-archived: 2026-12-03
+revision: 15906313
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Courier classes"
@@ -48,6 +48,9 @@ Declassified records from [[Imperial Facility 729-D]][^TOWM-1] revealed the exis
 - *[Fortnite Battle Royale](<https://starwars.fandom.com/wiki/Fortnite_Battle_Royale>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
 - *[LEGO Star Wars: The Skywalker Saga](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Skywalker_Saga>)*
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[25 Years](<https://starwars.fandom.com/wiki/25_Years>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Legendary Lightsaber](<https://starwars.fandom.com/wiki/The_Legendary_Lightsaber>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 
@@ -72,4 +75,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%BF%E3%83%BC%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%AA%E3%82%A8)
 
 - Related categories:
-- Star Couriers
+- [Star Couriers](<https://starwars.fandom.com/wiki/Category:Sith_Infiltrators>)

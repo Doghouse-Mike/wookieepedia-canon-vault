@@ -1,8 +1,8 @@
 ---
 title: "Cosinga-class Heavy Corvette"
 source: "https://starwars.fandom.com/wiki/Cosinga-class_Heavy_Corvette"
-revision: 15212832
-archived: 2026-12-02
+revision: 15904328
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Corvette classes"
@@ -71,7 +71,7 @@ The ***Cosinga*-class Heavy Corvette** was a class of [[Corvette|corvette]] that
 
 ## Behind the scenes
 
-*Cosinga*-class Heavy Corvette was first identified in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [sixty-third issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_63>) of the [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>) magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, published in [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-63-1] Part of the corvette's class name is shared with the first name of [Cosinga Palpatine](<https://starwars.fandom.com/wiki/Cosinga_Palpatine>), [father](<https://starwars.fandom.com/wiki/Parent/Legends>) of [Palpatine](<https://starwars.fandom.com/wiki/Palpatine/Legends>) introduced in the [2012](<https://starwars.fandom.com/wiki/2012>) [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) novel [*Darth Plagueis*](<https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)>), written by [James Luceno](<https://starwars.fandom.com/wiki/James_Luceno>).[^Darth-Plagueis-4]
+*Cosinga*-class Heavy Corvette was first identified in the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [sixty-third issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_63>) of the [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>) magazine *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)*, published in [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-63-1] Part of the corvette's class name is shared with the first name of [Cosinga Palpatine](<https://starwars.fandom.com/wiki/Cosinga_Palpatine>), [father](<https://starwars.fandom.com/wiki/Parent/Legends>) of [Palpatine](<https://starwars.fandom.com/wiki/Palpatine/Legends>) introduced in the [2012](<https://starwars.fandom.com/wiki/2012>) [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) novel [*Darth Plagueis*](<https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)>), written by [James Luceno](<https://starwars.fandom.com/wiki/James_Luceno>).[^Darth-Plagueis-4]
 
 ## Appearances
 
@@ -111,4 +111,4 @@ The ***Cosinga*-class Heavy Corvette** was a class of [[Corvette|corvette]] that
 [^Darth-Plagueis-4]: [*Darth Plagueis*](<https://starwars.fandom.com/wiki/Darth_Plagueis_(novel)>)
 
 - Related categories:
-- Cosinga-class Heavy Corvettes
+- [Cosinga-class Heavy Corvettes](<https://starwars.fandom.com/wiki/Category:Cosinga-class_Heavy_Corvettes>)

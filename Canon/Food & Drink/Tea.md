@@ -1,8 +1,8 @@
 ---
 title: "Tea"
 source: "https://starwars.fandom.com/wiki/Tea"
-revision: 15820430
-archived: 2026-12-03
+revision: 15906324
+archived: 2026-12-21
 categories:
   - "Category - Beverages"
   - "Category - Canon articles"
@@ -44,6 +44,9 @@ At some point during the [[Clone Wars]], [[Smuggler|smugglers]] led by a [[Mooga
 
    "[The Carbonite Collection](<https://starwars.fandom.com/wiki/The_Carbonite_Collection>)" — [*LEGO Star Wars* 137](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_137>)
 - *[Star Wars Visions: Tsukumo](<https://starwars.fandom.com/wiki/Star_Wars_Visions:_Tsukumo>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Legendary Lightsaber](<https://starwars.fandom.com/wiki/The_Legendary_Lightsaber>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 
@@ -89,4 +92,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E8%8C%B6)
 
 - Related categories:
-- Teas
+- [Teas](<https://starwars.fandom.com/wiki/Category:Teas>)

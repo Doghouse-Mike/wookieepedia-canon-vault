@@ -1,8 +1,8 @@
 ---
 title: "Circlet of Saresh"
 source: "https://starwars.fandom.com/wiki/Circlet_of_Saresh"
-revision: 15393956
-archived: 2026-12-02
+revision: 15894069
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Crowns"
@@ -43,7 +43,7 @@ After Junda collected the circlet and showed it to [[Jedi Knight]] [[Cal Kestis]
 
 The Legends version of the Circlet of Saresh
 
-In the *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) continuity, the Circlet of Saresh first appeared in the [2023](<https://starwars.fandom.com/wiki/2023>) novel *[Star Wars Jedi: Battle Scars](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Battle_Scars>)*, a novel written by [Sam Maggs](<https://starwars.fandom.com/wiki/Sam_Maggs>) and a tie-in to the *[Star Wars Jedi](<https://starwars.fandom.com/wiki/Star_Wars_Jedi>)* video games.[^Battle-Scars-1] The item originated in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) as the equippable [Circlet of Saresh](<https://starwars.fandom.com/wiki/Circlet_of_Saresh/Legends>) headband in the [BioWare](<https://starwars.fandom.com/wiki/BioWare>) video game *[Star Wars: Knights of the Old Republic](<https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic>)*.[^KOTOR-5] Maggs' briefly worked as a writer for the [remake](<https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_–_Remake>) of that game and her first job in video games was at BioWare, so she decided to include the Circlet of Saresh as a way to connect the old *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* video games with the new.[^Popverse-4]
+In the *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) continuity, the Circlet of Saresh first appeared in the [2023](<https://starwars.fandom.com/wiki/2023>) novel *[Star Wars Jedi: Battle Scars](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Battle_Scars>)*, a novel written by [Sam Maggs](<https://starwars.fandom.com/wiki/Sam_Maggs>) and a tie-in to the *[Star Wars Jedi](<https://starwars.fandom.com/wiki/Star_Wars_Jedi>)* video games.[^Battle-Scars-1] The item originated in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) as the equippable [Circlet of Saresh](<https://starwars.fandom.com/wiki/Circlet_of_Saresh/Legends>) headband in the [BioWare](<https://starwars.fandom.com/wiki/BioWare>) video game *[Star Wars: Knights of the Old Republic](<https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic>)*.[^KOTOR-5] Maggs' briefly worked as a writer for the [remake](<https://starwars.fandom.com/wiki/Star_Wars:_Knights_of_the_Old_Republic_Remake>) of that game and her first job in video games was at BioWare, so she decided to include the Circlet of Saresh as a way to connect the old *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* video games with the new.[^Popverse-4]
 
 ## Appearances
 

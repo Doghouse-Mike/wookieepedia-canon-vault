@@ -5,8 +5,8 @@ aliases:
   - "Phase II armor"
   - "Phase II clone trooper helmet"
 source: "https://starwars.fandom.com/wiki/Phase_II_clone_trooper_armor"
-revision: 15716232
-archived: 2026-12-02
+revision: 15906285
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Clone trooper armor variants"
@@ -108,9 +108,9 @@ After the [[Galactic Republic]] was [[Proclamation of the New Order|reorganized]
 
 Commander Cody, who had his armor repainted to conform to the Imperial code of uniformity.
 
-Additionally, [[Imperial shock trooper|clone shock troopers]] were allowed to retain their red markings to denote their status as members of the [[Coruscant Guard]],[^Truth-31] with Commander [[Fox]] retaining his uniquely colored armor.[^Dark-Lord-10-32] Other officers, however, matched their colorless subordinates. Captain [[Wilco]] of the [[Wilco's company|Serenno occupation force]] wore a suit of all-white armor, only differentiating himself with an all-black [[Pauldron|pauldron]] and [[Comlink|comlink]].[^Ruins-33] Commander [[Cody]], who had once worn a suit of armor with orange markings to showcase his leadership over the [[212th Attack Battalion]],[^Episode-III-6] adapted by changing the colors into Imperial gray.[^Solitary-Clone-34]
+Additionally, [[Imperial shock trooper|clone shock troopers]] were allowed to retain their red markings to denote their status as members of the [[Coruscant Guard]],[^Truth-31] with Commander [[Fox]] retaining his uniquely colored armor.[^Dark-Lord-10-32] Other officers, however, matched their colorless subordinates. Captain [[Wilco]] of the [[Wilco's company|Serenno occupation force]] wore a suit of all-white armor, only differentiating himself with an all-black [[Pauldron|pauldron]] and [[Comlink|comlink]].[^Ruins-33] Commander [[Cody]], who had once worn a suit of armor with orange markings to showcase his leadership over the [[212th Attack Battalion]],[^Episode-III-6] adapted by changing the colors into Imperial gray.[^Solitary-Clone-34] Similarly, Commander [[Appo]], along with the members of his new unit [[Shadow Platoon]], initially retained the distinctive blue patterns of the 501st Legion on his armor before changing the color to gray.[^Master-of-Evil-35]
 
-Clone stormtroopers wore Phase II armor[^Thrawn-1-35] as late as [[15 BBY]].[^Thrawn-start-date-36] When a squad of clone stormtroopers from the [[Venator-class Star Destroyer]] *[[Strikefast]]* were deployed to hunt the [[Chiss]] [[Mitth'raw'nuruodo]], he killed one of the troopers and donned his armor to infiltrate the vessel.[^Thrawn-1-35] In time, the Empire eventually introduced a [[Stormtrooper armor|new armor set]]. While large stocks of clone armor had been mothballed, it remained an occasional sight in [[The galaxy|the galaxy]] during the [[Imperial Era]], as [[Bounty hunter|bounty hunters]] and [[Pirate|pirates]] made use of scavenged armor plates.[^Clone-Armor-DB-11] The Empire continued to utilize Phase II armor for certain specialized [[Soldier|soldiers]], such as some shock troopers during the [[Galactic Civil War]].[^Commander-37]
+Clone stormtroopers wore Phase II armor[^Thrawn-1-36] as late as [[15 BBY]].[^Thrawn-start-date-37] When a squad of clone stormtroopers from the [[Venator-class Star Destroyer]] *[[Strikefast]]* were deployed to hunt the [[Chiss]] [[Mitth'raw'nuruodo]], he killed one of the troopers and donned his armor to infiltrate the vessel.[^Thrawn-1-36] In time, the Empire eventually introduced a [[Stormtrooper armor|new armor set]] which would be used until it's collapse and later by numerous [[Imperial Remnant|Imperial Remnants]]. While large stocks of clone armor had been mothballed, it remained an occasional sight in [[The galaxy|the galaxy]] during the [[Imperial Era]], as [[Bounty hunter|bounty hunters]] and [[Pirate|pirates]] made use of scavenged armor plates.[^Clone-Armor-DB-11] The Empire continued to utilize Phase II armor for certain specialized [[Soldier|soldiers]], such as some shock troopers during the [[Galactic Civil War]].[^Commander-38]
 
 ## Appearances
 
@@ -139,6 +139,9 @@ Clone stormtroopers wore Phase II armor[^Thrawn-1-35] as late as [[15 BBY]].[^Th
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Best of the Best](<https://starwars.fandom.com/wiki/The_Best_of_the_Best>)" — [*LEGO Star Wars* 137](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_137>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Crab Invaders!](<https://starwars.fandom.com/wiki/Crab_Invaders!>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 
@@ -151,7 +154,7 @@ Clone stormtroopers wore Phase II armor[^Thrawn-1-35] as late as [[15 BBY]].[^Th
 [^USW-2]: *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 [^Timelines-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^CotR-4]: *[Collapse of the Republic](<https://starwars.fandom.com/wiki/Collapse_of_the_Republic>)*
-[^Height-5]:  [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
+[^Height-5]: [clone troopers](https://web.archive.org/web/20140106034121/http://starwars.com/explore/encyclopedia/groups/clonetroopers) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/clonetroopers) is defunct) states that [[Clone trooper|clone troopers]] are 1.83 [[Meter|meters]] tall, which means that their [[Armor|armor]] must be around that height.
 [^Episode-III-6]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
 [^Dark-Lord-1-7]: [*Darth Vader* (2017) 1](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_1>)
 [^Battle-Scars-8]: *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Battle Scars](<https://starwars.fandom.com/wiki/Battle_Scars>)"
@@ -181,9 +184,10 @@ Clone stormtroopers wore Phase II armor[^Thrawn-1-35] as late as [[15 BBY]].[^Th
 [^Dark-Lord-10-32]: [*Darth Vader* (2017) 10](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_10>)
 [^Ruins-33]: *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Ruins of War](<https://starwars.fandom.com/wiki/Ruins_of_War>)"
 [^Solitary-Clone-34]: *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[The Solitary Clone](<https://starwars.fandom.com/wiki/The_Solitary_Clone>)"
-[^Thrawn-1-35]: [*Thrawn* 1](<https://starwars.fandom.com/wiki/Thrawn_1>)
-[^Thrawn-start-date-36]: Chapter 19 of [*Thrawn*](<https://starwars.fandom.com/wiki/Thrawn_(novel)>) includes [[Arihnda Pryce]] being appointed [[Governor|governor]] of [[Lothal]], which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to [[11 BBY]]. As chapter 19 also establishes it has been approximately four [[Standard year|years]] since the start of *Thrawn*, the novel must have began around [[15 BBY]].
-[^Commander-37]: *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)* |
+[^Master-of-Evil-35]: *[Master of Evil](<https://starwars.fandom.com/wiki/Master_of_Evil>)*
+[^Thrawn-1-36]: [*Thrawn* 1](<https://starwars.fandom.com/wiki/Thrawn_1>)
+[^Thrawn-start-date-37]: Chapter 19 of [*Thrawn*](<https://starwars.fandom.com/wiki/Thrawn_(novel)>) includes [[Arihnda Pryce]] being appointed [[Governor|governor]] of [[Lothal]], which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to [[11 BBY]]. As chapter 19 also establishes it has been approximately four [[Standard year|years]] since the start of *Thrawn*, the novel must have began around [[15 BBY]].
+[^Commander-38]: *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)* |
 | --- |
 
 In other languages

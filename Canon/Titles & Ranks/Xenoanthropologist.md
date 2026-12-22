@@ -3,8 +3,8 @@ title: "Xenoanthropologist"
 aliases:
   - "Anthropologist"
 source: "https://starwars.fandom.com/wiki/Xenoanthropologist"
-revision: 15831672
-archived: 2026-12-03
+revision: 15900174
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Scientific occupations"
@@ -59,7 +59,7 @@ In [[22 BBY]],[^Noxi-Date-3] the [[Pkorian]] [[Jedi Knight]] [[Thirteenth Sister
 
 ## Behind the scenes
 
-A xenoanthropologist first appeared in the current [Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>) [canon](<https://starwars.fandom.com/wiki/Canon>) in [Delilah S. Dawson](<https://starwars.fandom.com/wiki/Delilah_S._Dawson>)'s [2023](<https://starwars.fandom.com/wiki/2023>) novel [*Inquisitor: Rise of the Red Blade*](<https://starwars.fandom.com/wiki/Inquisitor:_Rise_of_the_Red_Blade>).[^IRRB-1] The occupation was subsequently first identified as "anthropologist" in [Adam Christopher](<https://starwars.fandom.com/wiki/Adam_Christopher>)'s [2025](<https://starwars.fandom.com/wiki/2025>) novel *[Master of Evil](<https://starwars.fandom.com/wiki/Master_of_Evil>)*.[^Master-of-Evil-2] In [George Lucas](<https://starwars.fandom.com/wiki/George_Lucas>)' [rough draft](<https://starwars.fandom.com/wiki/The_Star_Wars_rough_draft>) for the [1977](<https://starwars.fandom.com/wiki/1977>) [original trilogy](<https://starwars.fandom.com/wiki/Original_trilogy>) film [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), [[Owen Lars]] was described as "an aged and scruffy looking anthropologist;" the character's role was changed in the [subsequent draft](<https://starwars.fandom.com/wiki/The_Star_Wars_first_draft>).[^TMOSW-7] The word "xenoanthropologist" is a combination of the prefix "xeno-," meaning alien,[^Xeno-8] and "anthropologist," defined as a scientist who specializes in the [study](https://en.wikipedia.org/wiki/Anthropology) of human history, biology, culture and science.[^Anthropology-9]
+A xenoanthropologist first appeared in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in [Delilah S. Dawson](<https://starwars.fandom.com/wiki/Delilah_S._Dawson>)'s [2023](<https://starwars.fandom.com/wiki/2023>) novel [*Inquisitor: Rise of the Red Blade*](<https://starwars.fandom.com/wiki/Inquisitor:_Rise_of_the_Red_Blade>).[^IRRB-1] The occupation was subsequently first identified as "anthropologist" in [Adam Christopher](<https://starwars.fandom.com/wiki/Adam_Christopher>)'s [2025](<https://starwars.fandom.com/wiki/2025>) novel *[Master of Evil](<https://starwars.fandom.com/wiki/Master_of_Evil>)*.[^Master-of-Evil-2] In [George Lucas](<https://starwars.fandom.com/wiki/George_Lucas>)' [rough draft](<https://starwars.fandom.com/wiki/The_Star_Wars_rough_draft>) for the [1977](<https://starwars.fandom.com/wiki/1977>) [original trilogy](<https://starwars.fandom.com/wiki/Original_trilogy>) film [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), [[Owen Lars]] was described as "an aged and scruffy looking anthropologist;" the character's role was changed in the [subsequent draft](<https://starwars.fandom.com/wiki/The_Star_Wars_first_draft>).[^TMOSW-7] The word "xenoanthropologist" is a combination of the prefix "xeno-," meaning alien,[^Xeno-8] and "anthropologist," defined as a scientist who specializes in the [study](https://en.wikipedia.org/wiki/Anthropology) of human history, biology, culture and science.[^Anthropology-9]
 
 ![Kanjil Mang was the first xenoanthropologist illustrated in the Star Wars Legends continuity.|250](https://static.wikia.nocookie.net/starwars/images/9/99/Kanjil_Mang.jpg/revision/latest/scale-to-width-down/800)
 

@@ -34,7 +34,7 @@ tags:
 
 Garm Bel Iblis in the *Star Wars* Legends continuity
 
-Garm Bel Iblis was mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2022](<https://starwars.fandom.com/wiki/2022>) reference book *[The End of the Clone Wars](<https://starwars.fandom.com/wiki/The_End_of_the_Clone_Wars>)* published by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>).[^The-End-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, Garm Bel Iblis first appeared in the [1992](<https://starwars.fandom.com/wiki/1992>) novel *[Dark Force Rising](<https://starwars.fandom.com/wiki/Dark_Force_Rising>)*, the second installment in [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>)'s *[Star Wars: The Thrawn Trilogy](<https://starwars.fandom.com/wiki/Star_Wars:_The_Thrawn_Trilogy>)*.[^DFR-3]
+Garm Bel Iblis was mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2022](<https://starwars.fandom.com/wiki/2022>) reference book *[The End of the Clone Wars](<https://starwars.fandom.com/wiki/The_End_of_the_Clone_Wars>)* published by De Agostini.[^The-End-1] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, Garm Bel Iblis first appeared in the [1992](<https://starwars.fandom.com/wiki/1992>) novel *[Dark Force Rising](<https://starwars.fandom.com/wiki/Dark_Force_Rising>)*, the second installment in [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>)'s *[Star Wars: The Thrawn Trilogy](<https://starwars.fandom.com/wiki/Star_Wars:_The_Thrawn_Trilogy>)*.[^DFR-3]
 
 ## Sources
 

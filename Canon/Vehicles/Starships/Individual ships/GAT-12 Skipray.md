@@ -1,8 +1,8 @@
 ---
 title: "GAT-12 Skipray"
 source: "https://starwars.fandom.com/wiki/GAT-12_Skipray"
-revision: 15812708
-archived: 2026-12-02
+revision: 15890931
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - GAT Blastboat series"
@@ -33,7 +33,7 @@ In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends
 
 ## Appearances
 
-- *[Sanctuary: A Bad Batch Novel](<https://starwars.fandom.com/wiki/Sanctuary:_A_Bad_Batch_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Sanctuary:_A_Bad_Batch_Novel_(audiobook)>))
+- *[Sanctuary: A Bad Batch Novel](<https://starwars.fandom.com/wiki/Sanctuary:_A_Bad_Batch_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Sanctuary:_A_Bad_Batch_Novel_(audiobook)>)) (First appearance) (In flashback(s))
 - *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)* (Mentioned only)
 
 ## Sources
@@ -50,4 +50,4 @@ In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends
 [^Imp-Sourcebook-4]: *[Imperial Sourcebook](<https://starwars.fandom.com/wiki/Imperial_Sourcebook>)*
 
 - Related categories:
-- GAT-12 Skipray Blastboats
+- [GAT-12 Skipray Blastboats](<https://starwars.fandom.com/wiki/Category:GAT-12_Skipray_Blastboats>)

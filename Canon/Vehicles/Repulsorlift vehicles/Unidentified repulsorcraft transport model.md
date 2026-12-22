@@ -25,12 +25,12 @@ tags:
 > | **Production information** | |
 > | Type | [[Repulsorcraft]][^Hunters-1] |
 > | **Technical specifications** | |
-> | Crew | 1 [[R4 astromech droid]][^Hunters-1] |
+> | Crew | 1 R4 astromech droid[^Hunters-1] |
 > | **Usage** | |
 > | Role(s) | Cargo transport[^Hunters-1] |
 > | Affiliation | [[Hunters of the Outer Rim]][^Hunters-1] |
 
-This **transport**[^ArtStation-2] was a model of [[Repulsorcraft|repulsorcraft]] utilized by the [[Hunters of the Outer Rim]] in the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. At least two of these transports could be found at the very center of the [[Dune Sea Outpost]] arena, stacked with varying bits of cargo and manned by [[R4 astromech droid]] [[Pilot|pilots]].[^Hunters-1]
+This **transport**[^ArtStation-2] was a model of [[Repulsorcraft|repulsorcraft]] utilized by the [[Hunters of the Outer Rim]] in the [[Grand Arena]] on the [[Planet|planet]] [[Vespaara]]. At least two of these transports could be found at the very center of the [[Dune Sea Outpost]] arena, stacked with varying bits of cargo and manned by R4 astromech droid [[Pilot|pilots]].[^Hunters-1]
 
 The transports included a primary [[Terrain scanner|terrain scanner]] displayed on the front, as well as a forward [[Repulsorlift generator|repulsor field generator]]. A tool storage compartment and [[Power socket|power port]] could both be found on the right side of the transport, while the back featured a rear repulsor and [[Antigrav|antigravity generator]]. A panel on the upper right side of the top of the craft, opposite the [[Droid|droid]] pilot compartment, could be slid back to reveal a pair of [[Coaxium|hyperfuel]] [[Cargo container|tank]] couplings.[^ArtStation-2]
 

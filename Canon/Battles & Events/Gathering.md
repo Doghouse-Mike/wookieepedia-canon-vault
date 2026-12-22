@@ -37,7 +37,7 @@ tags:
 
 ## Overview
 
-Dated to the very dawn of the [[Jedi Order]] and passed down over [[Standard century|centuries]] until the [[Clone Wars]], the Gathering was performed in the [[Jedi Temple (Ilum)|Jedi Temple]] of [[Ilum]]. The ritual required [[Jedi Initiate|Jedi Initiates]] to trust their instincts, overcome inner obstacles, and find a unique [[Kyber crystal|kyber crystal]] attuned to their [[Force-sensitive|Force presence]] in the [[Crystal Cave]] of Ilum.[^DB-Ilum-2] For a [[Millennium|thousand years]], those who took part in the Gathering were ferried to and from Ilum on the *[[Crucible]]*, a [[Starship|starship]] from the [[Old Republic-era|era]] of the [[Galactic Republic|Old Republic]].[^TheGathering-1][^DB-Crucible-3]
+Dated to the very dawn of the [[Jedi Order]] and passed down over [[Standard century|centuries]] until the [[Clone Wars]], the Gathering was performed in the [[Jedi Temple (Ilum)|Jedi Temple]] of [[Ilum]]. The ritual required [[Jedi Initiate|Jedi Initiates]] to trust their instincts, overcome inner obstacles, and find a unique [[Kyber crystal|kyber crystal]] attuned to their [[Force-sensitive|Force presence]] in the [[Crystal Cave]] of Ilum.[^DB-Ilum-2] For a [[Millennium|thousand years]], those who took part in the Gathering were ferried to and from Ilum on the *[[Crucible]]*, a [[Starship|starship]] from the era of the [[Galactic Republic|Old Republic]].[^TheGathering-1][^DB-Crucible-3]
 
 ![In the process of Jedi training, younglings were taken to Ilum to undergo a rite of passage known as the Gathering.|250](https://static.wikia.nocookie.net/starwars/images/a/a1/The_Gathering.png/revision/latest/scale-to-width-down/800)
 

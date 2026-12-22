@@ -3,8 +3,8 @@ title: "IG-series assassin droid"
 aliases:
   - "IG assassin droid"
 source: "https://starwars.fandom.com/wiki/IG-series_assassin_droid"
-revision: 15825155
-archived: 2026-12-02
+revision: 15906298
+archived: 2026-12-21
 categories:
   - "Category - Assassin droid models"
   - "Category - Canon articles"
@@ -79,6 +79,9 @@ Largely outlawed in [[The galaxy|the galaxy]],[^IG-11-9] models of IG [[Assassin
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[Darth Vader: Hunter for Hire](<https://starwars.fandom.com/wiki/Darth_Vader:_Hunter_for_Hire>)" — [*LEGO Star Wars* 118](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_118>) (In flashback(s))
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Legendary Lightsaber](<https://starwars.fandom.com/wiki/The_Legendary_Lightsaber>)" — [*LEGO Star Wars* 144](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_144>)
 
 ## Sources
 

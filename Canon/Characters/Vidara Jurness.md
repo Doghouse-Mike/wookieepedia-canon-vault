@@ -3,8 +3,8 @@ title: "Vidara Jurness"
 aliases:
   - "Unidentified green-skinned mercenary"
 source: "https://starwars.fandom.com/wiki/Vidara_Jurness"
-revision: 15839638
-archived: 2026-12-03
+revision: 15892552
+archived: 2026-12-21
 categories:
   - "Category - Black Mask members"
   - "Category - Canon articles"
@@ -113,6 +113,7 @@ Vidara Jurness first appeared, albeit unidentified, in "[Part I](<https://starwa
 
 - *[Star Wars: Dawn of Rebellion: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_Rebellion:_The_Visual_Guide>)* (First identified as Vidara Jurness)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* (Indirect mention only)
+- [*Star Wars: Darth Vader* 15](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_15_(magazine)>) [Planets: Alderaan](<https://starwars.fandom.com/wiki/Planets_(department)>) (Indirect mention only)
 
 ## Notes and references
 

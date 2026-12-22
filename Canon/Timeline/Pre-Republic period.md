@@ -20,7 +20,7 @@ tags:
 > |---|---|
 > | **Chronological information** | |
 > | Years | –[[25,000 BBY]][^TSWB-note-1] |
-> | Subsequent | [[Old Republic-era]][^Official-Guide-2] |
+> | Subsequent | Old Republic-era[^Official-Guide-2] |
 
 The **pre-Republic period** was a period of [[Time|time]] before the formation of the [[Galactic Republic]]. During her attempt to break [[Werth Plouth]], the [[Herald (title)|Herald]] of the [[Path of the Open Hand]], out of [[Prison|imprisonment]] in the [[Temple of the Kyber]] on [[Jedha]], the Path member [[Yana Ro]] disguised herself as a [[Jedi]] and claimed to the [[Guardians of the Whills]] who guarded the Herald's [[Prison|cell]] that she was an expert in esoteric relics from the pre-Republic period, including the [[Rod of Daybreak]], which she and [[Chief archivist|chief archivist]] [[Feric Oranalli]] needed to speak to Plouth about, as he had been searching for the object before.[^Path-of-Vengeance-3]
 

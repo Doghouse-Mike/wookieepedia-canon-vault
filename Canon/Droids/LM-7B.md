@@ -14,7 +14,7 @@ class:
 affiliation:
   - "[[Droid Depot]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -32,7 +32,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^CEUE-1] |
 > | Product line | [[R-series]][^GEDD-2] |
-> | Model | [[R4 astromech droid]][^GEDD-2] |
+> | Model | R4 astromech droid[^GEDD-2] |
 > | Class | [[Astromech droid]][^GEDD-2] |
 > | **Technical specifications** | |
 > | Sensor color | [[Color\|Black]][^GEDD-2] |
@@ -40,7 +40,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | [[Droid Depot]][^GEDD-2] |
 
-**LM-7B**[^GEStaff-3] was an [[R4 astromech droid]] that was displayed on a shelf of [[Droid|droid]] parts within the [[Droid Depot]] in [[Black Spire Outpost]] on the [[Planet|planet]] [[Batuu]] during the [[First Order]]'s [[Battle of Batuu|occupation]] of the planet[^GEDD-2] in [[34 ABY]].[^Date-4] It was manufactured by [[Industrial Automaton]][^CEUE-1] and had [[Color|blue]], black, and white paneling and a black [[Sensor|sensor]].[^GEDD-2]
+**LM-7B**[^GEStaff-3] was an R4 astromech droid that was displayed on a shelf of [[Droid|droid]] parts within the [[Droid Depot]] in [[Black Spire Outpost]] on the [[Planet|planet]] [[Batuu]] during the [[First Order]]'s [[Battle of Batuu|occupation]] of the planet[^GEDD-2] in [[34 ABY]].[^Date-4] It was manufactured by [[Industrial Automaton]][^CEUE-1] and had [[Color|blue]], black, and white paneling and a black [[Sensor|sensor]].[^GEDD-2]
 
 ## Behind the scenes
 

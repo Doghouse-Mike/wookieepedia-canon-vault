@@ -3,8 +3,8 @@ title: "Derrown"
 aliases:
   - "The Exterminator"
 source: "https://starwars.fandom.com/wiki/Derrown"
-revision: 15811660
-archived: 2026-12-02
+revision: 15896389
+archived: 2026-12-21
 categories:
   - "Category - Cad Bane's group"
   - "Category - Canon articles"
@@ -136,10 +136,8 @@ Concept art of Derrown by Darren Marshall[^Marshall-18]
 ## Sources
 
 - ["The Box" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20140423224702/https://www.starwars.com/explore/the-clone-wars/ep417) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/explore/the-clone-wars/ep417) is obsolete)
-
-   [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
-
-   [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
+- [Bulduga](https://web.archive.org/web/20131112011715/http://starwars.com/explore/encyclopedia/characters/bulduga) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bulduga) is defunct)
+- [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
 - [*Star Wars Helmet Collection*: 501st Legion Stormtrooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_16>) Databank A-Z: E-11 Blaster–Cornelius Evazan (Indirect mention only)
 - *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
@@ -156,7 +154,7 @@ Concept art of Derrown by Darren Marshall[^Marshall-18]
 ## Notes and references
 
 [^SWCE-1]: *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
-[^Encyclopedia-2]:  [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
+[^Encyclopedia-2]: [Derrown](https://web.archive.org/web/20131111211002/http://starwars.com/explore/encyclopedia/characters/derrown) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/derrown) is defunct)
 [^Join-the-Battle-3]: *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 [^Crisis-on-Naboo-4]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Crisis on Naboo](<https://starwars.fandom.com/wiki/Crisis_on_Naboo>)"
 [^The-Box-5]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[The Box](<https://starwars.fandom.com/wiki/The_Box>)"
@@ -179,4 +177,5 @@ In other languages
 - [Deutsch](https://www.jedipedia.net/wiki/Derrown%23kanon)
 - [español](https://starwars.fandom.com/es/wiki/Derrown)
 - [français](https://starwars.fandom.com/fr/wiki/Derrown)
+- [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%93%E1%83%94%E1%83%A0%E1%83%90%E1%83%A3%E1%83%9C%E1%83%98)
 - [polski](https://www.ossus.pl/biblioteka/Derrown)

@@ -25,10 +25,10 @@ tags:
 > | Relatives | [[Lost King of Duro]][^sw100-1] |
 > | Other locations | [[Duro]][^sw100-1] |
 > | **Chronological and political information** | |
-> | Prominence | [[Old Republic-era]][^sw100-1] |
+> | Prominence | Old Republic-era[^sw100-1] |
 > | Affiliation | [[Galactic Republic]][^sw100-1] |
 
-**Duros' royal line** was a wealthy [[Monarchy|royal]] house of [[Duros]] that ruled the [[Planet|planet]] [[Duro]]. Having existed since the [[Old Republic-era]], Duros' royal line was as storied and important as the [[House of Organa]] and [[Corellian royalty]] that also dated back to the long-lost era.[^sw100-1]
+**Duros' royal line** was a wealthy [[Monarchy|royal]] house of [[Duros]] that ruled the [[Planet|planet]] [[Duro]]. Having existed since the Old Republic-era, Duros' royal line was as storied and important as the [[House of Organa]] and [[Corellian royalty]] that also dated back to the long-lost era.[^sw100-1]
 
 ## Appearances
 

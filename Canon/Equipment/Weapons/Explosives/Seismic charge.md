@@ -1,8 +1,8 @@
 ---
 title: "Seismic charge"
 source: "https://starwars.fandom.com/wiki/Seismic_charge"
-revision: 15718147
-archived: 2026-12-03
+revision: 15897108
+archived: 2026-12-21
 categories:
   - "Category - Bombs"
   - "Category - Canon articles"
@@ -61,6 +61,9 @@ Sound designer [Ben Burtt](<https://starwars.fandom.com/wiki/Ben_Burtt>) describ
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Visions](<https://starwars.fandom.com/wiki/Star_Wars:_Visions>)* — "[The Bounty Hunters](<https://starwars.fandom.com/wiki/The_Bounty_Hunters>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Bounty on Boba](<https://starwars.fandom.com/wiki/The_Bounty_on_Boba>)" — [*LEGO Star Wars* 142](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_142>)
 
 ## Sources
 

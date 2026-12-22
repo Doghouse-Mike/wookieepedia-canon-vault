@@ -3,8 +3,8 @@ title: "Republic High Command"
 aliases:
   - "War Council"
 source: "https://starwars.fandom.com/wiki/Republic_High_Command"
-revision: 15717301
-archived: 2026-12-03
+revision: 15897904
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Republic Military organizations"
@@ -64,8 +64,7 @@ Republic High Command was first mentioned in *[Star Wars](<https://starwars.fand
 
 ## Sources
 
-
-   [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Republic Strategic Command)
+- [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct) (First identified as Republic Strategic Command)
 - [*Star Wars: Build the Millennium Falcon* 35](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_35>) [Starship Fact File: *Venator*-class Star Destroyer](<https://starwars.fandom.com/wiki/Starship_Fact_File>) (First identified as Republic High Command)
 - [*Star Wars: Build the Millennium Falcon* 36](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_36>) [Starship Fact File: ARC-170 Starfighter](<https://starwars.fandom.com/wiki/Starship_Fact_File>)
 - [*Star Wars Helmet Collection*: Utapau Clone Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_35>) Helmets: 212th Attack Battalion
@@ -74,6 +73,7 @@ Republic High Command was first mentioned in *[Star Wars](<https://starwars.fand
 - *[Knights of Fate](<https://starwars.fandom.com/wiki/Knights_of_Fate>)*
 - *[Rise of the Separatists](<https://starwars.fandom.com/wiki/Rise_of_the_Separatists>)*
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 121](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_121>)
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 - [Colonel Meebur Gascon](https://www.starwars.com/databank/colonel-meebur-gascon) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170704172007/https://www.starwars.com/databank/colonel-meebur-gascon))
 
 ## Notes and references
@@ -85,7 +85,7 @@ Republic High Command was first mentioned in *[Star Wars](<https://starwars.fand
 [^rebelsvisual-5]: *[Star Wars Rebels: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_The_Visual_Guide>)*
 [^Thrawn-Alliances-6]: *[Thrawn: Alliances](<https://starwars.fandom.com/wiki/Thrawn:_Alliances>)*
 [^BMF-35-7]: [*Star Wars: Build the Millennium Falcon* 35](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_35>) [Starship Fact File: *Venator*-class Star Destroyer](<https://starwars.fandom.com/wiki/Starship_Fact_File>)
-[^Colonel-Meebur-Gascon-8]:  [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
+[^Colonel-Meebur-Gascon-8]: [Colonel Meebur Gascon](https://web.archive.org/web/20140111211627/http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/colonel-meebur-gascon) is defunct)
 [^Low-Red-Moon-9]: *[Star Wars Outlaws: Low Red Moon](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws:_Low_Red_Moon>)*
 [^Slick-lines-10]: Although Slick's name is not used in *[Star Wars: On the Front Lines](<https://starwars.fandom.com/wiki/Star_Wars:_On_the_Front_Lines>)*, the book and the information it introduces clearly references the events of the *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* episode "[The Hidden Enemy](<https://starwars.fandom.com/wiki/The_Hidden_Enemy>)" and Slick's actions within its story.
 
@@ -97,4 +97,4 @@ In other languages
 - [português](https://starwars.fandom.com/pt/wiki/Alto_Comando_da_Rep%C3%BAblica)
 
 - Related categories:
-- Republic High Command personnel
+- [Republic High Command personnel](<https://starwars.fandom.com/wiki/Category:Republic_High_Command_personnel>)

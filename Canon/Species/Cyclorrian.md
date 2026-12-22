@@ -1,8 +1,8 @@
 ---
 title: "Cyclorrian"
 source: "https://starwars.fandom.com/wiki/Cyclorrian"
-revision: 15706819
-archived: 2026-12-02
+revision: 15898131
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Insectoid sentient species"
@@ -68,6 +68,8 @@ Although the Nihil jammed communications to and from the shipyard with their [[S
 
 Master Engle deemed the Cyclorrians valiant in battle, and the shipbuilders informed the Jedi that the Nihil's [[Sarn Starbreaker's Cloudship|lead ship]] had been destroyed, thanks to the efforts of Zettifar.[^The-Rising-Storm-2]
 
+They were noted by [[WAC-47]] for their bug-like appearance in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-5]
+
 One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and [[Wizzich Mozzer]].[^TROS-VD-1]
 
 ## Appearances
@@ -93,6 +95,7 @@ One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and
    "[The Eyes Have It](<https://starwars.fandom.com/wiki/The_Eyes_Have_It>)" — [*Star Wars Insider* 202](<https://starwars.fandom.com/wiki/Star_Wars_Insider_202>)
 - *[Star Wars: The High Republic: Chronicles of the Jedi](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic:_Chronicles_of_the_Jedi>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 ## Notes and references
 
@@ -100,6 +103,7 @@ One Cyclorrian swarm joined the [[Resistance]], including [[Vazzet Dipterz]] and
 [^The-Rising-Storm-2]: *[The High Republic: The Rising Storm](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Rising_Storm>)*
 [^Map-3]: [*Star Wars* Galaxy Map poster](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map_(poster)>) (also [published on StarWars.com](https://web.archive.org/web/20220528154744/https://www.starwars.com/news/swca-2022-lucasfilm-publishing-behind-the-page-panel))
 [^Timelines-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
+[^OSWM-124-5]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 In other languages
 
@@ -111,4 +115,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Cyclorrianie)
 
 - Related categories:
-- Cyclorrians
+- [Cyclorrians](<https://starwars.fandom.com/wiki/Category:Cyclorrians>)

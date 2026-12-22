@@ -4,14 +4,12 @@ aliases:
   - "Mud-Jumpers"
   - "Mudjumpers"
 source: "https://starwars.fandom.com/wiki/Mud_Jumpers"
-revision: 15885150
-archived: 2026-12-02
+revision: 15891272
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Grand Army of the Republic units"
   - "Category - Imperial Army units"
-  - "Category - Social media citations with missing shared permanent archival links"
-  - "Category - Web citation template usages with invalid URL parameters"
 counterpart: "Mud Jumpers - Legends"
 affiliation:
   - "[[Galactic Republic]]"
@@ -24,15 +22,13 @@ tags:
 ---
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/Mud_Jumpers/Legends>)
 
-> [!infobox|group] 224th Mud Jumpers
+> [!infobox|group] Mud Jumpers
 > | | |
 > |---|---|
 > | **General information** | |
 > | Location(s) | [[Mimban]][^Rookies-1] |
 > | **Other information** | |
 > | Affiliation | • [[Galactic Republic]][^Rookies-1]<br>• [[224th Imperial Armored Division\|224th Clone Division]][^Rookies-1]<br>• [[Galactic Empire]][^AMG-2]<br>• [[224th Imperial Armored Division]][^AMG-2] |
-
-**Warning: The name or title field of this page's infobox does not match the page title. Expected: \[Mud Jumpers\], found: \[224th Mud Jumpers\]**
 
 > "*This next one goes out to the Mud Jumpers of the 224th, slugging it out on Mimban. Keep your heads down and your seals tight, boys.*"
 >
@@ -93,7 +89,7 @@ The Mud Jumpers were first mentioned in "[Rookies](<https://starwars.fandom.com/
 ## Notes and references
 
 [^Rookies-1]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Rookies](<https://starwars.fandom.com/wiki/Rookies_(episode)>)"
-[^AMG-2]: Atomic Mass Games ([@atomicmassgames](https://twitter.com/atomicmassgames)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/atomicmassgames/https://x.com/atomicmassgames/status/2127855457809092964) on [December 1](<https://starwars.fandom.com/wiki/December_1>), [2026](<https://starwars.fandom.com/wiki/2026>)): "Specialized armor, breathing equipment, and enough gear to make it through another day in the trenches. The 224th Mud Jumpers look right at home on Mimban. Take a closer look at the Wet Weather Stormtroopers." ([backup link](https://web.archive.org/web/https://twitter.com/atomicmassgames/https://x.com/atomicmassgames/status/2127855457809092964)  **not verified!** ([https://x.com/atomicmassgames/status/2127855457809092964](https://x.com/atomicmassgames/status/2127855457809092964)))§§
+[^AMG-2]: Atomic Mass Games ([@atomicmassgames](https://twitter.com/atomicmassgames)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/atomicmassgames/status/2127855457809092964) on [December 1](<https://starwars.fandom.com/wiki/December_1>), [2026](<https://starwars.fandom.com/wiki/2026>)): "Specialized armor, breathing equipment, and enough gear to make it through another day in the trenches. The 224th Mud Jumpers look right at home on Mimban. Take a closer look at the Wet Weather Stormtroopers." ([backup link](https://megalodon.jp/2026-1209-1154-47/https://x.com:443/atomicmassgames/status/2127855457809092964))
 [^501-Plus-One-3]: "[501 Plus One](<https://starwars.fandom.com/wiki/501_Plus_One>)" — [*Age of Republic Special* 1](<https://starwars.fandom.com/wiki/Age_of_Republic_Special_1>)
 [^Galactic-Atlas-4]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates the events of the [*Star Wars: The Clone Wars* film](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_(film)>) and "[Bombad Jedi](<https://starwars.fandom.com/wiki/Bombad_Jedi>)" to the [[Standard year|year]] [[22 BBY]]. Since  [*Star Wars: The Clone Wars* Chronological Episode Order](https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200526232643/https://www.starwars.com/news/star-wars-the-clone-wars-chronological-episodeorder)) places "[Rookies](<https://starwars.fandom.com/wiki/Rookies_(episode)>)" between *Star Wars: The Clone Wars* film and "Bombad Jedi," it can be assumed that the events of "Rookies" also take place in 22 BBY.
 [^TOG-5]: *[Solo: A Star Wars Story The Official Guide](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story_The_Official_Guide>)*

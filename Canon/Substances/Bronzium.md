@@ -1,8 +1,8 @@
 ---
 title: "Bronzium"
 source: "https://starwars.fandom.com/wiki/Bronzium"
-revision: 15809965
-archived: 2026-12-02
+revision: 15900376
+archived: 2026-12-21
 categories:
   - "Category - Alloys"
   - "Category - Canon articles"
@@ -32,11 +32,11 @@ tags:
 > ―[[Dizzy (Ugnaught)|Dizzy]]
 >
 
-**Bronzium**[^Trkn-4] was a [[Color|bronze]]-colored[^Complete-Locations-5] alloy[^Hunters-2] which could be used to make statues. The [[Sith Lord]] [[Darth Sidious]] kept bronzium statues of the [[Four Sages of Dwartii]] in his [[Emperor's office|office]] on [[Coruscant]] during his time as [[Supreme Chancellor]] of the [[Galactic Republic]].[^Complete-Locations-5] After becoming [[Galactic Emperor]], Sidious had the statues moved to his new quarters in the [[Imperial Palace]].[^Trkn-4] The ancient [[Droid|droid]] [[ME-8D9]] had a bronzium-enriched finish.[^Visual-6] Bronzium could also be used in lightsaber construction.[^Fallen-Order-3] It could also be used as [[Armor|armor]], as worn by [[Zorii Bliss]], and weapons, as Bliss used for [[Barrel|barrels]] in her [[Zorii Bliss's blasters|blasters]].[^TROS-VD-7] [[Leia Skywalker Organa Solo|Leia Organa]] was forced to wear a [[Dancing-girl costume|dancing-girl costume]] that was partially made of bronzium during her enslavement to [[Jabba Desilijic Tiure|Jabba the Hutt]].[^Star-Wars-The-Complete-Visual-Dictionary-New-Edition-8]
+**Bronzium**[^Trkn-4] was a [[Color|bronze]]-colored[^Complete-Locations-5] alloy[^Hunters-2] which could be used to make statues. The [[Sith Lord]] [[Darth Sidious]] kept bronzium statues of the [[Four Sages of Dwartii]] in his [[Emperor's office|office]] on [[Coruscant]] during his time as [[Supreme Chancellor]] of the [[Galactic Republic]].[^Complete-Locations-5] After becoming [[Galactic Emperor]], Sidious had the statues moved to his new quarters in the [[Imperial Palace]].[^Trkn-4] The ancient [[Droid|droid]] [[ME-8D9]] had a bronzium-enriched finish.[^Visual-6] [[Droideka|Droidekas]] used bronzium for their plating, this was believed to be because the [[Colicoid|Colicoids]], who designed the droideka, had a penchant for extravagance.[^OSWM-124-7] Bronzium could also be used in lightsaber construction.[^Fallen-Order-3] It could also be used as [[Armor|armor]], as worn by [[Zorii Bliss]], and weapons, as Bliss used for [[Barrel|barrels]] in her [[Zorii Bliss's blasters|blasters]].[^TROS-VD-8] [[Leia Skywalker Organa Solo|Leia Organa]] was forced to wear a [[Dancing-girl costume|dancing-girl costume]] that was partially made of bronzium during her enslavement to [[Jabba Desilijic Tiure|Jabba the Hutt]].[^Star-Wars-The-Complete-Visual-Dictionary-New-Edition-9]
 
 ## Behind the scenes
 
-Bronzium is featured in the [canon](<https://starwars.fandom.com/wiki/Canon>) video game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* as the cheapest [[Datacard|datacard]] type.[^SWGOH-9]
+Bronzium is featured in the [canon](<https://starwars.fandom.com/wiki/Canon>) video game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* as the cheapest [[Datacard|datacard]] type.[^SWGOH-10]
 
 ## Appearances
 
@@ -64,6 +64,7 @@ A bronzium statue of [[Faya Rodemos]]
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - *[Star Wars: Complete Locations, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations,_New_Edition>)*
 - *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
+- "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
 
 ### Non-canon sources
 
@@ -77,9 +78,10 @@ A bronzium statue of [[Faya Rodemos]]
 [^Trkn-4]: [*Tarkin*](<https://starwars.fandom.com/wiki/Tarkin_(novel)>)
 [^Complete-Locations-5]: [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>)
 [^Visual-6]: *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*
-[^TROS-VD-7]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
-[^Star-Wars-The-Complete-Visual-Dictionary-New-Edition-8]: *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
-[^SWGOH-9]: *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
+[^OSWM-124-7]: "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 124](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_124>)
+[^TROS-VD-8]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
+[^Star-Wars-The-Complete-Visual-Dictionary-New-Edition-9]: *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
+[^SWGOH-10]: *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
 
 In other languages
 

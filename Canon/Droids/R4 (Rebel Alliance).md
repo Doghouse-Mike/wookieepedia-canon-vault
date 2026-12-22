@@ -14,7 +14,7 @@ affiliation:
   - "[[Alliance to Restore the Republic]]"
   - "[[Rebel Alliance Starfighter Corps]]"
 product_line:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 continuity: "Canon"
 kind: "Droids"
 tags:
@@ -27,7 +27,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Date destroyed | [[1 BBY]], [[Scarif system]][^R1-Recon-1] |
-> | Product line | [[R4 astromech droid]][^R1-Recon-1] |
+> | Product line | R4 astromech droid[^R1-Recon-1] |
 > | Class | [[Astromech droid]][^R1-Recon-1] |
 > | **Chronological and political information** | |
 > | Affiliation | • [[Alliance to Restore the Republic]][^R1-Recon-1]<br>• [[Rebel Alliance Starfighter Corps]][^R1-Recon-1] |

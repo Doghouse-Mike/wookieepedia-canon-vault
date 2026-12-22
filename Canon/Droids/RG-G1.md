@@ -16,7 +16,7 @@ class:
 affiliation:
   - "[[Galactic Republic]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -38,7 +38,7 @@ tags:
 > | Date destroyed | [[19 BBY]],[^Date-1] aboard the *[[Tribunal]]*[^Victory-and-Death-2] |
 > | Manufacturer | [[Industrial Automaton]][^TCW-CE-3] |
 > | Product line | [[R-series]][^TCW-CE-3] |
-> | Model | [[R4 astromech droid]][^Victory-and-Death-2] |
+> | Model | R4 astromech droid[^Victory-and-Death-2] |
 > | Class | [[Astromech droid]][^TCW-CE-3] |
 > | **Technical specifications** | |
 > | Height | 1.06 [[Meter\|meters]] (3 [[Foot\|ft]], 6 in)[^TCW-CE-3] |

@@ -1,8 +1,8 @@
 ---
 title: "Genial"
 source: "https://starwars.fandom.com/wiki/Genial"
-revision: 15807857
-archived: 2026-12-02
+revision: 15885420
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -17,7 +17,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | [[34 ABY]],[^Resistance-Reborn-Date-1] [[Corellia]][^Resistance-Reborn-2] |
+> | Died | [[34 ABY]], [[Corellia]][^Resistance-Reborn-Date-1] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^Resistance-Reborn-2] |
 > | Gender | [[Gender\|Male]][^Resistance-Reborn-2] |
@@ -39,7 +39,7 @@ tags:
 
 ## Notes and references
 
-[^Resistance-Reborn-Date-1]: *[Resistance Reborn](<https://starwars.fandom.com/wiki/Resistance_Reborn>)* takes place [[Standard day|days]] after the events of [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>), which in turn are set directly after [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>), the events of which are dated to [[34 ABY]] by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*.
+[^Resistance-Reborn-Date-1]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Resistance Reborn](<https://starwars.fandom.com/wiki/Resistance_Reborn>)*, including the [[Death|death]] of Genial in [[Corellia]], to [[34 ABY]].
 [^Resistance-Reborn-2]: *[Resistance Reborn](<https://starwars.fandom.com/wiki/Resistance_Reborn>)*
 
 In other languages

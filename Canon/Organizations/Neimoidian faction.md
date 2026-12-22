@@ -38,7 +38,7 @@ The Neimoidian faction allied with the [[Confederacy of Independent Systems]] du
 
 ## Behind the scenes
 
-The Neimoidian faction was first identified in the [eleventh issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_11>) of the *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* magazine, which was released in [2016](<https://starwars.fandom.com/wiki/2016>) by [De Agostini](<https://starwars.fandom.com/wiki/De_Agostini>).[^Helmet-Collection-11-1]
+The Neimoidian faction was first identified in the [eleventh issue](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_11>) of the *[Star Wars Helmet Collection](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection>)* magazine, which was released in [2016](<https://starwars.fandom.com/wiki/2016>) by De Agostini.[^Helmet-Collection-11-1]
 
 ## Appearances
 

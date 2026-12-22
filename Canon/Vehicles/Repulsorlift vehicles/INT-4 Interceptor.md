@@ -3,8 +3,8 @@ title: "INT-4 Interceptor"
 aliases:
   - "INT-4"
 source: "https://starwars.fandom.com/wiki/INT-4_Interceptor"
-revision: 15814253
-archived: 2026-12-02
+revision: 15905750
+archived: 2026-12-21
 categories:
   - "Category - Atmospheric repulsorcraft models"
   - "Category - Canon articles"
@@ -77,6 +77,7 @@ The INT-4 Interceptor first appeared in the current *[Star Wars](<https://starwa
 - *[Star Wars: The Mandalorian and Grogu: A Special Look](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu:_A_Special_Look>)* — "[A Special Look](<https://starwars.fandom.com/wiki/A_Special_Look>)"
 - [*Star Wars: The Mandalorian and Grogu* Behind-the-Scenes Facts and Trivia](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260522201047/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trivia))
 - *[Star Wars: The Mandalorian and Grogu](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu>)* — [The Director's Experience](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu_—_The_Director's_Experience>)
+- [LEGO *Star Wars*](<https://starwars.fandom.com/wiki/LEGO_Star_Wars>) (Set: [75454 Imperial Remnant AT-AT with INT-4](https://brickipedia.fandom.com/wiki/75454_Imperial_Remnant_AT-AT_with_INT-4))
 - [Behind the Scenes of *Star Wars: The Mandalorian and Grogu* with Jon Favreau's Director's Commentary](https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20261015135312/https://www.starwars.com/news/the-mandalorian-and-grogu-jon-favreau-commentary))
 
 ## Notes and references

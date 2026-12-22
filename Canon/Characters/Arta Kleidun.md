@@ -32,7 +32,7 @@ tags:
 > ―[[Salju]] and Arta Kleidun
 >
 
-**Arta Kleidun** was a [[Twi'lek]] [[Gender|female]] who owned a [[Clothing|clothing]] shop called [[Black Spire Outfitters]] in [[Black Spire Outpost]] on [[Batuu]]. Her handmade work was well known and well worn throughout the Outpost, with many residents sporting her [[Old Republic-era]] referential clothes.[^Traveler-s-Guide-2]
+**Arta Kleidun** was a [[Twi'lek]] [[Gender|female]] who owned a [[Clothing|clothing]] shop called [[Black Spire Outfitters]] in [[Black Spire Outpost]] on [[Batuu]]. Her handmade work was well known and well worn throughout the Outpost, with many residents sporting her Old Republic-era referential clothes.[^Traveler-s-Guide-2]
 
 ## Biography
 

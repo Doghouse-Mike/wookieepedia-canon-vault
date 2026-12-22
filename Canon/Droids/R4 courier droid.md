@@ -18,7 +18,7 @@ affiliation:
   - "[[Galactic Empire]]"
   - "[[Imperial Press Corps]]"
 model:
-  - "[[R4 astromech droid]]"
+  - "R4 astromech droid"
 manufacturer:
   - "[[Industrial Automaton]]"
 product_line:
@@ -38,7 +38,7 @@ tags:
 > | **Production information** | |
 > | Manufacturer | [[Industrial Automaton]][^FB-1] |
 > | Product line | [[R-series]][^FB-1] |
-> | Model | [[R4 astromech droid]][^FB-1] |
+> | Model | R4 astromech droid[^FB-1] |
 > | Class | • [[Astromech droid]] (repurposed)[^Courier-Droid-2]<br>• [[Courier droid\|Courier Droid]][^Courier-Droid-2] |
 > | **Technical specifications** | |
 > | Sensor color | [[Color\|Black]][^Rebel-Resolve-3] |
@@ -47,7 +47,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Galactic Empire]][^Rebel-Resolve-3]<br>• [[Imperial Press Corps]][^Rebel-Resolve-3] |
 
-The **R4 courier droid**, also known as the **Imperial courier droid** or **Imperial communication droid**, were modified [[R4 astromech droid|R4]] [[Astromech droid|astromech droids]] used by the [[Galactic Empire]] designed to be [[Courier droid|couriers]], carrying information from one place to another, avoiding the use of networks. Courier droids wore the badge of the [[Imperial Press Corps]], which allowed them access to top-secret information, and often featured unique markings to help differentiate them. After [[Grand Moff]] [[Wilhuff Tarkin]] ordered the destruction of [[Lothal]]'s [[Imperial Communications Center]], the Empire began using R4 courier droids as a means to physically transport data to and from the [[Planet|planet]]'s surface.
+The **R4 courier droid**, also known as the **Imperial courier droid** or **Imperial communication droid**, were modified R4 [[Astromech droid|astromech droids]] used by the [[Galactic Empire]] designed to be [[Courier droid|couriers]], carrying information from one place to another, avoiding the use of networks. Courier droids wore the badge of the [[Imperial Press Corps]], which allowed them access to top-secret information, and often featured unique markings to help differentiate them. After [[Grand Moff]] [[Wilhuff Tarkin]] ordered the destruction of [[Lothal]]'s [[Imperial Communications Center]], the Empire began using R4 courier droids as a means to physically transport data to and from the [[Planet|planet]]'s surface.
 
 ## Description
 

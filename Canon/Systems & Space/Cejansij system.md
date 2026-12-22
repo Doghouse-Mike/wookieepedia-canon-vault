@@ -1,8 +1,8 @@
 ---
 title: "Cejansij system"
 source: "https://starwars.fandom.com/wiki/Cejansij_system"
-revision: 15686050
-archived: 2026-12-02
+revision: 15906169
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Halla sector locations"
@@ -36,7 +36,7 @@ The **Cejansij system** was a [[Star system|star system]] that was part of the [
 
 ## Behind the scenes
 
-In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Cejansij system was mentioned in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published alongside the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), [2025](<https://starwars.fandom.com/wiki/2025>). Both were written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-4] The [system](<https://starwars.fandom.com/wiki/Cejansij_system/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it first appeared unnamed in [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>)'s [1997](<https://starwars.fandom.com/wiki/1997>) novel *[Specter of the Past](<https://starwars.fandom.com/wiki/Specter_of_the_Past>)*, the first book in the *[Star Wars: The Hand of Thrawn Duology](<https://starwars.fandom.com/wiki/Star_Wars:_The_Hand_of_Thrawn_Duology>)*.[^Specter-5]
+In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the Cejansij system was mentioned in "[Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>)," an appendix published alongside the [*Star Wars* Galaxy Map](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Map>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)[^Appendix-1] on [June 24](<https://starwars.fandom.com/wiki/June_24>), [2025](<https://starwars.fandom.com/wiki/2025>). Both were written by [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>).[^Substack-4] The [system](<https://starwars.fandom.com/wiki/Cejansij_system/Legends>) originated in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, where it first appeared in [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>)'s [1997](<https://starwars.fandom.com/wiki/1997>) novel *[Specter of the Past](<https://starwars.fandom.com/wiki/Specter_of_the_Past>)*, the first book in the *[Star Wars: The Hand of Thrawn Duology](<https://starwars.fandom.com/wiki/Star_Wars:_The_Hand_of_Thrawn_Duology>)*.[^Specter-5]
 
 ## Sources
 

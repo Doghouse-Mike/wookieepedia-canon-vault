@@ -27,7 +27,7 @@ tags:
 > | Goods | [[Clothing]][^Galaxy-s-Edge-2] |
 > | Services | Fabric repairs[^Traveler-s-Guide-1] |
 
-**Black Spire Outfitters**,[^Galaxy-s-Edge-2] also known as **Arta's shop**,[^Galaxy-s-Edge-Black-Spire-3] was a [[Clothing|clothing]] store that could be found among the many shops in the [[Black Spire Outpost Market|market]] of [[Black Spire Outpost]] on [[Batuu]] that was in operation by at least [[34 ABY]].[^Galaxy-s-Edge-2] It was owned by [[Arta Kleidun]] and employed the sewing droid [[GX-8]] and her clothiers to keep up with the demand from her long clientele list. The overall style Arta and team weaved hearkened back to the [[Old Republic-era]] with flowing, hooded robes a top selling item, and her wares decorated the walls.[^Traveler-s-Guide-1]
+**Black Spire Outfitters**,[^Galaxy-s-Edge-2] also known as **Arta's shop**,[^Galaxy-s-Edge-Black-Spire-3] was a [[Clothing|clothing]] store that could be found among the many shops in the [[Black Spire Outpost Market|market]] of [[Black Spire Outpost]] on [[Batuu]] that was in operation by at least [[34 ABY]].[^Galaxy-s-Edge-2] It was owned by [[Arta Kleidun]] and employed the sewing droid [[GX-8]] and her clothiers to keep up with the demand from her long clientele list. The overall style Arta and team weaved hearkened back to the Old Republic-era with flowing, hooded robes a top selling item, and her wares decorated the walls.[^Traveler-s-Guide-1]
 
 ## History
 

@@ -1,8 +1,8 @@
 ---
 title: "Kalifa"
 source: "https://starwars.fandom.com/wiki/Kalifa"
-revision: 15510699
-archived: 2026-12-02
+revision: 15904615
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Corellians"
@@ -56,11 +56,18 @@ tags:
 > ―Kalifa and Ahsoka as the former is fatally shot
 >
 
+![Kalifa was captured by Trandoshan hunters while still an Initiate.|300](https://static.wikia.nocookie.net/starwars/images/6/6c/CornerthePrey-TotR.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Kalifa was captured by Trandoshan hunters while still an Initiate.
+
+Kalifa was captured by Trandoshan hunters while still an Initiate.
+
 Entering into the [academy](<https://starwars.fandom.com/wiki/Jedi_academy>), Kalifa became part of a [[Clan (Jedi)|clan]] of several other [[Jedi Initiate|Jedi Initiates]] as she attended classes and studied the arts of the [[Jedi]]. Approaching the end of her [[Jedi training (2)|training]] at the academy at the start of the [[Clone Wars]], Kalifa was away from [[Coruscant]] when she was abducted by [[Trandoshan]] [[Hunter|hunters]] and transported to the [[Moon|moon]] of [[Wasskah]] along with fellow Initiates [[O-Mer]] and [[Jinx]].[^Padawan-Lost-3]
 
 Released into the wilds of [[Island Four]], the three Initiates evaded their captors, who constantly [[Battle on Wasskah|hunted them]] for sport. [[Sleep|Sleeping]] in caves and tree hollows by night, the group was constantly on the move to avoid being tracked. Over the course of their imprisonment, they encountered at least one captured [[Padawan]] who eventually got themselves [[Death|killed]] by the Trandoshans trying to confront them. Kalifa and her fellow [[Jedi]] were forced to forsake the Jedi role of protectors. If they tried to help the other prisoners, they would all certainly be killed. It wasn't until the Padawan [[Ahsoka Tano]] was captured and brought to the moon that the Initiates began to remember their training and take the offensive.[^Padawan-Lost-3] In the process, Kalifa's sense of hope was restored.[^Join-the-Battle-4]
 
-![Kalifa shot through the heart|220](https://static.wikia.nocookie.net/starwars/images/5/54/KalifaShot-PL.jpg/revision/latest/scale-to-width-down/800)
+![Kalifa shot through the heart|300](https://static.wikia.nocookie.net/starwars/images/5/54/KalifaShot-PL.jpg/revision/latest/scale-to-width-down/800)
 
 Kalifa shot through the heart
 
@@ -87,8 +94,7 @@ Kalifa appeared in the *[Star Wars: The Clone Wars](<https://starwars.fandom.com
 
 - [*The Clone Wars* Episode Guide: Padawan Lost](https://web.archive.org/web/20110902013605/https://www.starwars.com/theclonewars/guide/episode321.html) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original site](https://www.starwars.com/theclonewars/guide/episode321.html) is defunct)
 - [*Star Wars: The Clone Wars* The Complete Season Three](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_The_Complete_Season_Three>)
-
-   [Kalifa](https://web.archive.org/web/20131213012824/http://starwars.com/explore/encyclopedia/characters/kalifa) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/kalifa) is defunct)
+- [Kalifa](https://web.archive.org/web/20131213012824/http://starwars.com/explore/encyclopedia/characters/kalifa) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/kalifa) is defunct)
 - *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)*
 - [10 Essential Ahsoka Tano Episodes](https://www.starwars.com/news/essential-ahsoka-tano-episodes) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230815151056/https://www.starwars.com/news/essential-ahsoka-tano-episodes))
 - [Kalifa](https://www.starwars.com/databank/kalifa) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200325193312/https://www.starwars.com/databank/kalifa))

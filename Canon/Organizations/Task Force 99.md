@@ -6,8 +6,8 @@ aliases:
   - "Scar Squad"
   - "Special Commando Advanced Recon"
 source: "https://starwars.fandom.com/wiki/Task_Force_99"
-revision: 15882590
-archived: 2026-12-03
+revision: 15889795
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Imperial Army squads"
@@ -99,7 +99,12 @@ Three weeks after the battle on the frozen moon, Task Force 99 had arrived on Ho
 
 ## Behind the scenes
 
-Task Force 99 was named after [[Clone Force 99]], also known as the Bad Batch. Both squads were comprised of members, of which each had a specialization, making them distinct to others in their particular corps.[^Beyond-the-Armor-10]
+> "*The main thing I wanted to do was give more of a face to some of the stormtroopers. We've seen lots of them in the series, but they've all been pretty interchangeable, faceless bad guys. We haven't gotten to know them. That was one of my favorite parts of* The Force Awakens*, getting to see and getting to know a real character who was a stormtrooper and somebody who, of course, has a conscience and changed his ways and joined up with the good guys. This is the opposite of that. It's us peering inside the heads of somebody who is very gung-ho for the Empire and then the question, of course, is 'Why? Why would you sign up to fight for the Empire?' That's something we'll answer over the course of the story. We wanted to put a face on those enemies and also create a formidable group of bad guys because they're up against our heroes.*"
+>
+> ―Jason Aaron
+>
+
+Task Force 99 was created by writer [Jason Aaron](<https://starwars.fandom.com/wiki/Jason_Aaron>) for the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) series *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars_(2015)>)*.[^SW21Preview-10] They first appeared in the series' [nineteenth issue](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_19>) in [2016](<https://starwars.fandom.com/wiki/2016>), which was penciled by [Leinil Francis Yu](<https://starwars.fandom.com/wiki/Leinil_Francis_Yu>),[^Star-Wars-19-1] and later featured more prominently in the [twenty-first issue](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_21>), penciled by [Jorge Molina](<https://starwars.fandom.com/wiki/Jorge_Molina>).[^Star-Wars-21-2] Aaron created the group because he wanted to spotlight individual stormtroopers and explore their personal beliefs and ideals for serving in the Galactic Empire. Aaron wanted the stormtroopers of the squad to be unique from each other,[^SW21Preview-10] something which the [Lucasfilm Story Group](<https://starwars.fandom.com/wiki/Lucasfilm_Story_Group>) usually objected to as the stormtroopers are supposed to be uniform and identical, as had been developed by *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* creator [George Lucas](<https://starwars.fandom.com/wiki/George_Lucas>). However, the Story Group gave Aaron an exception because of the specific story he wanted to tell and furthermore pointed him to the members of Clone Force 99, the "Bad Batch",[^SLCCC2016-11] who likewise were a squad of uniquely specialized troopers distinct to others in their particular corps.[^Beyond-the-Armor-12] The Bad Batch had been created for an arc for the animated series *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* before it's cancellation, which was later released as story reels in [2015](<https://starwars.fandom.com/wiki/2015>)[^SWCE2015-13] and as finished episodes as part of the series' [seventh season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Seven>) revival in [2020](<https://starwars.fandom.com/wiki/2020>).[^TBBep-14] Aaron had been initially unaware of the episodes,[^SLCCC2016-11] but used them for inspiration.[^SW21Preview-10] The Story Group also suggested to Aaron that his unit would share the designation as a way to suggest that some of the members had maybe gone on to teach stormtroopers for the Empire.[^SLCCC2016-11] The later released animated series *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* would establish that the members of Clone Force 99 deserted after the [[Proclamation of the New Order|proclamation of the Empire]], apart from [[Crosshair]], who stayed behind and taught a new team of [[Elite Squad Trooper|Elite Squad Troopers]], before he came into conflict with his superiors and later joined his old brothers.[^TBB-15] Aaron and Molina together sketched out the characters of Task Force 99 and their different functions, before Molina alone created the concept art of their designs and the squad's unifying theme. Aaron later described working with Molina and commended how he was able to convey their personalities while working around the standard stormtrooper outfit.[^SW21Preview-10]
 
 ## Appearances
 
@@ -153,7 +158,12 @@ Task Force 99 was named after [[Clone Force 99]], also known as the Bad Batch. B
 [^SW-60-7]: [*Star Wars* (2015) 60](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_60>)
 [^SW-61-8]: [*Star Wars* (2015) 61](<https://starwars.fandom.com/wiki/Star_Wars_(2015)_61>)
 [^FTLOTE-9]: "[For the Love of the Empire](<https://starwars.fandom.com/wiki/For_the_Love_of_the_Empire>)" — [*A New Legacy* 1](<https://starwars.fandom.com/wiki/A_New_Legacy_1>)
-[^Beyond-the-Armor-10]: *[Star Wars: Stormtroopers: Beyond the Armor](<https://starwars.fandom.com/wiki/Star_Wars:_Stormtroopers:_Beyond_the_Armor>)*
+[^SW21Preview-10]: [Elite Stormtroopers Are Coming in *Star Wars* #21 - Exclusive!](https://www.starwars.com/news/elite-stormtroopers-are-coming-in-star-wars-21-exclusive) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200306034256/https://www.starwars.com/news/elite-stormtroopers-are-coming-in-star-wars-21-exclusive))
+[^SLCCC2016-11]: [How The Clone Wars Changed Star Wars Panel SLC Comic Con](https://www.youtube.com/watch?v=daL-SF4eX1E) on the [MyFireVideos](https://www.youtube.com/{{{channel}}}) [YouTube channel](https://www.youtube.com/{{{channel}}}) ([September 3](<https://starwars.fandom.com/wiki/September_3>), [2016](<https://starwars.fandom.com/wiki/2016>)) (backup link not available) (c. 25:10 and 31:00)
+[^Beyond-the-Armor-12]: *[Star Wars: Stormtroopers: Beyond the Armor](<https://starwars.fandom.com/wiki/Star_Wars:_Stormtroopers:_Beyond_the_Armor>)*
+[^SWCE2015-13]: [Bad Batch Star Wars: The Clone Wars Panel | Star Wars Celebration Anaheim](https://www.youtube.com/watch?v=HrulKkPjFms) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20200618060116/https://www.youtube.com/watch?v=HrulKkPjFms)) ([Posted on StarWars.com](https://web.archive.org/web/20180329113216/https://www.starwars.com/video/bad-batch-star-wars-the-clone-wars-panel-star-wars-celebration-anaheim))
+[^TBBep-14]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[The Bad Batch](<https://starwars.fandom.com/wiki/The_Bad_Batch_(episode)>)"
+[^TBB-15]: *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)*
 
 In other languages
 
@@ -164,4 +174,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/99_Oddzia%C5%82_Specjalny)
 
 - Related categories:
-- Task Force 99 members
+- [Task Force 99 members](<https://starwars.fandom.com/wiki/Category:Task_Force_99_members>)

@@ -36,7 +36,7 @@ tags:
 
 ## Behind the scenes
 
-A card released on the *[Star Wars: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>)* app incorrectly identified J7R-T as an [[R4 astromech droid]].[^Card-Trader-3]
+A card released on the *[Star Wars: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>)* app incorrectly identified J7R-T as an R4 astromech droid.[^Card-Trader-3]
 
 ## Appearances
 

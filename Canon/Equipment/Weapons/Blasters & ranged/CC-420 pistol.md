@@ -3,8 +3,8 @@ title: "CC-420 pistol"
 aliases:
   - "Pyke blaster pistol"
 source: "https://starwars.fandom.com/wiki/CC-420_pistol"
-revision: 15547553
-archived: 2026-12-02
+revision: 15889742
+archived: 2026-12-21
 categories:
   - "Category - Blaster pistols"
   - "Category - Canon articles"
@@ -65,10 +65,8 @@ The **CC-420 pistol**,[^Join-the-Battle-3] also known as the **P13 Long Blaster*
 - ["Eminence" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/eminence-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191010232323/https://www.starwars.com/series/clone-wars/eminence-episode-guide)) (First identified as Pyke blaster pistol)
 - ["Shades of Reason" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200212191212/https://www.starwars.com/series/clone-wars/shades-of-reason-episode-guide)) (Picture only)
 - ["The Lost One" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191010232327/https://www.starwars.com/series/clone-wars/the-lost-one-episode-guide)) (Picture only)
-
-   [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
-
-   [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
+- [Lom](https://web.archive.org/web/20131025091007/http://starwars.com/explore/encyclopedia/characters/lom) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/lom) is defunct) (Picture only)
+- [The Pykes](https://web.archive.org/web/20140528170457/http://starwars.com/explore/encyclopedia/groups/pykes) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/pykes) is defunct) (Picture only)
 - [*Star Wars Helmet Collection*: Resistance Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_46>) Databank A-Z: *Providence*-class–Raxus (Picture only)
 - *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)* (First identified as CC-420 pistol)
 - [Scene to Stats: Pyke Syndicate Foot Soldiers](https://www.atomicmassgames.com/transmission/scene-to-stats-pyke-syndicate-foot-soldiers) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20230907150915/https://www.atomicmassgames.com/transmission/scene-to-stats-pyke-syndicate-foot-soldiers)) (First identified as P13 Long Blaster)
@@ -96,3 +94,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Pistolet_blaster_Pyke)
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%9E%E1%83%98%E1%83%A1%E1%83%A2%E1%83%9D%E1%83%9A%E1%83%94%E1%83%A2%E1%83%98_CC-420)
 - [日本語](https://starwars.fandom.com/ja/wiki/CC-420%E3%83%94%E3%82%B9%E3%83%88%E3%83%AB)
+- [polski](https://www.ossus.pl/biblioteka/Pistolet_blasterowy_CC-420)

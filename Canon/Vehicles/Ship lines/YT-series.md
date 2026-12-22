@@ -3,8 +3,8 @@ title: "YT-series"
 aliases:
   - "YT series"
 source: "https://starwars.fandom.com/wiki/YT-series"
-revision: 15725410
-archived: 2026-12-03
+revision: 15904368
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Corellian Engineering Corporation products"
@@ -82,5 +82,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/YT-serisi)
 
 - Related categories:
-- YT-series freighter classes
-- YT-series freighters
+- [YT-series freighter classes](<https://starwars.fandom.com/wiki/Category:YT-series_freighter_classes>)
+- [YT-series freighters](<https://starwars.fandom.com/wiki/Category:YT-series_freighters>)

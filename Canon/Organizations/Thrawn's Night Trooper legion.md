@@ -1,8 +1,8 @@
 ---
 title: "Thrawn's Night Trooper legion"
 source: "https://starwars.fandom.com/wiki/Thrawn's_Night_Trooper_legion"
-revision: 15820700
-archived: 2026-12-03
+revision: 15893200
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Legions"
@@ -70,12 +70,14 @@ However due to the arrival of [[Ahsoka Tano]], the squads suffered heavy casualt
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Six: Far, Far Away](<https://starwars.fandom.com/wiki/Part_Six:_Far,_Far_Away>)" (First appearance)
+- [*Ahsoka* 6](<https://starwars.fandom.com/wiki/Ahsoka_6>)
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Seven: Dreams and Madness](<https://starwars.fandom.com/wiki/Part_Seven:_Dreams_and_Madness>)"
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)"
+- *[Star Wars: Ahsoka — Escape from Thrawn](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka_—_Escape_from_Thrawn>)*
 - *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
 
 ### Non-canon appearances
@@ -98,6 +100,7 @@ However due to the arrival of [[Ahsoka Tano]], the squads suffered heavy casualt
 - [What Do We Know About Morgan Elsbeth?](https://www.starwars.com/news/morgan-elsbeth) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20240503132947/https://www.starwars.com/news/morgan-elsbeth))
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - [Databank Download: Enoch & Night Troopers](https://www.atomicmassgames.com/transmission/databank-download-enoch-night-troopers) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20260422175039/https://www.atomicmassgames.com/transmission/databank-download-enoch-night-troopers))
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Legacy of Skywalker](<https://starwars.fandom.com/wiki/Legacy_of_Skywalker>)* Card: [Thrawn's Legionnaire](https://swudb.com/card/SKY/044)  ([backup link](https://megalodon.jp/2026-1209-1203-56/https://swudb.com:443/card/SKY/044))
 
 ## Notes and references
 

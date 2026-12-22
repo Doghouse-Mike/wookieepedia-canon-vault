@@ -24,7 +24,7 @@ tags:
 > | | |
 > |---|---|
 > | Previous | [[Battle over an unidentified astronomical object]][^Secret-Weapons-1] |
-> | Next | [[Escape from Abafar]][^A-Sunny-Day-in-the-Void-2] |
+> | Next | Escape from Abafar[^A-Sunny-Day-in-the-Void-2] |
 > | Conflict | [[Clone Wars]][^Secret-Weapons-1] |
 > | Objective | Steal the [[Encryption module\|encryption module]][^Secret-Weapons-1] |
 > | Date | [[20 BBY]][^Timelines-3] |
@@ -81,7 +81,7 @@ As more battle droids rushed to C-Deck, D-Squad, along with the incapacitated M5
 
 D-Squad's shuttle encounters a comet storm near Abafar.
 
-Although D-Squad successfully stole the encryption module and fled the [[Confederacy of Independent Systems|Separatist]] [[Fleet|fleet]], en route back to Republic [[Realspace|space]] the team encountered a [[Comet|comet]] [[Comet storm|storm]] near the [[Planet|planet]] [[Abafar]]. The shuttle was crippled by the storm and D-Squad [[Escape from Abafar|crash-landed]] on the surface of the planet. Whilst trying to find a way to leave Abafar, D-Squad uncovered a [[Carida incident (2)|Separatist plot]] to destroy a [[Valor (space station)|Republic space station]].[^A-Sunny-Day-in-the-Void-2][^Missing-in-Action-5][^Point-of-No-Return-6]
+Although D-Squad successfully stole the encryption module and fled the [[Confederacy of Independent Systems|Separatist]] [[Fleet|fleet]], en route back to Republic [[Realspace|space]] the team encountered a [[Comet|comet]] [[Comet storm|storm]] near the [[Planet|planet]] [[Abafar]]. The shuttle was crippled by the storm and D-Squad crash-landed on the surface of the planet. Whilst trying to find a way to leave Abafar, D-Squad uncovered a [[Carida incident (2)|Separatist plot]] to destroy a [[Valor (space station)|Republic space station]].[^A-Sunny-Day-in-the-Void-2][^Missing-in-Action-5][^Point-of-No-Return-6]
 
 ## Appearances
 

@@ -3,8 +3,8 @@ title: "Ringo Vinda space station"
 aliases:
   - "Ring station"
 source: "https://starwars.fandom.com/wiki/Ringo_Vinda_space_station"
-revision: 15818347
-archived: 2026-12-03
+revision: 15897404
+archived: 2026-12-21
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems space stations"
@@ -79,6 +79,7 @@ The Ringo Vinda space station first appeared in "[The Unknown](<https://starwars
 - *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)* (Picture only)
 - ["Aftermath" Episode Guide | The Bad Batch](https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20210507132620/https://www.starwars.com/series/the-bad-batch/aftermath-episode-guide)) (Picture only)
 - "[Anakin Skywalker](<https://starwars.fandom.com/wiki/Anakin_Skywalker_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [Hot Toys Television Masterpiece Series](<https://starwars.fandom.com/wiki/Hot_Toys>) (Sixth Scale Figure: [#194: Clone Commander Doom](https://www.sideshow.com/collectibles/star-wars-clone-commander-doom-hot-toys-916208))  ([backup link](https://web.archive.org/web/20261215042049/https://www.sideshow.com/collectibles/star-wars-clone-commander-doom-hot-toys-916208))
 - [Ringo Vinda](https://www.starwars.com/databank/ringo-vinda) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910170911/https://www.starwars.com/databank/ringo-vinda))
 - [Tiplar](https://www.starwars.com/databank/tiplar) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910170915/https://www.starwars.com/databank/tiplar))
 

@@ -11,7 +11,7 @@ kind: "Substances"
 tags:
   - fandom/starwars
 ---
-**Ceramite** was a brittle substance that could be worked into statuary. A bust of the [[Hutt]]  [[Flarga the Flatulent]] was famously crafted from the material.[^Race-for-Jabba-s-Bounty-1]
+**Ceramite** was a brittle substance that could be worked into statuary. A bust of the [[Hutt]]  Flarga the Flatulent was famously crafted from the material.[^Race-for-Jabba-s-Bounty-1]
 
 ## Appearances
 
