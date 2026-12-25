@@ -1,8 +1,8 @@
 ---
 title: "Lightbringer"
 source: "https://starwars.fandom.com/wiki/Lightbringer"
-revision: 15769807
-archived: 2026-12-02
+revision: 15909027
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Pathfinder ships"
@@ -19,6 +19,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|starship] Lightbringer
+> ![Lightbringer-SWTHRA-Pathfinders3|250](https://static.wikia.nocookie.net/starwars/images/5/51/Lightbringer-SWTHRA-Pathfinders3.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Production information** | |
@@ -33,6 +35,7 @@ The ***Lightbringer*** was a [[Pathfinder ship]] used by a team of [[Republic Pa
 
 - [*The High Republic Adventures – Pathfinders* 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_1>) (First appearance)
 - [*The High Republic Adventures – Pathfinders* 2](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_2>)
+- [*The High Republic Adventures – Pathfinders* 3](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_3>)
 - [*The High Republic Adventures – Pathfinders* 4](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_4>)
 - [*The High Republic Adventures – Pathfinders* 6](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_6>)
 

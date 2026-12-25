@@ -1,8 +1,10 @@
 ---
-title: "Mark One Pistoeka sabotage droid"
-source: "https://starwars.fandom.com/wiki/Mark_One_Pistoeka_sabotage_droid"
-revision: 15906092
-archived: 2026-12-21
+title: "Mark One buzz droid"
+aliases:
+  - "Mark One Pistoeka sabotage droid"
+source: "https://starwars.fandom.com/wiki/Mark_One_buzz_droid"
+revision: 15908134
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Droid models of the Confederacy of Independent Systems"
@@ -32,7 +34,7 @@ kind: "Droids"
 tags:
   - fandom/starwars
 ---
-> [!infobox|droid] Mark One Pistoeka sabotage droid
+> [!infobox|droid] Mark One buzz droid
 > ![MarkOnePistoekaSabotageDroid-Thrawn2|250](https://static.wikia.nocookie.net/starwars/images/4/47/MarkOnePistoekaSabotageDroid-Thrawn2.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
@@ -58,13 +60,13 @@ tags:
 > ―Eli Vanto and Thrawn
 >
 
-The **Mark One Pistoeka sabotage droid** was one of the first generation models of the [[Droid|droids]] that were known as [[Pistoeka sabotage droid|buzz droids]].[^Thrawn-2] The buzz droid was originally developed by the [[Colicoid|Colicoids]] as a [[Maintenance droid|repair droids]] designed based off of the [[Pisto (2)|Pisto]] [[Insect|insect]] and manufactured by [[Colicoid Creation Nest]], which were then modified and then fielded by the [[Confederacy of Independent Systems]] during the [[Clone Wars]] to fulfill their need of a droid to disable enemy ships without destroying them.[^OSWM-124-1] They were fairly similar to the later versions to the point that many couldn't distinguish the different models from each other. The major difference between the Mark One and the later versions was that the Mark One's had a [[Doonium|doonium]] casing that protected the [[Droid brain|droid brain]],[^Thrawn-2] specifically its central processor. The use of doonium was believed to reflect the Colicoids' penchant for extravagance, as the [[Metal|metal]] was particularly expensive. Following an [[Fall of Atraken|attack]] that devastated the planet [[Atraken]], its doonium deposits became virtually inaccessible, causing prices for the metal to rise considerably across the [[Galactic Trade Network (2)|Galactic Trade Network]].[^OSWM-124-1]
+The **Mark One buzz droid**, also known by shorthand of "**Mark One**," was one of the first generation models of the [[Droid|droids]] in the [[Pistoeka sabotage droid]] line.[^Thrawn-2] The buzz droid was originally developed by the [[Colicoid|Colicoids]] as a [[Maintenance droid|repair droids]] designed based off of the [[Pisto (2)|Pisto]] [[Insect|insect]] and manufactured by [[Colicoid Creation Nest]], which were then modified and then fielded by the [[Confederacy of Independent Systems]] during the [[Clone Wars]] to fulfill their need of a droid to disable enemy ships without destroying them.[^OSWM-124-1] They were fairly similar to the later versions to the point that many couldn't distinguish the different models from each other. The major difference between the Mark One and the later versions was that the Mark One's had a [[Doonium|doonium]] casing that protected the [[Droid brain|droid brain]],[^Thrawn-2] specifically its central processor. The use of doonium was believed to reflect the Colicoids' penchant for extravagance, as the [[Metal|metal]] was particularly expensive. Following an [[Fall of Atraken|attack]] that devastated the planet [[Atraken]], its doonium deposits became virtually inaccessible, causing prices for the metal to rise considerably across the [[Galactic Trade Network (2)|Galactic Trade Network]].[^OSWM-124-1]
 
 The [[InterGalactic Banking Clan]]'s [[Strategic Consulting Division]] recommended replacing the expensive doonium casing with cheaper alternatives, a proposal supported by Separatist [[Neimoidian|Neimoidians]]. Despite its defensive benefits, doonium's high cost was deemed impractical, especially given the relatively short combat lifespan of buzz droids. Consequently, Colicoid Creation Nest introduced the Type II buzz droid, replacing the Mark One's doonium casing with cheaper metals, and was mass-produced which caused the Type II to become widespread.[^OSWM-124-1] This made the Mark One extremely valuable to both [[Collector|collectors]] and those looking for the valuable doonium inside.[^Thrawn-2] This model was mentioned by [[WAC-47]] in an entry on the buzz droid, which was collected in the survival compendium "[[Clankers from A to Z and where to find them]]."[^OSWM-124-1] [[Mitth'raw'nuruodo]] once purchased non-functional Mark Ones for 500 [[Galactic Credit Standard|credits]] which he later fixed and brought with him on the *[[Blood Crow]]* whilst serving in the [[Imperial Military]].[^Thrawn-2]
 
 ## Behind the scenes
 
-The The Mark One Pistoeka sabotage droid first appeared in the [2017](<https://starwars.fandom.com/wiki/2017>) novel [*Thrawn*](<https://starwars.fandom.com/wiki/Thrawn_(novel)>) by [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>),[^Thrawn-2] and was first pictured in the [second issue](<https://starwars.fandom.com/wiki/Thrawn_2>) of its [comic series](<https://starwars.fandom.com/wiki/Star_Wars:_Thrawn_(comic_series)>).[^Thrawn-2-4]
+The Mark One buzz droid first appeared in the [2017](<https://starwars.fandom.com/wiki/2017>) novel [*Thrawn*](<https://starwars.fandom.com/wiki/Thrawn_(novel)>) by [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>),[^Thrawn-2] and was first pictured in the [second issue](<https://starwars.fandom.com/wiki/Thrawn_2>) of its [comic series](<https://starwars.fandom.com/wiki/Star_Wars:_Thrawn_(comic_series)>).[^Thrawn-2-4]
 
 ## Appearances
 

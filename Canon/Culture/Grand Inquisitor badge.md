@@ -1,8 +1,8 @@
 ---
 title: "Grand Inquisitor badge"
 source: "https://starwars.fandom.com/wiki/Grand_Inquisitor_badge"
-revision: 15836415
-archived: 2026-12-02
+revision: 15908516
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Symbols"
@@ -40,12 +40,13 @@ The **Grand Inquisitor badge**,[^Dawn-1] or **Grand Inquisitor pin**,[^DV27-2] w
 - *[Star Wars: The Black Series](<https://starwars.fandom.com/wiki/Star_Wars:_The_Black_Series>)* (*Star Wars: Obi-Wan Kenobi* Figure: [#03: Reva (Third Sister)](https://hasbropulse.com/products/star-wars-the-black-series-reva-third-sister))  (content now obsolete; [backup link](https://web.archive.org/web/20220526170206/https://hasbropulse.com/products/star-wars-the-black-series-reva-third-sister))
 - [Databank Download: Grand Inquisitor, Fallen Jedi & Third Sister Preview](https://www.atomicmassgames.com/transmission/databank-download-grand-inquisitor-fallen-jedi-third-sister-preview) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20230907161928/https://www.atomicmassgames.com/transmission/databank-download-grand-inquisitor-fallen-jedi-third-sister-preview)) (Picture only)
 - *[Star Wars: Dawn of Rebellion: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_Rebellion:_The_Visual_Guide>)* (First identified as Grand Inquisitor badge)
-- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Spark of Rebellion](<https://starwars.fandom.com/wiki/Spark_of_Rebellion_(Star_Wars:_Unlimited)>)* Card: [Grand Inquisitor: Hunting the Jedi (Hyperspace)](https://starwarsunlimited.com/cards?cid=1882478690)  ([backup link](https://megalodon.jp/2026-0920-2309-46/https://starwarsunlimited.com:443/cards?cid=1882478690)) (Picture only)
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Spark of Rebellion](<https://starwars.fandom.com/wiki/Spark_of_Rebellion_(Star_Wars:_Unlimited)>)* Card: [Grand Inquisitor: Hunting the Jedi (Hyperspace)](https://starwarsunlimited.com/cards?cid=1882478690)  (content now obsolete; [backup link](https://megalodon.jp/2026-0920-2309-46/https://starwarsunlimited.com:443/cards?cid=1882478690)) (Picture only)
 - [*Star Wars Starships & Vehicles*: The *Scythe*](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles_72>) [Pilots and Crew Members: The Inquisitors](<https://starwars.fandom.com/wiki/Pilots_and_Crew_Members>) (Picture only)
 - *[Weird But True! Star Wars](<https://starwars.fandom.com/wiki/Weird_But_True!_Star_Wars>)* (Picture only)
 - [*Star Wars: Darth Vader* 27](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_27_(magazine)>) [The Dark Side: Grand Inquisitor](<https://starwars.fandom.com/wiki/The_Dark_Side_(department)>) (First identified as Grand Inquisitor pin)
 - [Behind Unlimited: Designing Legends of the Force](https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force) on [*Star Wars*: Unlimited's](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20250717154946/https://www.starwarsunlimited.com/articles/behind-unlimited-designing-legends-of-the-force)) (Picture only)
 - [Behind Unlimited: On Character Selection](https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection) on [*Star Wars*: Unlimited's](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) [official website](https://www.starwarsunlimited.com) ([backup link](https://web.archive.org/web/20251204185600/https://www.starwarsunlimited.com/articles/behind-unlimited-on-character-selection)) (Picture only)
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Icons 2027 Edition](<https://starwars.fandom.com/wiki/Icons_2027_Edition>)* Card: [Third Sister: Reckless (Hpyerspace)](https://starwarsunlimited.com/card/6b070f0ae43167f267a31026?printing=6b08306d6685a37424506018)  (**[backup link](https://ghostarchive.org/archive/bcKwk)**) (Picture only)
 
 ## Notes and references
 

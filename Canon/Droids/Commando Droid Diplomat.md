@@ -1,8 +1,8 @@
 ---
 title: "Commando Droid Diplomat"
 source: "https://starwars.fandom.com/wiki/Commando_Droid_Diplomat"
-revision: 15706324
-archived: 2026-12-02
+revision: 15909300
+archived: 2026-12-25
 categories:
   - "Category - B-series battle droid models"
   - "Category - Canon articles"
@@ -56,6 +56,10 @@ droids escorted [[Ramsis Dendup]], the former [[King|king]] of Onderon to Unifar
 
 In [[19 BBY]],[^DDDate-8] several[^Dark-Disciple-9] Commando Droid Diplomats[^Legacyvideo-10] guarded [[General]] [[Grievous]] and Dooku during Dooku's acceptance speech for the [[Raxian Humanitarian Award]] on a balcony on [[Raxus Secundus]].[^Dark-Disciple-9]
 
+## Behind the scenes
+
+Commando Droid Diplomats first appeared in "[A Friend in Need](<https://starwars.fandom.com/wiki/A_Friend_in_Need>),"[^Friend-in-Need-1] the fourteenth episode of [fourth season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Four>) of the animated television series *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)*,[^EpGuide-11] which premiered on [January 13](<https://starwars.fandom.com/wiki/January_13>), [2012](<https://starwars.fandom.com/wiki/2012>).[^Insider-130-Launch-Pad-12] The droids were later identified as "Commando Droid Diplomats" in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*.[^GoH-4]
+
 ## Appearances
 
 ![Commando Droid Diplomats fighting Senate Guards.|240](https://static.wikia.nocookie.net/starwars/images/b/bb/Commando_Droid_Diplomats_TCW_full.png/revision/latest/scale-to-width-down/800)
@@ -94,3 +98,5 @@ Commando Droid Diplomats fighting Senate Guards.
 [^DDDate-8]: *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)* dates the events of *[Dark Disciple](<https://starwars.fandom.com/wiki/Dark_Disciple>)* to nineteen [[Standard year|years]] before the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), which corresponds to [[19 BBY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.
 [^Dark-Disciple-9]: *[Dark Disciple](<https://starwars.fandom.com/wiki/Dark_Disciple>)*
 [^Legacyvideo-10]: [Star Wars: The Clone Wars Legacy](https://www.youtube.com/watch?v=vnH1JKr4o_8) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20201218083309/https://www.youtube.com/watch?v=vnH1JKr4o_8)) ([Posted on StarWars.com](https://web.archive.org/web/20200109165723/https://www.starwars.com/video/the-clone-wars-legacy))
+[^EpGuide-11]: ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
+[^Insider-130-Launch-Pad-12]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Launchpad](<https://starwars.fandom.com/wiki/Launchpad>)" — [*Star Wars Insider* 130](<https://starwars.fandom.com/wiki/Star_Wars_Insider_130>)

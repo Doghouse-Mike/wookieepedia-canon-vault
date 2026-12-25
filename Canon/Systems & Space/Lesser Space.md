@@ -3,8 +3,8 @@ title: "Lesser Space"
 aliases:
   - "Known space"
 source: "https://starwars.fandom.com/wiki/Lesser_Space"
-revision: 15718946
-archived: 2026-12-02
+revision: 15907072
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Colonies regions"
@@ -22,7 +22,7 @@ tags:
 
 ## Appearances
 
-- *[Thrawn Ascendancy: Chaos Rising](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising_(audiobook)>)) (First appearance, simultaneous with Lesser Space)
+- *[Thrawn Ascendancy: Chaos Rising](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising_(audiobook)>)) (First identified as Lesser Space)
 - *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good_(audiobook)>))
 - *[Thrawn Ascendancy: Lesser Evil](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Lesser_Evil>)* (and [audiobook](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Lesser_Evil_(audiobook)>))
 - [*Aftermath*](<https://starwars.fandom.com/wiki/Aftermath_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath_(audiobook)>)) (First appearance)

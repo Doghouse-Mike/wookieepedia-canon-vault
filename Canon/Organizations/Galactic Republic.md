@@ -11,8 +11,8 @@ aliases:
   - "The Galactic Republic"
   - "The Republic"
 source: "https://starwars.fandom.com/wiki/Galactic_Republic"
-revision: 15897559
-archived: 2026-12-21
+revision: 15906897
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Galactic governments"
@@ -1070,7 +1070,7 @@ The Galactic Republic was first mentioned in the new *[Star Wars](<https://starw
 [^Episode-II-9]: [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>)
 [^Episode-I-10]: [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>)
 [^Blade-Squadron-11]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Blade Squadron](<https://starwars.fandom.com/wiki/Blade_Squadron_(short_story)>)" — [*Star Wars Insider* 149](<https://starwars.fandom.com/wiki/Star_Wars_Insider_149>)–[150](<https://starwars.fandom.com/wiki/Star_Wars_Insider_150>)
-[^Altdate-and-Restoration-date-12]: *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)* places the founding of the Old Republic to around 25,000 [[Standard year|years]] before the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), and restore of the Old Republic to 1032 years before the film, which corresponds to [[25,000 BBY]] and [[1032 BBY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*. Therefore, they must have been founded around 25,000 [['ABY-BBY' dating system|BBY]] and restored in 1032 BBY.
+[^Altdate-and-Restoration-date-12]: *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)* places the founding of the Old Republic to around 25,000 [[Standard year|years]] before the events of [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>), and restore of the Old Republic to 1032 years before the film, which corresponds to [[25,000 BBY]] and [[1032 BBY]] per *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*, respectively. Therefore, the Old Republic must have been founded around 25,000 [['ABY-BBY' dating system|BBY]] and restored in 1032 BBY.
 [^Timelines-13]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^Galactic-Atlas-14]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
 [^SWP-15]: *[Star Wars Propaganda: A History of Persuasive Art in the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Propaganda:_A_History_of_Persuasive_Art_in_the_Galaxy>)*

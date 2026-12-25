@@ -1,8 +1,8 @@
 ---
 title: "Gandolo system"
 source: "https://starwars.fandom.com/wiki/Gandolo_system"
-revision: 15690073
-archived: 2026-12-02
+revision: 15907986
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Lahara sector locations"
@@ -55,3 +55,7 @@ The [system](<https://starwars.fandom.com/wiki/Gandolo_system/Legends>) was firs
 [^Unlicensed-7]: Email from [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>) on [July 9](<https://starwars.fandom.com/wiki/July_9>), [2012](<https://starwars.fandom.com/wiki/2012>) — Used with permission. [Lucasfilm](<https://starwars.fandom.com/wiki/Lucasfilm>) treats material from the various [unlicensed roleplaying game magazines](<https://starwars.fandom.com/wiki/List_of_unlicensed_sources>) as [non-canonical](<https://starwars.fandom.com/wiki/Canon>) with respect to the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, with the only exceptions being the existence of those [worlds](<https://starwars.fandom.com/wiki/Planet/Legends>) and [star systems](<https://starwars.fandom.com/wiki/Star_system/Legends>) that are referenced in *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)* and its [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) [Online Companion](<https://starwars.fandom.com/wiki/Star_Wars:_The_Essential_Atlas_Online_Companion>), and any other details that were referenced in, and thus canonized by, an official source.
 [^Rebellion-8]: [*Star Wars: Rebellion*](<https://starwars.fandom.com/wiki/Star_Wars:_Rebellion_(video_game)>)
 [^TEA-9]: *[The Essential Atlas](<https://starwars.fandom.com/wiki/The_Essential_Atlas>)*
+
+In other languages
+
+- [français](https://starwars.fandom.com/fr/wiki/Syst%C3%A8me_Gandolo)

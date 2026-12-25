@@ -4,8 +4,8 @@ aliases:
   - "Crymorah"
   - "Crymorah syndicate"
 source: "https://starwars.fandom.com/wiki/Crymorah_Syndicate"
-revision: 15706734
-archived: 2026-12-02
+revision: 15908660
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Criminal syndicates and cartels"
@@ -60,7 +60,7 @@ After [[Attack on an unidentified pirate base|destroying]] a [[Unidentified pira
 
 Later, it was reported by [[Cynabar's InfoNet]] that the Crymorah and the [[Son-tuul Pride]] had become the latest casualties in [[Grand General]] [[Cassio Tagge]]'s undeclared war on the underworld,[^Rebel-Files-13] though by [[4 ABY]] it had become active in the galaxy again.[^Aftermath-14]
 
-==Behind the scenes==
+## Behind the scenes
 
 The Crymorah Syndicate was first mentioned in the novel [*Tarkin*](<https://starwars.fandom.com/wiki/Tarkin_(novel)>), which was written by [James Luceno](<https://starwars.fandom.com/wiki/James_Luceno>) and released in [2014](<https://starwars.fandom.com/wiki/2014>).[^Tarkin-1] The Crymorah later made their first appearance in the [2025](<https://starwars.fandom.com/wiki/2025>) novel *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)*.[^MOF-15]
 
@@ -130,4 +130,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Syndykat_Crymorah)
 
 - Related categories:
-- Crymorah Syndicate
+- [Crymorah Syndicate](<https://starwars.fandom.com/wiki/Category:Crymorah_Syndicate>)

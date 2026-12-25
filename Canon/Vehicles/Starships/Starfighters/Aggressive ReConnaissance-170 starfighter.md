@@ -6,8 +6,8 @@ aliases:
   - "ARC-170 starfighter"
   - "Arc-170 Starfighter"
 source: "https://starwars.fandom.com/wiki/Aggressive_ReConnaissance-170_starfighter"
-revision: 15896996
-archived: 2026-12-21
+revision: 15906954
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Heavy assault starfighter classes"
@@ -164,7 +164,7 @@ When the Clone Wars ended with the [[Proclamation of the New Order|Republic's tr
 
 Shara Bey piloting an ARC-170 starfighter for the Rebellion
 
-ARC-170s continued to see use in the Imperial Navy at least five years after the proclamation of the New Order as the newer [[TIE series|TIE fighter series]] came into production.[^Tarkin-12] Squadrons of ARC-170s were deployed from an older-generation [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] to assist [[Governor]] [[Wilhuff Tarkin]] and the *[[Executrix]]* during the [[Salient Campaign|Campaign at Salient]].[^Catalyst-30] Several later ambushed [[Kanan Jarrus]] when he tried to return to the [[Imperial Palace|Jedi Temple]] on Coruscant despite Master Kenobi's warning not to. It also served as a predecessor of the [[T-65B X-wing starfighter]].[^X-wing-Fighter-History-Gallery-31]
+ARC-170s were intended to be used until the newly developed [[TIE series|TIE fighter series]] was ready for deployment[^HC45-Helmets-DE-30] and continued to be used across the TIE's rollout.[^HC45-Helmets-31] Indeed, ARC-170s continued to see use in the Imperial Navy at least five years after the proclamation of the New Order.[^Tarkin-12] Squadrons of ARC-170s were deployed from an older-generation [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] to assist [[Governor]] [[Wilhuff Tarkin]] and the *[[Executrix]]* during the [[Salient Campaign|Campaign at Salient]].[^Catalyst-32] Several later ambushed [[Kanan Jarrus]] when he tried to return to the [[Imperial Palace|Jedi Temple]] on Coruscant despite Master Kenobi's warning not to. It also served as a predecessor of the [[T-65B X-wing starfighter]].[^X-wing-Fighter-History-Gallery-33]
 
 The [[Alliance to Restore the Republic]] also acquired a number of ARC-170s during the [[Galactic Civil War]], retrofitting them to Alliance standards. [[Shara Bey]], [[Thane Kyrell]], [[Braylen Stramm]], and [[Norra Wexley]] all flew the ARC-170 at some point in the war.[^ARC-170-Expansion-Pack-13] Shortly after the [[Battle of Hoth]], An ARC-170 was used by the [[Harlok Gang]].[^Star-Wars-2-14] [[Amidalans|Amidalan]] rebel cell also acquired several ARC-170s and used them against [[Darth]] Vader during the [[Battle on Polis Massa|battle on Polis Massa]].[^DV5-15] [[Jinata Security]] was known to use Clone Wars–era starfighters in its fleet as of [[34 ABY]]. The ARC-170, [[Alpha-3 Nimbus-class V-wing starfighter|V-Wing]], and [[N-1 starfighter]] were among its fleet of fighters.[^Battlefront-II-16]
 
@@ -179,7 +179,7 @@ Between [[32 ABY]] and [[34 ABY]], one ARC-170 was piloted by [[Jessika Pava]] o
 
 ARC-170 concept art dated to the 1st August 2002.
 
-The [HUD](https://en.wikipedia.org/wiki/Head-up_display) seen on Odd Ball's ARC-170 cockpit during the Battle of Coruscant has the same [[Targeting computer|targeting display]] as [[Luke Skywalker]]'s X-wing in [*A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>).[^Episode-III-9] An ARC-170 is seen on the cover of "[Music Rainbow](<https://starwars.fandom.com/wiki/Music_Rainbow>)," which was designed for *[Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor>)*[^Art-of-Survivor-32] but cut from the final product.[^Survivor-33] The design for the album's cover, however, would later be featured in *[The Art of Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Jedi:_Survivor>)*.[^Art-of-Survivor-32]
+The [HUD](https://en.wikipedia.org/wiki/Head-up_display) seen on Odd Ball's ARC-170 cockpit during the Battle of Coruscant has the same [[Targeting computer|targeting display]] as [[Luke Skywalker]]'s X-wing in [*A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>).[^Episode-III-9] An ARC-170 is seen on the cover of "[Music Rainbow](<https://starwars.fandom.com/wiki/Music_Rainbow>)," which was designed for *[Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor>)*[^Art-of-Survivor-34] but cut from the final product.[^Survivor-35] The design for the album's cover, however, would later be featured in *[The Art of Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Jedi:_Survivor>)*.[^Art-of-Survivor-34]
 
 ## Appearances
 
@@ -245,10 +245,12 @@ The [HUD](https://en.wikipedia.org/wiki/Head-up_display) seen on Odd Ball's ARC-
 [^ND-27]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Nomad Droids](<https://starwars.fandom.com/wiki/Nomad_Droids>)"
 [^Darkness-28]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Darkness on Umbara](<https://starwars.fandom.com/wiki/Darkness_on_Umbara>)"
 [^Dark-Disciple-29]: *[Dark Disciple](<https://starwars.fandom.com/wiki/Dark_Disciple>)*
-[^Catalyst-30]: *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)*
-[^X-wing-Fighter-History-Gallery-31]: [X-wing Fighter History Gallery](https://www.starwars.com/databank/x-wing-fighter-history-gallery) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190517202437/https://www.starwars.com/databank/x-wing-fighter-history-gallery))
-[^Art-of-Survivor-32]: *[The Art of Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Jedi:_Survivor>)*
-[^Survivor-33]: *[Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor>)* |
+[^HC45-Helmets-DE-30]: [*Star Wars Helmet Collection*: Odd Ball](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_45>) Helmets: Odd Ball ([German](https://en.wikipedia.org/wiki/German_language) version)
+[^HC45-Helmets-31]: [*Star Wars Helmet Collection*: Odd Ball](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_45>) Helmets: Odd Ball
+[^Catalyst-32]: *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)*
+[^X-wing-Fighter-History-Gallery-33]: [X-wing Fighter History Gallery](https://www.starwars.com/databank/x-wing-fighter-history-gallery) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190517202437/https://www.starwars.com/databank/x-wing-fighter-history-gallery))
+[^Art-of-Survivor-34]: *[The Art of Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Jedi:_Survivor>)*
+[^Survivor-35]: *[Star Wars Jedi: Survivor](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Survivor>)* |
 | --- |
 
 ## External links

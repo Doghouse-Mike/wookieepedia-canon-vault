@@ -1,8 +1,8 @@
 ---
 title: "Mission to Exegol"
 source: "https://starwars.fandom.com/wiki/Mission_to_Exegol"
-revision: 15816595
-archived: 2026-12-02
+revision: 15907068
+archived: 2026-12-25
 categories:
   - "Category - Battles in 3 ABY"
   - "Category - Battles of Exegol"
@@ -185,7 +185,7 @@ Though Rey died in the process, Solo [[Force healing|gave]] his [[Living Force|l
 [^GA-18]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*
 [^Episode-VI-19]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
 [^DV-50-20]: [*Darth Vader* (2020) 50](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_50>)
-[^Rebel-Alliance-DB-21]:  [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
+[^Rebel-Alliance-DB-21]: [Rebel Alliance](https://web.archive.org/web/20140105140007/http://starwars.com/explore/encyclopedia/groups/rebelalliance) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/rebelalliance) is defunct)
 [^Vader-DB-22]: [Darth Vader](https://www.starwars.com/databank/darth-vader) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210429062917/https://www.starwars.com/databank/darth-vader))
 [^Luke-DB-23]: [Luke Skywalker](https://www.starwars.com/databank/luke-skywalker) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220805131309/https://www.starwars.com/databank/luke-skywalker))
 [^Luke-Bio-Gallery-31-24]: [Luke Skywalker Biography Gallery](https://www.starwars.com/databank/luke-skywalker-biography-gallery) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200903154119/https://www.starwars.com/databank/luke-skywalker-biography-gallery)) (Caption of Image 31)

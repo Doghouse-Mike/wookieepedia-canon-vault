@@ -1,12 +1,17 @@
 ---
-title: "Com card"
-source: "https://starwars.fandom.com/wiki/Com_card"
-revision: 13817813
-archived: 2026-12-02
+title: "Saw Gerrera's comm card"
+aliases:
+  - "Saw Gerrera's Com card"
+source: "https://starwars.fandom.com/wiki/Saw_Gerrera's_comm_card"
+revision: 15907459
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Communications"
 type: "Communications device"
+owners:
+  - "[[Saw Gerrera]]"
+  - "[[Erso family]]"
 purpose:
   - "Emergency communication"
 continuity: "Canon"
@@ -14,15 +19,16 @@ kind: "Technology"
 tags:
   - fandom/starwars
 ---
-> [!infobox|device] Com card
+> [!infobox|device] Saw Gerrera's comm card
 > | | |
 > |---|---|
 > | **Production information** | |
 > | Type | Communications device[^Catalyst-1] |
+> | Owners | • [[Saw Gerrera]] (formerly)[^Catalyst-1]<br>• [[Erso family]][^Catalyst-1] |
 > | **Usage and history** | |
 > | Purpose | Emergency communication[^Catalyst-1] |
 
-A **Com card** was a small communications device. [[Saw Gerrera]] gave the [[Erso family]] a [[Saw Gerrera's Com card|Com card]] before they left to go into hiding on the [[Planet|planet]] [[Lah'mu]].[^Catalyst-1]
+**Saw Gerrera's Com card** was a [[Comm card]] given to the [[Erso family]] by [[Saw Gerrera]]. Gerrera instructed the Ersos to contact him using the card if they were found by the [[Galactic Empire]].[^Catalyst-1]
 
 ## Appearances
 

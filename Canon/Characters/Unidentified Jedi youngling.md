@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Jedi youngling"
 source: "https://starwars.fandom.com/wiki/Unidentified_Jedi_youngling"
-revision: 15821571
-archived: 2026-12-03
+revision: 15909157
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -95,7 +95,7 @@ Like other Jedi initiates, the youngling dressed in standard [[Jedi apparel]],[^
 > ―[Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>)
 >
 
-The youngling first appeared in the [2005](<https://starwars.fandom.com/wiki/2005>) film [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>), the final installment of the *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [prequel trilogy](<https://starwars.fandom.com/wiki/Prequel_trilogy>),[^ROTS-2] in a scene shot during pick-ups.[^Pablo-pick-up-11] Although unnamed in *Star Wars* [canon](<https://starwars.fandom.com/wiki/Canon>), he was identified as [Sors Bandeam](<https://starwars.fandom.com/wiki/Sors_Bandeam>) in the [Legends continuity](<https://starwars.fandom.com/wiki/Star_Wars_Legends>). He was portrayed in an uncredited performance by [Ross Beadman](<https://starwars.fandom.com/wiki/Ross_Beadman>), whose name served as the basis for the character's in-universe title.[^Ross-Story-12] The youngling scene has taken on a degree of infamy since release.[^Pablo-pick-up-11]
+The youngling first appeared in the [2005](<https://starwars.fandom.com/wiki/2005>) film [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>), the final installment of the *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [prequel trilogy](<https://starwars.fandom.com/wiki/Prequel_trilogy>),[^ROTS-2] in a scene shot during pick-ups.[^Pablo-pick-up-11] Although unnamed in *Star Wars* [canon](<https://starwars.fandom.com/wiki/Canon>), he was identified as [Sors Bandeam](<https://starwars.fandom.com/wiki/Sors_Bandeam>) in the [Legends continuity](<https://starwars.fandom.com/wiki/Star_Wars_Legends>). He was portrayed in an uncredited performance by [Ross Beadman](<https://starwars.fandom.com/wiki/Ross_Beadman>), whose name served as the basis for the character's in-universe title.[^Ross-Story-12]
 
 ## Appearances
 

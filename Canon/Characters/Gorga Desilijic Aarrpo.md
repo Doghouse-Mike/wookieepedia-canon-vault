@@ -4,8 +4,8 @@ aliases:
   - "Gorga"
   - "Gorga the Hutt"
 source: "https://starwars.fandom.com/wiki/Gorga_Desilijic_Aarrpo"
-revision: 15737783
-archived: 2026-12-02
+revision: 15909394
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Desilijic kajidic"
@@ -122,8 +122,7 @@ Gorga Desilijic Aarrpo first appeared in the new *[Star Wars](<https://starwars.
 - [*Star Wars: The Clone Wars* The Complete Season Three](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars_The_Complete_Season_Three>)
 - ["Evil Plans" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/evil-plans-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20110905152035/https://www.starwars.com/series/clone-wars/evil-plans-episode-guide))
 - ["Hunt for Ziro" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200115031118/https://www.starwars.com/series/clone-wars/hunt-for-ziro-episode-guide))
-
-   [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
+- [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
 - [*Star Wars Helmet Collection*: Boushh](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_36>) Highlights of the Saga: Attack on Jabba's Palace
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)* (First identified as Gorga Desilijic Aarrpo)
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
@@ -140,7 +139,7 @@ Gorga Desilijic Aarrpo first appeared in the new *[Star Wars](<https://starwars.
 
 ## Notes and references
 
-[^Gorga-the-Hutt-1]:  [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
+[^Gorga-the-Hutt-1]: [Gorga the Hutt](https://web.archive.org/web/20130901063542/http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gorga-the-hutt) is defunct)
 [^EP-2]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Evil Plans](<https://starwars.fandom.com/wiki/Evil_Plans>)"
 [^Zero-Company-3]: *[Star Wars Zero Company](<https://starwars.fandom.com/wiki/Star_Wars_Zero_Company>)*
 [^Databank-4]: [Gorga the Hutt](https://www.starwars.com/databank/gorga-the-hutt) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170112180622/https://www.starwars.com/databank/gorga-the-hutt))

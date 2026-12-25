@@ -1,20 +1,16 @@
 ---
 title: "Gar Jan Rue"
 source: "https://starwars.fandom.com/wiki/Gar_Jan_Rue"
-revision: 15906600
-archived: 2026-12-21
+revision: 15908470
+archived: 2026-12-25
 categories:
-  - "Category - Business owners and executives"
   - "Category - Canon articles"
-  - "Category - Individuals of unspecified gender"
-  - "Category - Individuals of unspecified species"
-  - "Category - Individuals with unspecified pronouns"
+  - "Category - In-universe articles"
 continuity: "Canon"
-kind: "Characters"
 tags:
   - fandom/starwars
 ---
-**Gar Jan Rue** was an individual who ran [[Gar Jan Rue's Traveling Menagerie]].[^Smugglers-Guide-1]
+**Gar Jan Rue** was an entity that ran [[Gar Jan Rue's Traveling Menagerie]].[^Smugglers-Guide-1]
 
 ## Behind the scenes
 

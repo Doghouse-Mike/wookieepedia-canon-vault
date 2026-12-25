@@ -1,8 +1,8 @@
 ---
 title: "Tenoo tree"
 source: "https://starwars.fandom.com/wiki/Tenoo_tree"
-revision: 15820481
-archived: 2026-12-03
+revision: 15909152
+archived: 2026-12-25
 categories:
   - "Category - Canon articles"
   - "Category - Plants of Tenoo"
@@ -28,11 +28,11 @@ tags:
 > ―[[Jedi Initiate]] [[Kai Brightstar]]
 >
 
-**Tenoo trees** were big [[Tree|trees]] growing on [[Tenoo]]. The tree could grow to many varying gigantic heights.[^Get-Well-Nubs-1] Due to its flat surface on top, the Tenoo tree could be used as a steady platform for a [[Starship|starship]] to land on.[^Yoda-s-Mission-2] One particular [[Unidentified giant Tenoo tree|giant Tenoo tree]] had its own ecosystem with many flora and fauna living on top of it.[^Get-Well-Nubs-1]
+**Tenoo trees** were big [[Tree|trees]] growing on [[Tenoo]]. The tree could grow to many varying gigantic heights.[^Get-Well-Nubs-1] Their roots were the most sturdy and durable parts of the tree, and where used by many Tenoo inhabitants to build their homes. [^Rails-3]Due to its flat surface on top, the Tenoo tree could be used as a steady platform for a [[Starship|starship]] to land on.[^Yoda-s-Mission-2] One particular [[Unidentified giant Tenoo tree|giant Tenoo tree]] had its own ecosystem with many flora and fauna living on top of it.[^Get-Well-Nubs-1]
 
 ## Behind the scenes
 
-Tenoo tree first appeared in a *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* short titled "[Meet the Young Jedi](<https://starwars.fandom.com/wiki/Meet_the_Young_Jedi>),"[^Meet-the-Young-Jedi-3] which released on [March 27](<https://starwars.fandom.com/wiki/March_27>), [2023](<https://starwars.fandom.com/wiki/2023>).[^Meet-Release-Date-4] However, the tree was first identified in the first part of the [third episode](<https://starwars.fandom.com/wiki/Get_Well_Nubs_/_The_Junk_Giant>) of the [first season](<https://starwars.fandom.com/wiki/Young_Jedi_Adventures_Season_One>), "[Get Well Nubs](<https://starwars.fandom.com/wiki/Get_Well_Nubs>),"[^Get-Well-Nubs-1] which released on [May 4](<https://starwars.fandom.com/wiki/May_4>), 2023.[^Get-Well-Nubs-Release-Date-5]
+Tenoo tree first appeared in a *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* short titled "[Meet the Young Jedi](<https://starwars.fandom.com/wiki/Meet_the_Young_Jedi>),"[^Meet-the-Young-Jedi-4] which released on [March 27](<https://starwars.fandom.com/wiki/March_27>), [2023](<https://starwars.fandom.com/wiki/2023>).[^Meet-Release-Date-5] However, the tree was first identified in the first part of the [third episode](<https://starwars.fandom.com/wiki/Get_Well_Nubs_/_The_Junk_Giant>) of the [first season](<https://starwars.fandom.com/wiki/Young_Jedi_Adventures_Season_One>), "[Get Well Nubs](<https://starwars.fandom.com/wiki/Get_Well_Nubs>),"[^Get-Well-Nubs-1] which released on [May 4](<https://starwars.fandom.com/wiki/May_4>), 2023.[^Get-Well-Nubs-Release-Date-6]
 
 ## Appearances
 
@@ -52,9 +52,10 @@ Tenoo tree first appeared in a *[Star Wars: Young Jedi Adventures](<https://star
 
 [^Get-Well-Nubs-1]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Get Well Nubs](<https://starwars.fandom.com/wiki/Get_Well_Nubs>)"
 [^Yoda-s-Mission-2]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Yoda's Mission](<https://starwars.fandom.com/wiki/Yoda's_Mission>)"
-[^Meet-the-Young-Jedi-3]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Meet the Young Jedi](<https://starwars.fandom.com/wiki/Meet_the_Young_Jedi>)"
-[^Meet-Release-Date-4]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)*: [Short 1: Meet the Young Jedi](https://www.youtube.com/watch?v=uCskXmWmNok) on the official Disney Junior [YouTube channel](https://www.youtube.com/@disneyjunior) ([backup link](https://web.archive.org/web/20230327153109/https://www.youtube.com/watch?v=uCskXmWmNok))
-[^Get-Well-Nubs-Release-Date-5]: [Everything New You Can Stream on Disney+ in May 2023](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20230425070310/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023))
+[^Rails-3]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Off the Rails](<https://starwars.fandom.com/wiki/Off_the_Rails_(disambiguation)>)"
+[^Meet-the-Young-Jedi-4]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Meet the Young Jedi](<https://starwars.fandom.com/wiki/Meet_the_Young_Jedi>)"
+[^Meet-Release-Date-5]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)*: [Short 1: Meet the Young Jedi](https://www.youtube.com/watch?v=uCskXmWmNok) on the official Disney Junior [YouTube channel](https://www.youtube.com/@disneyjunior) ([backup link](https://web.archive.org/web/20230327153109/https://www.youtube.com/watch?v=uCskXmWmNok))
+[^Get-Well-Nubs-Release-Date-6]: [Everything New You Can Stream on Disney+ in May 2023](https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023) on [D23.com](https://d23.com) ([backup link](https://web.archive.org/web/20230425070310/https://d23.com/everything-new-you-can-stream-on-disney-in-may-2023))
 
 In other languages
 
