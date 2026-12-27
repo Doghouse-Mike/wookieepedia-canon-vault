@@ -4,8 +4,8 @@ aliases:
   - "Advocate"
   - "Attorney"
 source: "https://starwars.fandom.com/wiki/Lawyer"
-revision: 15712910
-archived: 2026-12-02
+revision: 15910171
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Legal occupations"
@@ -50,6 +50,7 @@ A **lawyer**,[^Catalyst-2] also known as an **advocate**,[^Trick-3] or as an **a
 - [*Star Wars* (2020) 45](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_45>)
 - [*Star Wars* (2020) 46](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_46>)
 - [*Star Wars* (2020) 47](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_47>)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Mentioned only)
 
 ## Sources
 
@@ -78,4 +79,4 @@ A **lawyer**,[^Catalyst-2] also known as an **advocate**,[^Trick-3] or as an **a
 - [Lawyer](https://en.wikipedia.org/wiki/Lawyer) on [Wikipedia](https://en.wikipedia.org/wiki/Wikipedia)
 
 - Related categories:
-- Legal professionals
+- [Legal professionals](<https://starwars.fandom.com/wiki/Category:Legal_professionals>)

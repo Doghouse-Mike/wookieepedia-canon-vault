@@ -1,8 +1,8 @@
 ---
 title: "Nosaurian"
 source: "https://starwars.fandom.com/wiki/Nosaurian"
-revision: 15046259
-archived: 2026-12-02
+revision: 15910211
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Core Worlds sentient species"
@@ -56,6 +56,7 @@ Some Nosaurians possessed acute reflexes that allowed them to participate in dan
 - [*Star Wars*: Episode I *The Phantom Menace*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_I_The_Phantom_Menace>) (First appearance)
 - *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Faster](<https://starwars.fandom.com/wiki/Faster>)"
 - [*War of the Bounty Hunters Alpha* 1](<https://starwars.fandom.com/wiki/War_of_the_Bounty_Hunters_Alpha_1>) (Appears in hologram)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 - *[Pirate's Price](<https://starwars.fandom.com/wiki/Pirate's_Price>)* (and [audiobook](<https://starwars.fandom.com/wiki/Pirate's_Price_(audiobook)>))
 
 ## Sources
@@ -86,4 +87,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Nosaurianie)
 
 - Related categories:
-- Nosaurians
+- [Nosaurians](<https://starwars.fandom.com/wiki/Category:Nosaurians>)

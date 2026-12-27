@@ -1,8 +1,8 @@
 ---
 title: "Ravager"
 source: "https://starwars.fandom.com/wiki/Ravager"
-revision: 15883460
-archived: 2026-12-02
+revision: 15910179
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Executor-class Star Dreadnoughts"
@@ -156,6 +156,7 @@ The *Ravager* first appeared in the [2015](<https://starwars.fandom.com/wiki/201
    "[Blade Squadron: Jakku](<https://starwars.fandom.com/wiki/Blade_Squadron:_Jakku>)" — [*Star Wars Insider* 172](<https://starwars.fandom.com/wiki/Star_Wars_Insider_172>) (reprinted in *[Star Wars Insider: The Fiction Collection Volume 1](<https://starwars.fandom.com/wiki/Star_Wars_Insider:_The_Fiction_Collection_Volume_1>)*)
 - *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Wreckage only)
 - [*Star Wars* (2025) 1](<https://starwars.fandom.com/wiki/Star_Wars_(2025)_1>) (Wreckage only) (In flashback(s))
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Wreckage only)
 - *[Forces of Destiny: The Rey Chronicles](<https://starwars.fandom.com/wiki/Forces_of_Destiny:_The_Rey_Chronicles>)* (Indirect mention only)
 - [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>) (Wreckage only)
 - [*Star Wars: The Force Awakens* novelization](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_(novelization)>) (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_(audiobook)>)) (Wreckage only)
@@ -204,7 +205,7 @@ The *Ravager* first appeared in the [2015](<https://starwars.fandom.com/wiki/201
 [^Encyclopedia-of-Starfighters-1]: *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)* states that [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnoughts]] were manufactured at [[Kuat Drive Yards]], could travel at 100 [[Kilometer per hour|kilometers per hour]], had a class 1 [[Hyperdrive|hyperdrive]] and a [[Titanium|titanium]]-reinforced [[Hull|hull]], and carried over 1,000 [[Starship|ships]] and 1,000s of crew. As the *Ravager* is of this class, it must share these characteristics.
 [^Rebel-Files-2]: *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
 [^Ultimate-SW-3]: *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)* states that the [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] had [[Concussion missile|concussion missile]] tubes and thirteen [[Engine|engine]] thrusters, and that it carried [[TIE - ln space superiority starfighter|TIE fighters]], [[TIE - sa tactical bomber|TIE bombers]] and [[TIE - IN interceptor|TIE interceptors]] in its main [[Hangar|hangar]] bay. As the *Ravager* is of this class, it must share these characteristics.
-[^SWE-4]:  [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct) states that [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnoughts]] are armed with [[Ion cannon|ion cannons]]. As the *Ravager* is of this class, it too must have ion [[Cannon|cannons]].
+[^SWE-4]: [Super Star Destroyer](https://web.archive.org/web/20140503100548/http://starwars.com/explore/encyclopedia/technology/superstardestroyer) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/technology/superstardestroyer) is defunct) states that [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnoughts]] are armed with [[Ion cannon|ion cannons]]. As the *Ravager* is of this class, it too must have ion [[Cannon|cannons]].
 [^Life-Debt-5]: *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)*
 [^Empire-s-End-6]: *[Aftermath: Empire's End](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End>)*
 [^Timelines-7]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*

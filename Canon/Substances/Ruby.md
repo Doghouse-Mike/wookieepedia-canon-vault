@@ -1,8 +1,8 @@
 ---
 title: "Ruby"
 source: "https://starwars.fandom.com/wiki/Ruby"
-revision: 15057455
-archived: 2026-12-03
+revision: 15910890
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Gemstones"
@@ -37,6 +37,7 @@ The [[NP-unit]] was covered with many jewels, including rubies
 - [*Bounty Hunters* 6](<https://starwars.fandom.com/wiki/Bounty_Hunters_6>) (In flashback(s))
 - [*Bounty Hunters* 7](<https://starwars.fandom.com/wiki/Bounty_Hunters_7>)
 - [*Bounty Hunters* 8](<https://starwars.fandom.com/wiki/Bounty_Hunters_8>) (Mentioned only)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Mentioned only)
 - *[Pirate's Price](<https://starwars.fandom.com/wiki/Pirate's_Price>)* (and [audiobook](<https://starwars.fandom.com/wiki/Pirate's_Price_(audiobook)>)) (Mentioned only)
 
 ## Sources
@@ -51,4 +52,4 @@ The [[NP-unit]] was covered with many jewels, including rubies
 [^Pirate-s-Price-3]: *[Pirate's Price](<https://starwars.fandom.com/wiki/Pirate's_Price>)*
 
 - Related categories:
-- Rubies
+- [Rubies](<https://starwars.fandom.com/wiki/Category:Rubies>)

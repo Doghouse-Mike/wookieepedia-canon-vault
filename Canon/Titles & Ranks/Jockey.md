@@ -1,8 +1,8 @@
 ---
 title: "Jockey"
 source: "https://starwars.fandom.com/wiki/Jockey"
-revision: 15711918
-archived: 2026-12-02
+revision: 15910876
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Occupations"
@@ -27,6 +27,7 @@ The jockeys on [[Canto Bight]], who included [[Shuma Kalamo]], [[Pinrado Noza]],
 - [*Doctor Aphra* (2020) 8](<https://starwars.fandom.com/wiki/Doctor_Aphra_(2020)_8>)
 - *[Star Wars Outlaws](<https://starwars.fandom.com/wiki/Star_Wars_Outlaws>)*
 - "[Gone to the Winner's Circle](<https://starwars.fandom.com/wiki/Gone_to_the_Winner's_Circle>)" — *[From a Certain Point of View: Return of the Jedi](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_Return_of_the_Jedi>)* (and [audiobook](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_Return_of_the_Jedi_(audiobook)>)) (Mentioned only)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Mentioned only)
 - [*Age of Resistance - Rose Tico* 1](<https://starwars.fandom.com/wiki/Age_of_Resistance_-_Rose_Tico_1>) (Appears in hologram)
 - *[The Legends of Luke Skywalker](<https://starwars.fandom.com/wiki/The_Legends_of_Luke_Skywalker>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_Legends_of_Luke_Skywalker_(audiobook)>)) (First mentioned)
 - *[Eyes Like Stars](<https://starwars.fandom.com/wiki/Eyes_Like_Stars>)* (and [audiobook](<https://starwars.fandom.com/wiki/Eyes_Like_Stars_(audiobook)>)) (Indirect mention only)
@@ -64,4 +65,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B8%E3%83%A7%E3%83%83%E3%82%AD%E3%83%BC)
 
 - Related categories:
-- Racers
+- [Racers](<https://starwars.fandom.com/wiki/Category:Racers>)

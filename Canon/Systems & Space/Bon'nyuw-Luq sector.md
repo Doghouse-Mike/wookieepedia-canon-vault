@@ -3,8 +3,8 @@ title: "Bon'nyuw-Luq sector"
 aliases:
   - "Bon'nyuw-Luq"
 source: "https://starwars.fandom.com/wiki/Bon'nyuw-Luq_sector"
-revision: 15704608
-archived: 2026-12-02
+revision: 15910220
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square N-17"
@@ -105,6 +105,7 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 - *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)* (and [audiobook](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan_(audiobook)>)) (First appearance)
 - *[Leia Organa: Ordeal of the Princess](<https://starwars.fandom.com/wiki/Leia_Organa:_Ordeal_of_the_Princess>)*
 - [*The Last Jedi – The Storms of Crait* 1](<https://starwars.fandom.com/wiki/The_Last_Jedi_–_The_Storms_of_Crait_1>)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 - [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>)
 - *[Star Wars: The Last Jedi: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition_(audiobook)>))
 - *[Star Wars: The Last Jedi: A Junior Novel](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_A_Junior_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_A_Junior_Novel_(audiobook)>))
@@ -138,4 +139,4 @@ In the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [cano
 [^LPoA-12]: *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)*
 
 - Related categories:
-- Bon'nyuw-Luq sector locations
+- [Bon'nyuw-Luq sector locations](<https://starwars.fandom.com/wiki/Category:Bon'nyuw-Luq_sector_locations>)

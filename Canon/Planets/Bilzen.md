@@ -1,8 +1,8 @@
 ---
 title: "Bilzen"
 source: "https://starwars.fandom.com/wiki/Bilzen"
-revision: 15898192
-archived: 2026-12-21
+revision: 15910812
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square U-12"
@@ -61,6 +61,10 @@ Bilzen first appeared in "[Ice Breaking](<https://starwars.fandom.com/wiki/Ice_B
 - ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800)
 
    "[Ice Breaking](<https://starwars.fandom.com/wiki/Ice_Breaking>)" — [*Star Wars Rebels Magazine* 16](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_16>) (First appearance)
+
+## Sources
+
+- *[Star Wars Villainous: Scum and Villainy](<https://starwars.fandom.com/wiki/Star_Wars_Villainous:_Scum_and_Villainy>)*
 
 ## Notes and references
 

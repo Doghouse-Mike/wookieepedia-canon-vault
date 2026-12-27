@@ -1,8 +1,8 @@
 ---
 title: "Er'Kit (species)"
 source: "https://starwars.fandom.com/wiki/Er'Kit_(species)"
-revision: 15035607
-archived: 2026-12-02
+revision: 15910213
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Outer Rim Territories sentient species"
@@ -81,6 +81,7 @@ In the [[High Republic Era]], Er'Kit sisters [[Sabata Krill|Sabata]] and [[Baree
 - [*Star Wars Annual* (2015) 4](<https://starwars.fandom.com/wiki/Star_Wars_Annual_(2015)_4>)
 - *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)*
 - [*Aftermath*](<https://starwars.fandom.com/wiki/Aftermath_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Aftermath_(audiobook)>))
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 
 ### Non-canon appearances
 
@@ -88,8 +89,7 @@ In the [[High Republic Era]], Er'Kit sisters [[Sabata Krill|Sabata]] and [[Baree
 
 ## Sources
 
-
-   [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
+- [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
 - [*Star Wars Helmet Collection*: Commander Thire](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_38>) Databank A-Z: Baze Malbus–Darth Maul
 - *[Star Wars: Alien Archive](<https://starwars.fandom.com/wiki/Star_Wars:_Alien_Archive>)*
@@ -103,7 +103,7 @@ In the [[High Republic Era]], Er'Kit sisters [[Sabata Krill|Sabata]] and [[Baree
 
 [^DB-1]: [Ody Mandrell](https://www.starwars.com/databank/ody-mandrell) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910070615/https://www.starwars.com/databank/ody-mandrell))
 [^HRA-9-2]: [*The High Republic Adventures* (2021) 9](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_(2021)_9>)
-[^SWE-3]:  [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
+[^SWE-3]: [Ody Mandrell](https://web.archive.org/web/20140220120324/http://starwars.com/explore/encyclopedia/characters/odymandrell) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/odymandrell) is defunct)
 [^Commander-4]: *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)*
 [^The-High-Republic-Tempest-Runner-5]: *[The High Republic: Tempest Runner](<https://starwars.fandom.com/wiki/The_High_Republic:_Tempest_Runner>)*
 [^Alien-Archive-6]: *[Star Wars: Alien Archive](<https://starwars.fandom.com/wiki/Star_Wars:_Alien_Archive>)*
@@ -116,4 +116,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Er%27Kitowie)
 
 - Related categories:
-- Er'Kit
+- [Er'Kit](<https://starwars.fandom.com/wiki/Category:Er'Kit>)

@@ -3,8 +3,8 @@ title: "Lambda sector"
 aliases:
   - "Lambda Sector"
 source: "https://starwars.fandom.com/wiki/Lambda_sector"
-revision: 15460651
-archived: 2026-12-02
+revision: 15910154
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Locations in grid square P-15"
@@ -80,6 +80,7 @@ The Lambda sector was first mentioned in the new *[Star Wars](<https://starwars.
 - [*Obi-Wan* 4](<https://starwars.fandom.com/wiki/Obi-Wan_4>) (In flashback(s))
 - *[Choose Your Destiny: An Escape Mission](<https://starwars.fandom.com/wiki/Choose_Your_Destiny:_An_Escape_Mission>)* (Mentioned only)
 - *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel_(audiobook)>)) (First appearance)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 
 ## Sources
 
@@ -113,4 +114,4 @@ In other languages
 - [français](https://starwars.fandom.com/fr/wiki/Secteur_Lambda)
 
 - Related categories:
-- Lambda sector locations
+- [Lambda sector locations](<https://starwars.fandom.com/wiki/Category:Lambda_sector_locations>)

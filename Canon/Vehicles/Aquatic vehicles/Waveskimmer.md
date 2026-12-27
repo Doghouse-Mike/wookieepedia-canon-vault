@@ -1,8 +1,8 @@
 ---
 title: "Waveskimmer"
 source: "https://starwars.fandom.com/wiki/Waveskimmer"
-revision: 15782846
-archived: 2026-12-03
+revision: 15910281
+archived: 2026-12-27
 categories:
   - "Category - Aquatic vehicle models"
   - "Category - Canon articles"
@@ -92,7 +92,7 @@ In fact, Jason Fry intended it as a reference to a [single-person vehicle](<http
 [^GIE-2]: *[Leia and the Great Island Escape](<https://starwars.fandom.com/wiki/Leia_and_the_Great_Island_Escape>)*
 [^Moving-Target-3]: *[Moving Target: A Princess Leia Adventure](<https://starwars.fandom.com/wiki/Moving_Target:_A_Princess_Leia_Adventure>)*
 [^GoD-4]: *[Ghosts of Dathomir](<https://starwars.fandom.com/wiki/Ghosts_of_Dathomir>)*
-[^Twit-5]: [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>) ([@jasoncfry](https://twitter.com/jasoncfry)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/jasoncfry/status/1172531944489476098)): "Can't speak for Cecil, but I was thinking of the West End Games jet-ski things." (screenshot) (content now obsolete)
+[^Twit-5]: [Jason Fry](<https://starwars.fandom.com/wiki/Jason_Fry>) ([@jasoncfry](https://twitter.com/jasoncfry)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://web.archive.org/web/20190913233413/https://twitter.com/jasoncfry/status/1172531944489476098)): "Can't speak for Cecil, but I was thinking of the West End Games jet-ski things."  ([original link](https://twitter.com/jasoncfry/status/1172531944489476098) is obsolete) (screenshot)
 [^DESB-6]: *[Dark Empire Sourcebook](<https://starwars.fandom.com/wiki/Dark_Empire_Sourcebook>)*
 [^DE6-7]: [*Dark Empire* 6](<https://starwars.fandom.com/wiki/Dark_Empire_6>)
 [^BFTGS-8]: *[Battle for the Golden Sun](<https://starwars.fandom.com/wiki/Battle_for_the_Golden_Sun>)*

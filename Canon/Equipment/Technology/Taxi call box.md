@@ -1,8 +1,8 @@
 ---
 title: "Taxi call box"
 source: "https://starwars.fandom.com/wiki/Taxi_call_box"
-revision: 15643527
-archived: 2026-12-03
+revision: 15911091
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Transportation technology"

@@ -1,8 +1,8 @@
 ---
 title: "Trumpet"
 source: "https://starwars.fandom.com/wiki/Trumpet"
-revision: 15821109
-archived: 2026-12-03
+revision: 15910887
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Horns"
@@ -33,6 +33,7 @@ tags:
 - *[A New Hope: The Princess, the Scoundrel, and the Farm Boy](<https://starwars.fandom.com/wiki/A_New_Hope:_The_Princess,_the_Scoundrel,_and_the_Farm_Boy>)* (and [audiobook](<https://starwars.fandom.com/wiki/A_New_Hope:_The_Princess,_the_Scoundrel,_and_the_Farm_Boy_(audiobook)>))
 - [*Star Wars: A New Hope* junior novelization](<https://starwars.fandom.com/wiki/Star_Wars:_A_New_Hope_(paperback_novel)>)
 - [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>) (First appearance)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Mentioned only)
 - *[Join the Resistance: Attack on Starkiller Base](<https://starwars.fandom.com/wiki/Join_the_Resistance:_Attack_on_Starkiller_Base>)* (and [audiobook](<https://starwars.fandom.com/wiki/Join_the_Resistance:_Books_1-3>)) (Mentioned only)
 
 ### Non-canon appearances

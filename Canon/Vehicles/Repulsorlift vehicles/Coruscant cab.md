@@ -1,8 +1,8 @@
 ---
 title: "Coruscant cab"
 source: "https://starwars.fandom.com/wiki/Coruscant_cab"
-revision: 15650206
-archived: 2026-12-02
+revision: 15911088
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Speeder taxi models"

@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon comics"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_comics"
-revision: 15891835
-archived: 2026-12-21
+revision: 15909918
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Future comics"
@@ -1097,7 +1097,7 @@ This is a **timeline of comics considered canon in the new continuity**. It is n
 | c. [[9 ABY]][^Ahsoka-series-date-248] | MS | [*Ahsoka* 8](<https://starwars.fandom.com/wiki/Ahsoka_8>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) | 2025-02-19 |
 |  | MS | [*Ahsoka — Escape from Thrawn* 1](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_1>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) | 2027-01-20 |
 |  | MS | [*Ahsoka — Escape from Thrawn* 2](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_2>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) | 2027-02-24 |
-|  | MS | [*Ahsoka — Escape from Thrawn* 3](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_3>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) |  |
+|  | MS | [*Ahsoka — Escape from Thrawn* 3](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_3>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) | 2027-03-31 |
 |  | MS | [*Ahsoka — Escape from Thrawn* 4](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_4>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) |  |
 |  | MS | [*Ahsoka — Escape from Thrawn* 5](<https://starwars.fandom.com/wiki/Ahsoka_—_Escape_from_Thrawn_5>)  - Exact placement currently unknown. | [Rodney Barnes](<https://starwars.fandom.com/wiki/Rodney_Barnes>) |  |
 | c. [[14 ABY]][^Danger-in-the-Dark-date-249] | GN | [The Mandalorian and Grogu: Danger in the Dark](<https://starwars.fandom.com/wiki/The_Mandalorian_and_Grogu:_Danger_in_the_Dark>) | [Delilah S. Dawson](<https://starwars.fandom.com/wiki/Delilah_S._Dawson>) | 2026-07-22 |

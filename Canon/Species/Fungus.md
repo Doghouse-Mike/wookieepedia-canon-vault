@@ -4,8 +4,8 @@ aliases:
   - "Fungi"
   - "Fungoid"
 source: "https://starwars.fandom.com/wiki/Fungus"
-revision: 15812589
-archived: 2026-12-02
+revision: 15909841
+archived: 2026-12-27
 categories:
   - "Category - Biological classifications"
   - "Category - Canon articles"
@@ -30,7 +30,7 @@ tags:
 
 Gundravian hookspores, an extremely infectious fungus.
 
-**Fungus** (plural form: **fungi**) was a group of organisms which included [[Lichen|lichen]], [[Kahel cave fungus|kahel cave fungus]], and [[Marsh fungi|marsh fungi]], which grew on the [[Planet|planets]] [[Hoth]], [[Mustafar]], and [[Dagobah]] respectively.[^AEYNTK-2] The planet [[Narq]] had entire [[Forest|forests]] of [[Color|blue]] fungi.[^TFAVD-3] Some fungi, like the [[Wirutid]], were both ambulatory and [[Sentience|sentient]].[^Complete-Locations-4] Some types of fungi were used to make [[Wine|wine]] as a substitute for fermented [[Fruit|fruit]] or other [[Plant|vegetation]] with a rising agent such as [[Yeast|yeast]]. According to the famous [[Liquor|liquor]] trader [[Derla Pidys]], she had tasted some "truly remarkable" fungal wines.[^Wine-in-Dreams-5] The small creature known as the [[Blismal]] ate fungus.[^NoP-6]
+**Fungus** (plural form: **fungi**) was a group of organisms which included [[Lichen|lichen]], [[Kahel cave fungus|kahel cave fungus]], and [[Marsh fungi|marsh fungi]], which grew on the [[Planet|planets]] [[Hoth]], [[Mustafar]], and [[Dagobah]] respectively.[^AEYNTK-2] The planet [[Narq]] had entire [[Forest|forests]] of [[Color|blue]] fungi.[^TFAVD-3] Some fungi, like the [[Wirutid]], were both ambulatory and [[Sentience|sentient]].[^Complete-Locations-4] Some types of fungi were used to make [[Wine|wine]] as a substitute for fermented [[Fruit|fruit]] or other [[Plant|vegetation]] with a rising agent such as [[Yeast|yeast]]. According to the famous [[Liquor|liquor]] trader [[Derla Pidys]], she had tasted some "truly remarkable" fungal wines.[^Wine-in-Dreams-5] The small creature known as the [[Blismal]] ate fungus,[^NoP-6] as did the [[Ugnaught]] species, whose members mainly ate fungi.[^Mando-Cookbook-7]
 
 ## Appearances
 
@@ -53,6 +53,7 @@ Gundravian hookspores, an extremely infectious fungus.
 - "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 
 ## Notes and references
 
@@ -62,6 +63,7 @@ Gundravian hookspores, an extremely infectious fungus.
 [^Complete-Locations-4]: [*Star Wars: Complete Locations*](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Locations_(2016)>)
 [^Wine-in-Dreams-5]: "[The Wine in Dreams](<https://starwars.fandom.com/wiki/The_Wine_in_Dreams>)" — *[Canto Bight](<https://starwars.fandom.com/wiki/Canto_Bight_(novella_collection)>)*
 [^NoP-6]: *[Nexus of Power](<https://starwars.fandom.com/wiki/Nexus_of_Power>)*
+[^Mando-Cookbook-7]: *[Star Wars: The Mandalorian Cookbook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Cookbook>)*
 
 ## External links
 
@@ -72,4 +74,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%9D%E1%83%99%E1%83%9D%E1%83%94%E1%83%91%E1%83%98_(%E1%83%9D%E1%83%A0%E1%83%92%E1%83%90%E1%83%9C%E1%83%98%E1%83%96%E1%83%9B%E1%83%94%E1%83%91%E1%83%98%29)
 
 - Related categories:
-- Fungus classifications
+- [Fungus classifications](<https://starwars.fandom.com/wiki/Category:Fungus_classifications>)

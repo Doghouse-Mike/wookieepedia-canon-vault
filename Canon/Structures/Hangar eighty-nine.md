@@ -1,8 +1,8 @@
 ---
 title: "Hangar eighty-nine"
 source: "https://starwars.fandom.com/wiki/Hangar_eighty-nine"
-revision: 15657252
-archived: 2026-12-02
+revision: 15911089
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Coruscant locations"

@@ -1,8 +1,8 @@
 ---
 title: "Ando system"
 source: "https://starwars.fandom.com/wiki/Ando_system"
-revision: 15738944
-archived: 2026-12-02
+revision: 15910155
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems star systems"
@@ -61,6 +61,7 @@ The [system](<https://starwars.fandom.com/wiki/Ando_system/Legends>) was first m
 ## Appearances
 
 - [*Obi-Wan* 4](<https://starwars.fandom.com/wiki/Obi-Wan_4>) (First appearance) (In flashback(s))
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)*
 
 ## Sources
 

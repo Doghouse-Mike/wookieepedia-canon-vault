@@ -3,8 +3,8 @@ title: "Mon Cala Sardine Fritter"
 aliases:
   - "Sardine Fritter"
 source: "https://starwars.fandom.com/wiki/Mon_Cala_Sardine_Fritter"
-revision: 15828061
-archived: 2026-12-02
+revision: 15910297
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Mon Calamari food"
@@ -70,7 +70,7 @@ Mon Cala Sardine Fritters were introduced in the [2019](<https://starwars.fandom
 
 ## Appearances
 
-- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Indirect mention only)
+- *[Star Wars: Galactic Racer](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Racer>)* (Mentioned only)
 
 ## Sources
 

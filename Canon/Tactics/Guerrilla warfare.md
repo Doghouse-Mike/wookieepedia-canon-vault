@@ -3,8 +3,8 @@ title: "Guerrilla warfare"
 aliases:
   - "Guerilla warfare"
 source: "https://starwars.fandom.com/wiki/Guerrilla_warfare"
-revision: 15822895
-archived: 2026-12-02
+revision: 15910343
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Combat tactics"
@@ -28,30 +28,51 @@ tags:
 
 The Ewoks used guerrilla tactics against the technologically and numerically superior forces of the Galactic Empire.
 
-**Guerrilla warfare**, also known as **guerrilla tactics**, was a type of warfare where a small group would use unconventional tactics when dealing with a large number of enemies.
+**Guerrilla warfare**, also known as **guerrilla tactics**, was a type of warfare where a small group would use unconventional tactics when dealing with a large number of enemies. A prolonged guerrilla effort was known as a "**guerrilla campaign**."
 
-## Usage
+## Description
 
-Guerrilla warfare was type of warfare where a small group would use unconventional tactics when dealing with large enemy numbers.[^TCW-AWoTF-2] During the [[Clone Wars]], the Republic proceeded to aid and train various [[Militia|militia]] groups,[^Ghosts-of-Geonosis-3] including the [[Onderon rebels|rebels]] on [[Onderon]]. During this event, [[Obi-Wan Kenobi]] agreed to help train the Onderon rebels in their fight against [[Sanjay Rash]], but made clear that they would not fight their war for them.[^TCW-AWoTF-2] The [[Confederacy of Independent Systems]] would also train anti-Republic fighters, such as an [[Outer Rim Territories insurrectionist cell]]. The Onderon rebels, including [[Saw Gerrera]], trained by the Republic, would later come back to haunt its successor, the [[Galactic Empire]], when they became members of the [[Partisans]]. The Partisans operated at [[Jedha City]] on [[Jedha]] until it was [[Destruction of Jedha City|destroyed]] by the [[DS-1 Orbital Battle Station|Death Star]].[^RO-4][^ROn-5]
-
-![Logs being used to destroy an armored scout transport.|250](https://static.wikia.nocookie.net/starwars/images/1/13/LogTraps-SWLSpecOps.png/revision/latest/scale-to-width-down/800)
+![Logs being used to destroy an armored scout transport: an example of Ewok guerrilla warfare|250](https://static.wikia.nocookie.net/starwars/images/1/13/LogTraps-SWLSpecOps.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
-> Logs being used to destroy an armored scout transport.
+> Logs being used to destroy an armored scout transport: an example of Ewok guerrilla warfare
 
-Logs being used to destroy an armored scout transport.
+Logs being used to destroy an armored scout transport: an example of Ewok guerrilla warfare
 
-In [[18 BBY]], the [[Salient II's militias|militias]] of the planet [[Salient II]] utilized guerrilla warfare against the Empire, although this ultimately failed.[^Catalyst-6]
+Guerrilla warfare[^BTCTG-2] was type of warfare where a small group would use unconventional tactics when dealing with larger enemy numbers.[^TCW-AWoTF-3] The actual strikes carried out via guerrilla warfare were also identified as "guerrilla attacks" or "guerrilla tactics." Examples of guerrilla tactics included sabotage, ambushes, and hit-and-run attacks,[^BTCTG-2] all of which and more allowed small teams of guerrillas to attack larger factions without committing to full-scale battles.[^Front-Runners-4]
 
-The [[Death trooper|death trooper]] squads also had knowledge of guerrilla tactics, due to their elite training on [[Scarif]]. The member [[DT-5537]] demonstrated this knowledge during the Battle of Scarif.[^RO-UVG-7]
+Guerilla warriors were often referred to as [[Terrorist|terrorists]] by government and military forces against whom they fought. For example, the [[Confederacy of Independent Systems|Separatist]]-backed [[King]] [[Sanjay Rash]] of [[Onderon]] declared that the Onderon rebels led by [[Lux Bonteri]], Saw and [[Steela Gerrera]] were terrorists during the Clone Wars.[^TCW-AWoTF-3] Furthermore, the Galactic Empire categorically considered the [[Partisans]][^Inferno-Squad-5] and the [[Alliance to Restore the Republic|Rebel Alliance]],[^Lost-Stars-6] both of which used guerrilla tactics,[^MaskFear-7][^HC-23-8] to be terrorist organizations.[^Inferno-Squad-5][^Lost-Stars-6]
 
-The [[Alliance to Restore the Republic|Rebel Alliance]] used guerrilla tactics to combat the overwhelming numbers of the [[Galactic Empire]],[^HC-23-8] sometimes utilizing Guerilla Troopers for their versatile combat style.[^Scene-to-stat-9] [[Pathfinders]] utilized guerrilla combat as a means of infiltration.[^Episode-VI-10] The [[Ewok|Ewoks]] used guerrilla warfare against the Empire during the [[Battle of Endor]].[^Guerrilla-Warfare-card-11]
+## History
 
-Following the [[Battle of Crait]], the [[Resistance]] were reduced to guerrilla fighters who, in spite of their situation, still opposed the [[First Order]] while seeking to restore justice and the [[New Republic]].[^Resistance-Guerillas-12] Guerilla warriors were often referred to as [[Terrorist|terrorists]] by government and military forces against whom they fought. For example, the Separatist-backed [[King|king]] [[Sanjay Rash]] of [[Onderon]] declared that the Onderon rebels led by [[Lux Bonteri]], Saw and [[Steela Gerrera]] were terrorists during the Clone Wars.[^TCW-AWoTF-2] Furthermore, the Galactic Empire categorically considered the Partisans[^Inferno-Squad-13] and the Rebel Alliance to be terrorist organizations.[^Lost-Stars-14]
+### Republic Era
+
+During the [[Clone Wars]], the Republic elected to aid and train various [[Militia|militia]] groups,[^Ghosts-of-Geonosis-9] beginning with the [[Onderon rebels|rebels]] of Onderon, whose number were led by siblings [[Saw Gerrera]] and [[Steela Gerrera]].[^TCW-AWoTF-3] The rebels had been fighting a guerrilla campaign against the occupying [[Separatist Droid Army]][^Databank20-10] but required guidance on how to better fight their enemy. During this event, [[Jedi General]] [[Obi-Wan Kenobi]] agreed to help train the Onderon rebels in their fight against [[Sanjay Rash]], but made clear that they would not fight their war for them.[^TCW-AWoTF-3] The [[Jedi]] proceeded to teach the rebels guerrilla tactics, such as sabotage maneuvers, hit-and-run attacks, and ambushes.[^BTCTG-2] The rebels used such guerrilla attacks in their [[Onderonian Civil War|campaign]], with Saw Gerrera being hardened by these attacks[^TCW-AWoTF-3] and the death of his sister at the [[Battle of the Onderon highlands|close of the campaign]].[^EdgeofAbyss-11]
+
+The [[Confederacy of Independent Systems]] would also train anti-Republic fighters, such as an [[Outer Rim Territories insurrectionist cell]]. The Onderon rebels, including Saw Gerrera, trained by the Republic would later come back to haunt its successor, the [[Galactic Empire]], when they became members of the [[Partisans]],[^RO-UVG-12] who were also known simply as "Saw's guerrillas."[^MaskFear-7]
+
+### Imperial Era
+
+In [[18 BBY]], the [[Salient II's militias|militias]] of the planet [[Salient II]] utilized guerrilla warfare against the Empire, although this ultimately failed.[^Catalyst-13] The [[Campaigns of Saw Gerrera's Partisans]] culminated in the [[Jedha insurgency]], in which the Partisans made use of guerrilla tactics within [[Jedha City]] on [[Jedha]] until it was [[Destruction of Jedha City|destroyed]] by the [[DS-1 Orbital Battle Station|Death Star]].[^RO-14][^ROn-15] The [[Death trooper|death trooper]] squads also had knowledge of guerrilla tactics due to their elite training on [[Scarif]]. The member [[DT-5537]] demonstrated this knowledge during the [[Battle of Scarif]].[^RO-UVG-12]
+
+The Rebel Alliance used guerrilla tactics to combat the overwhelming numbers of the [[Galactic Empire]].[^HC-23-8] Even at the Alliance's strongest, it heavily relied on guerrilla tactics thanks to the size of the Empire.[^Helmets20-16] The [[Alliance Military]] even made use of Guerilla Troopers for their versatile combat style.[^Scene-to-stat-17] [[Pathfinders]] utilized guerrilla combat as a means of infiltration.[^Episode-VI-18] Rebel guerrilla tactics focused mainly on giving its forces quick but powerful strikes, through which the Alliance could hurt the Empire and then fade away before an Imperial retaliation came.[^Helmets20-16] The [[Ewok|Ewoks]] used guerrilla warfare against the Empire during the [[Battle of Endor]].[^Guerrilla-Warfare-card-19]
+
+### New Republic Era
+
+After the fall of the Empire, the [[Stormtrooper Corps (First Order)|Stormtrooper Corps]] of its successor state, the [[First Order]], taught its [[First Order stormtrooper|soldiers]] guerrilla tactics, which were taught alongside counter-insurgency goals and a focus on improving [[Trooper|trooper]] improve.[^VisualTFA-20] Following the [[Battle of Crait]], the [[Resistance]] were reduced to guerrilla fighters who, in spite of their situation, still opposed the First Order while seeking to restore justice and the [[New Republic]].[^Resistance-Guerillas-21]
 
 ## Behind the scenes
 
-One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* puts the player against the guerrilla tactics of the Rebel Alliance in a battle on the planet [[Dathomir]].[^GoH-15]
+![Oscar Isaac described the Resistance as "guerrilla fighters"|250](https://static.wikia.nocookie.net/starwars/images/a/ae/PoeDameronVF-TROS.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Oscar Isaac described the Resistance as "guerrilla fighters"
+
+Oscar Isaac described the Resistance as "guerrilla fighters"
+
+One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)* puts the player against the guerrilla tactics of the Rebel Alliance in a battle on the planet [[Dathomir]].[^GoH-22]
+
+[[Poe Dameron]] actor [Oscar Isaac](<https://starwars.fandom.com/wiki/Oscar_Isaac>) believed that, in the narrative of the First Order-Resistance War, it was easy to forget the Resistance were guerrilla fighters, especially after the Battle of Crait. He compared the Resistance to real-world guerrilla fighters, such as the [American Revolutionary Army](https://en.wikipedia.org/wiki/Continental_Army) under General [George Washington](https://en.wikipedia.org/wiki/George_Washington) or the [Cuban Revolutionary Armed Forces](https://en.wikipedia.org/wiki/Cuban_Revolutionary_Armed_Forces) led by revolutionaries [Che Guevara](https://en.wikipedia.org/wiki/Che_Guevara) and [Fidel Castro](https://en.wikipedia.org/wiki/Fidel_Castro). Isaac described the Resistance as being akin to "guys living in the mountains, coming down to do some attacks, and going back and trying to hide from the 'empire' of the United States," further describing the Resistance as being "kind of ragged" after the Battle of Crait. He further connected the Resistance to the example of the American Revolution, in which many soldiers were killed because of the orders of their superiors, yet "that is part of leadership" and the "push-and-pull in the fight for figuring out what's the way to move forward."[^Resistance-Guerillas-21]
 
 ## Appearances
 
@@ -59,6 +80,7 @@ One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars
 - *[Mace Windu: The Glass Abyss](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss>)* (and [audiobook](<https://starwars.fandom.com/wiki/Mace_Windu:_The_Glass_Abyss_(audiobook)>))
 - *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel_(audiobook)>))
 - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A War on Two Fronts](<https://starwars.fandom.com/wiki/A_War_on_Two_Fronts>)"
+- *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Front Runners](<https://starwars.fandom.com/wiki/Front_Runners>)"
 - *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)* (and [audiobook](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear_(audiobook)>))
 - *[Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order>)*
 - ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800)
@@ -68,7 +90,7 @@ One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars
 - [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>) (and [audiobook](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(audiobook)>))
 - [*Bounty Hunters* 29](<https://starwars.fandom.com/wiki/Bounty_Hunters_29>) (Mentioned only)
 - [*Bounty Hunters* 31](<https://starwars.fandom.com/wiki/Bounty_Hunters_31>) (Indirect mention only)
-- [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
+- [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>) (First appearance)
 - [*Alphabet Squadron*](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(novel)>) (and [audiobook](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(audiobook)>)) (Mentioned only)
 - *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel_(audiobook)>))
 - *[Victory's Price: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel>)* (and [audiobook](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel_(audiobook)>)) (Mentioned only)
@@ -78,9 +100,14 @@ One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars
 
 ## Sources
 
+- [*Star Wars Helmet Collection*: Rebel Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_20>) (First identified as guerilla campaign and guerilla tactics)
+
+- [*Star Wars Helmet Collection*: Rebel Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_20>) Databank A-Z: Saw Gerrera–Commander Gree
 - [*Star Wars Helmet Collection*: Rebel Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_20>) Helmets: Rebel Trooper
-- [*Star Wars Helmet Collection*: Rebel Commando](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_23>) Helmets: Rebel Commando
-- [*Star Wars Helmet Collection*: Ezra Bridger](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_47>) Databank A-Z: Max Rebo–Sabacc
+
+- [*Star Wars Helmet Collection*: Rebel Commando](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_23>) Helmets: Rebel Commando (as guerila tactics)
+- *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*
+- [*Star Wars Helmet Collection*: Ezra Bridger](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_47>) Databank A-Z: Max Rebo–Sabacc (First identified as guerrilla warfare)
 - [*Star Wars Helmet Collection*: Resistance Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_46>) Helmets: Resistance Trooper
 - *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
 - ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800)
@@ -88,6 +115,7 @@ One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars
    [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Spirit of Rebellion](<https://starwars.fandom.com/wiki/Spirit_of_Rebellion>)* Card: [Guerrilla Warfare](https://swdestinydb.com/card/02092)  ([backup link](https://web.archive.org/web/20220907003033/https://swdestinydb.com/card/02092))
 - [*Star Wars Helmet Collection*: Tank Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_55>) Helmets: Tank Trooper
 - *[Star Wars: On the Front Lines](<https://starwars.fandom.com/wiki/Star_Wars:_On_the_Front_Lines>)*
+- *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
 - *[Collapse of the Republic](<https://starwars.fandom.com/wiki/Collapse_of_the_Republic>)*
 - "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - "[Republic, Rebel, and Resistance Starfighters](<https://starwars.fandom.com/wiki/Republic,_Rebel,_and_Resistance_Starfighters>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
@@ -96,20 +124,27 @@ One campaign in the mobile game *[Star Wars: Galaxy of Heroes](<https://starwars
 ## Notes and references
 
 [^BH31-1]: [*Bounty Hunters* 31](<https://starwars.fandom.com/wiki/Bounty_Hunters_31>)
-[^TCW-AWoTF-2]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A War on Two Fronts](<https://starwars.fandom.com/wiki/A_War_on_Two_Fronts>)"
-[^Ghosts-of-Geonosis-3]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Ghosts of Geonosis](<https://starwars.fandom.com/wiki/Ghosts_of_Geonosis>)"
-[^RO-4]: *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)*
-[^ROn-5]: [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>)
-[^Catalyst-6]: *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)*
-[^RO-UVG-7]: *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
+[^BTCTG-2]: *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
+[^TCW-AWoTF-3]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A War on Two Fronts](<https://starwars.fandom.com/wiki/A_War_on_Two_Fronts>)"
+[^Front-Runners-4]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Front Runners](<https://starwars.fandom.com/wiki/Front_Runners>)"
+[^Inferno-Squad-5]: *[Battlefront II: Inferno Squad](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad>)*
+[^Lost-Stars-6]: *[Lost Stars](<https://starwars.fandom.com/wiki/Lost_Stars>)*
+[^MaskFear-7]: *[Reign of the Empire: The Mask of Fear](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_The_Mask_of_Fear>)*
 [^HC-23-8]: [*Star Wars Helmet Collection*: Rebel Commando](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_23>) Helmets: Rebel Commando
-[^Scene-to-stat-9]: [Scene-To-Stats: Guerilla Troopers](https://www.atomicmassgames.com/transmission/scene-to-stats-guerilla-troopers) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20261030015149/https://www.atomicmassgames.com/transmission/scene-to-stats-guerilla-troopers))
-[^Episode-VI-10]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
-[^Guerrilla-Warfare-card-11]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Spirit of Rebellion](<https://starwars.fandom.com/wiki/Spirit_of_Rebellion>)* Card: [Guerrilla Warfare](https://swdestinydb.com/card/02092)  ([backup link](https://web.archive.org/web/20220907003033/https://swdestinydb.com/card/02092))
-[^Resistance-Guerillas-12]: ['Star Wars': Oscar Isaac says Carrie Fisher's still 'with us' filming 'Episode IX'](https://amp.usatoday.com/amp/1098291002) by Truitt, Brian on [amp.usatoday.com](https://amp.usatoday.com) ([August 28](<https://starwars.fandom.com/wiki/August_28>), [2018](<https://starwars.fandom.com/wiki/2018>)) ([backup link](https://web.archive.org/web/20200623065216/https://amp.usatoday.com/amp/1098291002))
-[^Inferno-Squad-13]: *[Battlefront II: Inferno Squad](<https://starwars.fandom.com/wiki/Battlefront_II:_Inferno_Squad>)*
-[^Lost-Stars-14]: *[Lost Stars](<https://starwars.fandom.com/wiki/Lost_Stars>)*
-[^GoH-15]: *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
+[^Ghosts-of-Geonosis-9]: ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars Rebels](<https://starwars.fandom.com/wiki/Star_Wars_Rebels>)* — "[Ghosts of Geonosis](<https://starwars.fandom.com/wiki/Ghosts_of_Geonosis>)"
+[^Databank20-10]: [*Star Wars Helmet Collection*: Rebel Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_20>) Databank A-Z: Saw Gerrera–Commander Gree
+[^EdgeofAbyss-11]: *[Reign of the Empire: Edge of the Abyss](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_Edge_of_the_Abyss>)*
+[^RO-UVG-12]: *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)*
+[^Catalyst-13]: *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)*
+[^RO-14]: *[Rogue One: A Star Wars Story](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story>)*
+[^ROn-15]: [*Rogue One: A Star Wars Story* novelization](<https://starwars.fandom.com/wiki/Rogue_One:_A_Star_Wars_Story_(novelization)>)
+[^Helmets20-16]: [*Star Wars Helmet Collection*: Rebel Trooper](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_20>) Helmets: Rebel Trooper
+[^Scene-to-stat-17]: [Scene-To-Stats: Guerilla Troopers](https://www.atomicmassgames.com/transmission/scene-to-stats-guerilla-troopers) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20261030015149/https://www.atomicmassgames.com/transmission/scene-to-stats-guerilla-troopers))
+[^Episode-VI-18]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
+[^Guerrilla-Warfare-card-19]: ![SW Destiny Template|58](https://static.wikia.nocookie.net/starwars/images/1/19/SW_Destiny_Template.png/revision/latest/scale-to-width-down/800) [*Star Wars*: Destiny](<https://starwars.fandom.com/wiki/Star_Wars:_Destiny>) — *[Spirit of Rebellion](<https://starwars.fandom.com/wiki/Spirit_of_Rebellion>)* Card: [Guerrilla Warfare](https://swdestinydb.com/card/02092)  ([backup link](https://web.archive.org/web/20220907003033/https://swdestinydb.com/card/02092))
+[^VisualTFA-20]: *[Star Wars: The Force Awakens: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens:_The_Visual_Dictionary>)*
+[^Resistance-Guerillas-21]: ['Star Wars': Oscar Isaac says Carrie Fisher's still 'with us' filming 'Episode IX'](https://amp.usatoday.com/amp/1098291002) by Truitt, Brian on [amp.usatoday.com](https://amp.usatoday.com) ([August 28](<https://starwars.fandom.com/wiki/August_28>), [2018](<https://starwars.fandom.com/wiki/2018>)) ([backup link](https://web.archive.org/web/20200623065216/https://amp.usatoday.com/amp/1098291002))
+[^GoH-22]: *[Star Wars: Galaxy of Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy_of_Heroes>)*
 
 ## External links
 

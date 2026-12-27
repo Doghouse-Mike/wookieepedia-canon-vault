@@ -1,8 +1,8 @@
 ---
 title: "Taggart (Senate Guard)"
 source: "https://starwars.fandom.com/wiki/Taggart_(Senate_Guard)"
-revision: 15883374
-archived: 2026-12-03
+revision: 15909755
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Captains"
@@ -86,7 +86,7 @@ Taggart first appeared in "[A Friend in Need](<https://starwars.fandom.com/wiki/
 [^Date-5]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of  *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[A Friend in Need](<https://starwars.fandom.com/wiki/A_Friend_in_Need>)" to [[20 BBY]].
 [^DB-GX1-6]: [GX1 Short Hauler](https://www.starwars.com/databank/gx1-short-hauler) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20201124043147/https://www.starwars.com/databank/gx1-short-hauler))
 [^Join-the-Battle-7]: *[Star Wars: The Clone Wars: Character Encyclopedia - Join the Battle!](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars:_Character_Encyclopedia_-_Join_the_Battle!>)* — Based on corresponding data for [[Senate Guard|Senate Guards]]
-[^EpGuide-8]: ["A Friend in Need" - *The Clone Wars* Episode Guide](https://web.archive.org/web/20120201210509/https://www.starwars.com/explore/the-clone-wars/ep414) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>)  ([original link](https://www.starwars.com/explore/the-clone-wars/ep414) is obsolete)
+[^EpGuide-8]: ["A Friend in Need" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230612064102/https://www.starwars.com/series/clone-wars/episode-guide-a-friend-in-need))
 [^Insider-130-Launch-Pad-9]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Launchpad](<https://starwars.fandom.com/wiki/Launchpad>)" — [*Star Wars Insider* 130](<https://starwars.fandom.com/wiki/Star_Wars_Insider_130>)
 
 In other languages

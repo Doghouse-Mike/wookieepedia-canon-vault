@@ -3,8 +3,8 @@ title: "Fema Baab"
 aliases:
   - "Fema"
 source: "https://starwars.fandom.com/wiki/Fema_Baab"
-revision: 15897794
-archived: 2026-12-21
+revision: 15909969
+archived: 2026-12-27
 categories:
   - "Category - Canon articles"
   - "Category - Females"
@@ -37,7 +37,7 @@ tags:
 
 ## Behind the scenes
 
-In [*Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>), Fema Baab was played by [Olive Levi](<https://starwars.fandom.com/wiki/Olive_Levi>).
+In [*Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>), Fema Baab was played by [Olive Levi](<https://starwars.fandom.com/wiki/Olive_Levi>).[^Databank-2]
 
 ## Appearances
 
@@ -56,6 +56,7 @@ In [*Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_
 ## Notes and references
 
 [^EV-1]: *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
+[^Databank-2]: ![Databank title|50](https://static.wikia.nocookie.net/starwars/images/a/ac/Databank_title.png/revision/latest/scale-to-width-down/800) [Baab, Fema](https://web.archive.org/web/20100504181246/http://starwars.com/databank/character/femabaab/index.html) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(original)>)  ([original site](http://starwars.com/databank/character/femabaab/index.html) is defunct)
 
 In other languages
 
