@@ -3,8 +3,8 @@ title: "Cargo container"
 aliases:
   - "Container"
 source: "https://starwars.fandom.com/wiki/Cargo_container"
-revision: 15705133
-archived: 2026-12-02
+revision: 15912618
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Stubs"
@@ -35,6 +35,7 @@ During the [[Battle of Christophsis]], cargo containers were used to store vital
 - *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
 - "[Imperial Troops](<https://starwars.fandom.com/wiki/Imperial_Troops>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (Picture only)
 - "[Anakin Skywalker](<https://starwars.fandom.com/wiki/Anakin_Skywalker_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- *[Star Wars: Star Pilots](<https://starwars.fandom.com/wiki/Star_Wars:_Star_Pilots>)*
 - [B1](https://www.starwars.com/databank/b1) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210621074304/https://www.starwars.com/databank/b1))
 - [Hype Fazon](https://www.starwars.com/databank/hype-fazon) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200418133357/https://www.starwars.com/databank/hype-fazon))
 - [Neeku Vozo](https://www.starwars.com/databank/neeku-vozo) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200113001857/https://www.starwars.com/databank/neeku-vozo))
@@ -51,4 +52,4 @@ In other languages
 - [ქართული](https://starwars.fandom.com/ka/wiki/%E1%83%A1%E1%83%90%E1%83%A2%E1%83%95%E1%83%98%E1%83%A0%E1%83%97%E1%83%9D_%E1%83%99%E1%83%9D%E1%83%9C%E1%83%A2%E1%83%94%E1%83%98%E1%83%9C%E1%83%94%E1%83%A0%E1%83%98)
 
 - Related categories:
-- Cargo containers
+- [Cargo containers](<https://starwars.fandom.com/wiki/Category:Cargo_containers>)

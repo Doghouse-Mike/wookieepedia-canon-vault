@@ -1,8 +1,8 @@
 ---
 title: "A280 blaster rifle"
 source: "https://starwars.fandom.com/wiki/A280_blaster_rifle"
-revision: 15828779
-archived: 2026-12-02
+revision: 15912219
+archived: 2026-12-29
 categories:
   - "Category - BlasTech Industries products"
   - "Category - Blaster rifles"
@@ -159,7 +159,7 @@ In *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battl
 [^Launch-Bay-8]: [NEW Star Wars Launch Bay Rogue One Additions & Changes Update](https://www.youtube.com/watch?v=LWS1elNXu54) on the [The Dani Diaries](https://www.youtube.com/@TheDaniDiaries) [YouTube channel](https://www.youtube.com/@TheDaniDiaries) ([backup link](https://web.archive.org/web/20200626072504/https://www.youtube.com/watch?v=LWS1elNXu54)) (at 6m35s)
 [^TESB-9]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 [^HothSecondDeathStar-10]: "[The Battle of Hoth and the Second Death Star](<https://starwars.fandom.com/wiki/The_Battle_of_Hoth_and_the_Second_Death_Star>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
-[^Wilderness-Fighter-11]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Spark of Rebellion](<https://starwars.fandom.com/wiki/Spark_of_Rebellion_(Star_Wars:_Unlimited)>)* Card: [Wilderness Fighter](https://starwarsunlimited.com/cards?cid=5264521057)  ([backup link](https://megalodon.jp/2026-1120-1512-38/https://starwarsunlimited.com:443/cards?cid=5264521057))
+[^Wilderness-Fighter-11]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Spark of Rebellion](<https://starwars.fandom.com/wiki/Spark_of_Rebellion_(Star_Wars:_Unlimited)>)* Card: [Wilderness Fighter](https://starwarsunlimited.com/cards?cid=5264521057)  (content now obsolete; [backup link](https://megalodon.jp/2026-1120-1512-38/https://starwarsunlimited.com:443/cards?cid=5264521057))
 [^Beyond-Hope-12]: "[Beyond Hope](<https://starwars.fandom.com/wiki/Beyond_Hope>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
 [^Website-13]: [Imara Vex](https://web.archive.org/web/20211116180349/https://starwarshunters.com/characters/imara-vex) on *[Star Wars: Hunters](<https://starwars.fandom.com/wiki/Star_Wars:_Hunters>)*' [official website](https://starwarshunters.com)  ([original site](https://starwarshunters.com/characters/imara-vex) is defunct)
 [^On-the-Front-Lines-14]: *[Star Wars: On the Front Lines](<https://starwars.fandom.com/wiki/Star_Wars:_On_the_Front_Lines>)*
@@ -167,7 +167,7 @@ In *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battl
 In other languages
 
 - [čeština](https://starwars.fandom.com/cs/wiki/Blasterov%C3%A1_pu%C5%A1ka_A280)
-- [Deutsch](https://www.jedipedia.net/wiki/A-280_Blastergewehr%23kanon)
+- [Deutsch](https://www.jedipedia.net/wiki/A280-Blastergewehr)
 - [Ελληνικά](https://starwars.fandom.com/el/wiki/%CE%91%CE%BA%CF%84%CE%B9%CE%BD%CE%BF%CE%B2%CF%8C%CE%BB%CE%BF_%CF%84%CE%BF%CF%85%CF%86%CE%AD%CE%BA%CE%B9_A280)
 - [español](https://starwars.fandom.com/es/wiki/Rifle_bl%C3%A1ster_A280)
 - [한국어](https://starwars.fandom.com/ko/wiki/A280_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_%EC%86%8C%EC%B4%9D)

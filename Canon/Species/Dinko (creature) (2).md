@@ -1,22 +1,22 @@
 ---
-title: "Dinko (creature)/Canon"
+title: "Dinko (creature)"
 aliases:
-  - "Dinko (creature)/Canon"
-source: "https://starwars.fandom.com/wiki/Dinko_(creature)/Canon"
-revision: 15906435
-archived: 2026-12-21
+  - "Dinko (creature)"
+source: "https://starwars.fandom.com/wiki/Dinko_(creature)"
+revision: 15912057
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of unspecified biology"
   - "Category - Creatures of unspecified diet"
   - "Category - Species of undefined sentience"
-counterpart: "Dinko (creature)"
+counterpart: "Dinko (creature) - Legends"
 continuity: "Canon"
 kind: "Species"
 tags:
   - fandom/starwars
 ---
-**Other version:** [Legends](<https://starwars.fandom.com/wiki/Dinko_(creature)>)
+**Other version:** [Legends](<https://starwars.fandom.com/wiki/Dinko_(creature)/Legends>)
 
 A **Dinko** was a creature. The [[Skip tracer|skip tracer]] [[Shesslaria]] referred to the individual they were hauling as cargo as a "dinko-lover".[^Smugglers-Guide-1]
 

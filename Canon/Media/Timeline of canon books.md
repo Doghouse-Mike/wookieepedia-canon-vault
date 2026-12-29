@@ -1,8 +1,8 @@
 ---
 title: "Timeline of canon books"
 source: "https://starwars.fandom.com/wiki/Timeline_of_canon_books"
-revision: 15866783
-archived: 2026-12-03
+revision: 15912560
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Media timelines"
@@ -163,7 +163,7 @@ This is a **timeline for narrative books considered [canon](<https://starwars.fa
 | [[3 BBY]][^Ezra-sQuest-42] | JRA | [*Ezra's Quest*](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_La_Quête_d'Ezra>)  - Junior novelization of "[Legacy](<https://starwars.fandom.com/wiki/Legacy_(episode)>)." | [Vanessa Rubio-Barreau](<https://starwars.fandom.com/wiki/Vanessa_Rubio-Barreau>) | 2016-10-19 |
 | [[3 BBY]][^BackBasics-43] | JRA | [*Back to Basics*](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Retour_aux_Sources>)  - Junior novelization of "[The Protector of Concord Dawn](<https://starwars.fandom.com/wiki/The_Protector_of_Concord_Dawn>)" and "[Legends of the Lasat](<https://starwars.fandom.com/wiki/Legends_of_the_Lasat>)." | [Vanessa Rubio-Barreau](<https://starwars.fandom.com/wiki/Vanessa_Rubio-Barreau>) | 2016-11-30 |
 |  | JRA | *[Forces of Destiny: The Leia Chronicles](<https://starwars.fandom.com/wiki/Forces_of_Destiny:_The_Leia_Chronicles>)*  - Exact placement currently unknown. |  | 2018-01-02 |
-| [[2 BBY]]—[[0 ABY]][^From-the-Ashes-date-44] | ON | *[Reign of the Empire: From the Ashes](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_From_the_Ashes>)* | [Fran Wilde](<https://starwars.fandom.com/wiki/Fran_Wilde>) | 2027-08-10 |
+| [[2 BBY]]—[[0 ABY]][^From-the-Ashes-date-44] | ON | *[Reign of the Empire: From the Ashes](<https://starwars.fandom.com/wiki/Reign_of_the_Empire:_From_the_Ashes>)* | [Fran Wilde](<https://starwars.fandom.com/wiki/Fran_Wilde>) | 2028-02-22 |
 |  | ON | *[Thrawn: Alliances](<https://starwars.fandom.com/wiki/Thrawn:_Alliances>)*  - Exact placement currently unknown. | [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>) | 2018-07-24 |
 | [[1 BBY]] | ON | *[Thrawn: Treason](<https://starwars.fandom.com/wiki/Thrawn:_Treason>)* | [Timothy Zahn](<https://starwars.fandom.com/wiki/Timothy_Zahn>) | 2019-07-23 |
 |  | OJR | *[The Mighty Chewbacca in the Forest of Fear!](<https://starwars.fandom.com/wiki/The_Mighty_Chewbacca_in_the_Forest_of_Fear!>)*  - Exact placement currently unknown. | [Tom Angleberger](<https://starwars.fandom.com/wiki/Tom_Angleberger>) | 2018-05-25 |
@@ -350,7 +350,7 @@ This is a **timeline for narrative books considered [canon](<https://starwars.fa
 [^Queen-s-Hope-17]: *[Queen's Hope](<https://starwars.fandom.com/wiki/Queen's_Hope>)* is set ten [[Standard year|years]] after the [[Battle of Naboo]], which *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates to [[32 BBY]]. Therefore, *Queen's Hope* must be set in [[22 BBY]].
 [^Timeline-ChaosRising-18]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* places the main events of *[Thrawn Ascendancy: Chaos Rising](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising>)* in [[19 BBY]].
 [^Dark-Disciple-19]: *[Dark Disciple](<https://starwars.fandom.com/wiki/Dark_Disciple>)* (p. 10: "'For almost three standard years, this war has raged...'" /: "It had been less than a year since the [[Battle of Dathomir|slaughter]], and the wound was still fresh and raw." / p. 297: "It had been a long, excruciating few months.")
-[^Low-Red-Moon-date-20]: [Mike Chen](<https://starwars.fandom.com/wiki/Mike_Chen_(author)>) ([@mikechenwriter.bsky.social](https://bsky.app/profile/mikechenwriter.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky_(social_network%29) ([post](https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)): "Here's some macro-level stuff for you: The book takes place in two parts. The first part is 19 BBY, months after Order 66. The second part is 10 BBY, months before Solo. ND and Jaylen alternate POVs the entire book." ([backup link](https://web.archive.org/web/20250725205508/https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)) (screenshot)
+[^Low-Red-Moon-date-20]: [Mike Chen](<https://starwars.fandom.com/wiki/Mike_Chen_(author)>) ([@mikechenwriter.bsky.social](https://bsky.app/profile/mikechenwriter.bsky.social)) on [Bluesky](https://en.wikipedia.org/wiki/Bluesky) ([post](https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)): "Here's some macro-level stuff for you: The book takes place in two parts. The first part is 19 BBY, months after Order 66. The second part is 10 BBY, months before Solo. ND and Jaylen alternate POVs the entire book." ([backup link](https://web.archive.org/web/20250725205508/https://bsky.app/profile/mikechenwriter.bsky.social/post/3lusxuyn56s2p)) (screenshot)
 [^Greater-Good-21]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* places the main events of *[Thrawn Ascendancy: Greater Good](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Greater_Good>)* in [[18 BBY]].
 [^Wild-Space-22]: The *[Star Wars: Adventures in Wild Space](<https://starwars.fandom.com/wiki/Star_Wars:_Adventures_in_Wild_Space>)* books are set in [[18 BBY]] according to *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*.
 [^Ahsoka-23]: [*Ahsoka*](<https://starwars.fandom.com/wiki/Ahsoka_(novel)>) ("The new Empire was only a year old...")
@@ -415,4 +415,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Canon_kitaplar_okuma_listesi)
 
 - Related categories:
-- Future books
+- [Future books](<https://starwars.fandom.com/wiki/Category:Future_books>)

@@ -1,8 +1,8 @@
 ---
 title: "Armored Gloves"
 source: "https://starwars.fandom.com/wiki/Armored_Gloves"
-revision: 15698671
-archived: 2026-12-02
+revision: 15911330
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Gloves"
@@ -28,3 +28,7 @@ Armored Gloves
 
 [^LastCall-1]: *[Star Wars: Tales from the Galaxy's Edge – Last Call](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge_–_Last_Call>)*
 [^date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) to [[34 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%A2%E3%83%BC%E3%83%9E%E3%83%BC%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96)

@@ -3,8 +3,8 @@ title: "R-3PO"
 aliases:
   - "R-3P0"
 source: "https://starwars.fandom.com/wiki/R-3PO"
-revision: 15817918
-archived: 2026-12-02
+revision: 15912196
+archived: 2026-12-29
 categories:
   - "Category - 3PO-series protocol droids"
   - "Category - Alliance High Command personnel"
@@ -76,7 +76,7 @@ R-3PO was a background character in [*The Empire Strikes Back*](<https://starwar
 - ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800)
 
    *[ARTFX+](<https://starwars.fandom.com/wiki/ARTFX+>)* (Pack: [R-3PO](https://www.kotobukiya.co.jp/en/product/detail/p4934054903344))  (content now obsolete; [backup link](https://web.archive.org/web/20250211142759/https://www.kotobukiya.co.jp/en/product/detail/p4934054903344))
-- *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)* (Mentioned only)
+- *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
 - [Q-droid Star Wars](<https://starwars.fandom.com/wiki/Bandai>) (Pack: [R-3PO](https://www.bandai.co.jp/catalog/item.php?jan_cd=4549660292357000))  ([backup link](https://web.archive.org/web/20220810083458/https://www.bandai.co.jp/catalog/item.php?jan_cd=4549660292357000))
 
 ### Non-canon sources
@@ -90,7 +90,7 @@ R-3PO was a background character in [*The Empire Strikes Back*](<https://starwar
 [^ESB-3]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 [^Height-4]: *[Star Wars Character Encyclopedia: Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars_Character_Encyclopedia:_Updated_and_Expanded>)* states that all [[3PO-series protocol droid|3PO]] [[Protocol droid|protocol droids]] stand 1.67 [[Meter|meters]] tall. As ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800) *[ARTFX+](<https://starwars.fandom.com/wiki/ARTFX+>)* (Pack: [R-3PO](https://www.kotobukiya.co.jp/en/product/detail/p4934054903344))  (content now obsolete; [backup link](https://web.archive.org/web/20250211142759/https://www.kotobukiya.co.jp/en/product/detail/p4934054903344)) establishes that R-3PO is a 3PO unit, it must also stand 1.67 meters tall.
 [^Mass-5]: *[Star Wars Rebels: Head to Head](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Head_to_Head>)* states that all [[3PO-series protocol droid|3PO]] [[Protocol droid|protocol droids]] weigh 75 [[Kilogram|kilograms]]. As ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800) *[ARTFX+](<https://starwars.fandom.com/wiki/ARTFX+>)* (Pack: [R-3PO](https://www.kotobukiya.co.jp/en/product/detail/p4934054903344))  (content now obsolete; [backup link](https://web.archive.org/web/20250211142759/https://www.kotobukiya.co.jp/en/product/detail/p4934054903344)) establishes that R-3PO is a 3PO unit, it must also weigh 75 kilograms.
-[^KOTOBUKIYA-jp-6]: ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800) *[ARTFX+](<https://starwars.fandom.com/wiki/ARTFX+>)* (Pack: [R-3PO](https://www.kotobukiya.co.jp/en/product/detail/p4934054903344))  (content now obsolete; [backup link](https://web.archive.org/web/20250211142759/https://www.kotobukiya.co.jp/en/product/detail/p4934054903344)) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
+[^KOTOBUKIYA-jp-6]: ![Kotobukiya|60](https://static.wikia.nocookie.net/starwars/images/1/19/Kotobukiya.png/revision/latest/scale-to-width-down/800) *[ARTFX+](<https://starwars.fandom.com/wiki/ARTFX+>)* (Pack: [R-3PO](https://www.kotobukiya.co.jp/product/detail/p4934054903344))  (content now obsolete; [backup link](https://web.archive.org/web/20250310164753/https://www.kotobukiya.co.jp/product/detail/p4934054903344)) ([Japanese](https://en.wikipedia.org/wiki/Japanese_language) version)
 [^AEYNTK-7]: *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
 [^LSS-8]: *[LEGO Star Wars: The Skywalker Saga](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Skywalker_Saga>)*
 [^LEGO-9]: *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
@@ -99,7 +99,7 @@ R-3PO was a background character in [*The Empire Strikes Back*](<https://starwar
 
 In other languages
 
-- [Deutsch](https://www.jedipedia.net/wiki/R-3PO%23kanon)
+- [Deutsch](https://www.jedipedia.net/wiki/R-3PO)
 - [日本語](https://starwars.fandom.com/ja/wiki/R-3PO)
 - [polski](https://www.ossus.pl/biblioteka/R-3PO)
 - [português](https://starwars.fandom.com/pt/wiki/R-3PO)

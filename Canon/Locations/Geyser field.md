@@ -1,8 +1,8 @@
 ---
 title: "Geyser field"
 source: "https://starwars.fandom.com/wiki/Geyser_field"
-revision: 15909761
-archived: 2026-12-27
+revision: 15911533
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Tenoo locations"
@@ -26,6 +26,7 @@ The **geyser field** was a location in the [[Unidentified river (Tenoo)|river]] 
 ## Appearances
 
 - *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Nash's Race Day](<https://starwars.fandom.com/wiki/Nash's_Race_Day>)" (First appearance)
+- *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Skyring Soaring](<https://starwars.fandom.com/wiki/Skyring_Soaring>)"
 
 ## Notes and references
 

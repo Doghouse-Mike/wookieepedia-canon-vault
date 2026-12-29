@@ -8,8 +8,8 @@ aliases:
   - "Hanger"
   - "Landing pad"
 source: "https://starwars.fandom.com/wiki/Hangar"
-revision: 15887103
-archived: 2026-12-21
+revision: 15912823
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Spacecraft locations"
@@ -22,6 +22,11 @@ tags:
 ---
 **Other version:** [Legends](<https://starwars.fandom.com/wiki/Hangar/Legends>)
 
+> "*Pilots, return to the hangar. The exercise is complete.*"
+>
+> ―[[Lieutenant]] [[Galek]], to the [[First Order TIE fighter pilot|First Order TIE pilots]]
+>
+
 ![The hangars in housed X-wings and snowspeeders.|300](https://static.wikia.nocookie.net/starwars/images/a/ae/Stockpile-2026Promo.png/revision/latest/scale-to-width-down/800)
 
 > [!quote] Image text
@@ -29,16 +34,21 @@ tags:
 
 The hangars in [[Echo Base]] housed [[Alliance to Restore the Republic|Rebel Alliance]] X-wings and snowspeeders.
 
-> "*Pilots, return to the hangar. The exercise is complete.*"
->
-> ―[[Lieutenant]] [[Galek]], to the [[First Order TIE fighter pilot|First Order TIE pilots]]
->
+**Hangars**, also known as **docking bays** or **landing pads**, were areas for launching, landing, repairing, and refueling vehicles. They were located on [[Planet|planetary]] surfaces, [[Space station|space stations]],[^Episode-IV-2] and [[Starship|starships]] large enough to carry smaller ships, such as [[Shuttle|shuttles]], [[Freighter|freighters]],[^UltimateSW-3] [[Blockade frigate|blockade frigates]],[^Lesser-Evil-4] and [[Starfighter|starfighters]].[^UltimateSW-3] Hangars were also used to hold [[Repulsorcraft|repulsorcraft]], such as [[Speeder|speeders]].[^QueensBloom-5]
 
-**Hangars**, also known as **docking bays** or **landing pads**, were areas for launching, landing, repairing, and refueling vehicles. They were located on [[Planet|planetary]] surfaces, [[Space station|space stations]],[^Episode-IV-2] and [[Starship|starships]] large enough to carry smaller ships, such as [[Shuttle|shuttles]], [[Freighter|freighters]],[^UltimateSW-3] [[Blockade frigate|blockade frigates]],[^Lesser-Evil-4] and [[Starfighter|starfighters]]. Some ships like [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyers]] had a [[Tractor beam|tractor beam]] that could catch rebel ships and pull them into their hangar bays.[^UltimateSW-3]
+Some ships like [[Imperial-class Star Destroyer|*Imperial*-class Star Destroyers]] had a [[Tractor beam|tractor beam]] that could catch rebel ships and pull them into their hangar bays.[^UltimateSW-3] Some larger ships were designed to carry many other vessels. For example the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] used by the [[Galactic Republic]] could contain numerous starships and shuttles within its hangars.[^Episode-III-6]
 
-Some larger ships were designed to carry many other vessels. For example the [[Venator-class Star Destroyer|*Venator*-class Star Destroyer]] used by the [[Galactic Republic]] could contain numerous starships and shuttles within its hangars.[^Episode-III-5]
+## History
 
-The [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] *[[Liberty's Misrule]]*, formerly known as the *Annihilator*, used by [[Eleodie Maracavanya]]'s [[Sovereign Latitudes of Maracavanya]] pirate faction transformed one of the dreadnought's hangar bays into an encampment that was given several names, one of which was "[[Hangartown]]."[^Empire-s-End-6] The modified parts of the [[Galactic Empire]] [[Sail barge|sail barge]] *[[Galleon]]* had a hangar[^Descent-7] for launching the [[Skiff|skiffs]] to [[Mission to Celsor 3|hunt]] a [[Jakoosk|jakoosk]] on the [[Water|ice]] [[Moon|moon]] [[Celsor 3]].[^Hunt-on-Celsor-3-8]
+Hangars—whether they were found in ground installations, on [[Space station|space stations]],[^Episode-IV-2] or aboard [[Starship|starships]],[^Episode-III-6]—were used across galactic history as a means of storing and launching starships[^Episode-IV-2] and [[Repulsorcraft|repulsorcraft]].[^QueensBloom-5]
+
+![A hangar aboard the|300](https://static.wikia.nocookie.net/starwars/images/d/db/ImperialForces-2020Vader30.png/revision/latest/scale-to-width-down/800)
+
+A hangar aboard the *[[Executor]]*
+
+During the [[Nihil conflict|conflict]] between the [[Galactic Republic]] and [[Nihil]] [[Pirate|marauders]][^TFS-7] in [[230 BBY]][^Timelines-8] hangars were among the countless targets hit by the Nihil during the concurrent [[Attack on Aleen|attacks]] on the planets [[Aleen]], [[Japeal]], [[Tais Brabbo]], and [[Yeksom]], [[Attack on Japeal|each]] [[Attack on Tais Brabbo|of]], [[Attack on Yeksom|which]] entailed wide-scale, seemingly random, attacks in which hangars and other infrastructure were hit because the Nihil had been permitted by their [[Eye of the Nihil|Eye]], [[Marchion Ro]], to hit anything they so wished. Ro's standing orders, in fact, only forced the Nihil to permit some citizens to escape, with those refugees heading straight to the Republic's [[Starlight Beacon]], the docking bays of which became crowded as they arrived. Ro's attacks forced the Republic and [[Jedi Order]] to spread themselves thin and overcrowd Starlight Beacon, paving the way for its [[Destruction of Starlight Beacon|destruction]].[^TFS-7]
+
+During the late [[Galactic Civil War]], [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] *[[Liberty's Misrule]]*, formerly known as the *Annihilator*, was used by [[Eleodie Maracavanya]]'s [[Sovereign Latitudes of Maracavanya]] pirate faction. The faction transformed one of the [[Dreadnought|dreadnought]]'s hangar bays into an encampment that was given several names, one of which was "[[Hangartown]]."[^Empire-s-End-9] The modified parts of the [[Galactic Empire]] [[Sail barge|sail barge]] *[[Galleon]]* had a hangar[^Descent-10] for launching the [[Skiff|skiffs]] to [[Mission to Celsor 3|hunt]] a [[Jakoosk|jakoosk]] on the [[Water|ice]] [[Moon|moon]] [[Celsor 3]].[^Hunt-on-Celsor-3-11]
 
 ## Appearances
 
@@ -65,10 +75,13 @@ The [[Executor-class Star Dreadnought|*Executor*-class Star Dreadnought]] *[[Lib
 [^Episode-IV-2]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
 [^UltimateSW-3]: *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
 [^Lesser-Evil-4]: *[Thrawn Ascendancy: Lesser Evil](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Lesser_Evil>)*
-[^Episode-III-5]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
-[^Empire-s-End-6]: *[Aftermath: Empire's End](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End>)*
-[^Descent-7]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[Descent](<https://starwars.fandom.com/wiki/Descent_(episode)>)"
-[^Hunt-on-Celsor-3-8]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[Hunt on Celsor 3](<https://starwars.fandom.com/wiki/Hunt_on_Celsor_3>)"
+[^QueensBloom-5]: "[The Queen's Bloom](<https://starwars.fandom.com/wiki/The_Queen's_Bloom>)" — *[The High Republic: Tales of Light and Life](<https://starwars.fandom.com/wiki/The_High_Republic:_Tales_of_Light_and_Life>)*
+[^Episode-III-6]: >[*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
+[^TFS-7]: *[The High Republic: The Fallen Star](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Fallen_Star>)*
+[^Timelines-8]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
+[^Empire-s-End-9]: *[Aftermath: Empire's End](<https://starwars.fandom.com/wiki/Aftermath:_Empire's_End>)*
+[^Descent-10]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[Descent](<https://starwars.fandom.com/wiki/Descent_(episode)>)"
+[^Hunt-on-Celsor-3-11]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[Hunt on Celsor 3](<https://starwars.fandom.com/wiki/Hunt_on_Celsor_3>)"
 
 ## External links
 

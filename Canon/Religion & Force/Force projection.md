@@ -6,8 +6,8 @@ aliases:
   - "Projection"
   - "Similfuturus"
 source: "https://starwars.fandom.com/wiki/Force_projection"
-revision: 15812514
-archived: 2026-12-02
+revision: 15912646
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Force powers"
@@ -57,9 +57,9 @@ tags:
 
 The Force projection of Luke Skywalker fades after he deems his work to be done.
 
-Force projection[^Kylo-Ren-DB-5] required extreme concentration and focus.[^The-Last-Jedi-2] The Jedi poured their [[Living Force]] presence into the [[Cosmic Force]], allowing them to create a simulacrum of themselves and small objects over distances of several [[Light-year|light-years]].[^Battles-that-Changed-the-Galaxy-6] It was also possible to project several simulacra at the same time in the immediate vicinity of the caster.[^THR-6-7]
+Force projection[^Kylo-Ren-DB-5] required extreme concentration and focus.[^The-Last-Jedi-2] The Jedi poured their [[Living Force]] presence into the [[Cosmic Force]], allowing them to create a simulacrum of themselves and small objects over distances of several [[Light-year|light-years]].[^Battles-that-Changed-the-Galaxy-6]
 
-Using this power was extremely taxing; [[Ben Solo|Kylo Ren]] noted that [[Rey Skywalker|Rey]], whose power in the Force rivaled his own immense powers as a Skywalker, would die just by trying. Although [[Luke Skywalker]] maintained a projection for several minutes, giving all of himself to the Force to allow him to physically interact with his surroundings, the strain cost him his life.[^TROSVD-1][^The-Last-Jedi-2] Darth Sidious used this power to project himself from his throne room on the Death Star to Caranthanax B, where he was even able to use his enormously powerful force lightning through a phantom to engage Darth Vader in a battle and ultimately defeat him.[^Darth-Vader-2020-50-8]
+Using this power was extremely taxing; [[Ben Solo|Kylo Ren]] noted that [[Rey Skywalker|Rey]], whose power in the Force rivaled his own immense powers as a Skywalker, would die just by trying. Although [[Luke Skywalker]] maintained a projection for several minutes, giving all of himself to the Force to allow him to physically interact with his surroundings, the strain cost him his life.[^TROSVD-1][^The-Last-Jedi-2]
 
 The simulacrum, being only a projection and devoid of a body, allowed one to appear to perform seemingly impossible feats, such as being unscathed after taking a barrage of [[Blaster|blaster]] [[Laser|bolts]], stabbed at with a weapon, or disappearing from one position and reappearing in another. It also allowed one to project something other than one's true physical appearance, such as making oneself appear younger, or appearing to have an object not currently in one's possession, such as conjuring the image of possessing a specific lightsaber. Despite being otherwise immaterial, the user was at least capable of physical contact with others and could even fool advanced sensors and droids.[^The-Last-Jedi-2][^Battles-that-Changed-the-Galaxy-6]
 
@@ -77,7 +77,7 @@ The simulacrum, being only a projection and devoid of a body, allowed one to app
 
 Appearing via Force projection, Jedi Luke Skywalker delays Supreme Leader Kylo Ren's forces on Crait.
 
-The power of Force projection originated with the [[Fallanassi]] order.[^TROSVD-1] In [[34 ABY]],[^Date-Note-9] [[Jedi Master]] Luke Skywalker projected his appearance from [[Ahch-To]] to [[Crait]], where he confronted his nephew, Kylo Ren, during the [[Battle of Crait]]. The feat was so strenuous that it led to Skywalker's death, after which he became one with the Force. He carried a copy of [[Han Solo]]'s [[Han Solo's dice|dice]] with him that he left with [[General]] [[Leia Skywalker Organa Solo|Leia Organa]], who left them at the [[Crait outpost|old Rebel base]] on the [[Planet|planet]]. Ren discovered the dice, which disappeared shortly after Skywalker's death.[^The-Last-Jedi-2]
+The power of Force projection originated with the [[Fallanassi]] order.[^TROSVD-1] In [[34 ABY]],[^Date-Note-7] [[Jedi Master]] Luke Skywalker projected his appearance from [[Ahch-To]] to [[Crait]], where he confronted his nephew, Kylo Ren, during the [[Battle of Crait]]. The feat was so strenuous that it led to Skywalker's death, after which he became one with the Force. He carried a copy of [[Han Solo]]'s [[Han Solo's dice|dice]] with him that he left with [[General]] [[Leia Skywalker Organa Solo|Leia Organa]], who left them at the [[Crait outpost|old Rebel base]] on the [[Planet|planet]]. Ren discovered the dice, which disappeared shortly after Skywalker's death.[^The-Last-Jedi-2]
 
 Skywalker's ability to project himself became known in the wider galaxy after his death,[^Spark-of-the-Resistance-4] so the story of his stand against tyranny spread hope[^The-Last-Jedi-2] as the First Order invaded.[^TROSVD-1] Though some believed in Skywalker's power, others—such as [[First Order]] [[Commander]] [[Branwayne Spiftz]]—saw it as nothing more than a myth; Spiftz referred to the ability mockingly while chastising [[Lieutenant]] [[Aderat]] over the "disappearing" [[Minfar]] resistance fighters.[^Spark-of-the-Resistance-4]
 
@@ -88,7 +88,7 @@ Skywalker's ability to project himself became known in the wider galaxy after hi
 > ―Rian Johnson
 >
 
-Force projection first appeared in *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) film [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>), the second installment of the *Star Wars* [sequel trilogy](<https://starwars.fandom.com/wiki/Sequel_trilogy>).[^The-Last-Jedi-2] [Dopplegänger](<https://starwars.fandom.com/wiki/Dopplegänger>) was originally introduced in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity in [*Dark Empire* 5](<https://starwars.fandom.com/wiki/Dark_Empire_5>), which was authored by [Tom Veitch](<https://starwars.fandom.com/wiki/Tom_Veitch>), penciled by [Cam Kennedy](<https://starwars.fandom.com/wiki/Cam_Kennedy>),[^Dark-Empire-5-10] and released on [August 18](<https://starwars.fandom.com/wiki/August_18>), [1992](<https://starwars.fandom.com/wiki/1992>).[^Publication-1-11] Force projection's alternate name of *Similfuturus*, introduced in the [2019](<https://starwars.fandom.com/wiki/2019>) reference book *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)* by [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>),[^TROSVD-1] was first used in Legends as an alternate name for the dopplegänger ability.[^Jedi-Path-12]
+Force projection first appeared in *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the [2017](<https://starwars.fandom.com/wiki/2017>) film [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>), the second installment of the *Star Wars* [sequel trilogy](<https://starwars.fandom.com/wiki/Sequel_trilogy>).[^The-Last-Jedi-2] [Dopplegänger](<https://starwars.fandom.com/wiki/Dopplegänger>) was originally introduced in the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity in [*Dark Empire* 5](<https://starwars.fandom.com/wiki/Dark_Empire_5>), which was authored by [Tom Veitch](<https://starwars.fandom.com/wiki/Tom_Veitch>), penciled by [Cam Kennedy](<https://starwars.fandom.com/wiki/Cam_Kennedy>),[^Dark-Empire-5-8] and released on [August 18](<https://starwars.fandom.com/wiki/August_18>), [1992](<https://starwars.fandom.com/wiki/1992>).[^Publication-1-9] Force projection's alternate name of *Similfuturus*, introduced in the [2019](<https://starwars.fandom.com/wiki/2019>) reference book *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)* by [Pablo Hidalgo](<https://starwars.fandom.com/wiki/Pablo_Hidalgo>),[^TROSVD-1] was first used in Legends as an alternate name for the dopplegänger ability.[^Jedi-Path-10]
 
 In a special feature called *Balance of the Force*, [Rian Johnson](<https://starwars.fandom.com/wiki/Rian_Johnson>) explained that, although he had imagined a scenario where Luke would be present on Crait and would accomplish incredible feats with the Force, he didn't want the Force to be reduced to a mere superpower. Instead, he wanted to find a way for Luke to beat Kylo Ren without causing him physical harm. Using the same approach he had employed for Rey and Ren with the [[Force-bond]], he used the Force projection as a way to allow Luke a final, intimate confrontation with Ren.[^The-Last-Jedi-2]
 
@@ -96,7 +96,6 @@ In a special feature called *Balance of the Force*, [Rian Johnson](<https://star
 
 - *[Star Wars: Force Arena](<https://starwars.fandom.com/wiki/Star_Wars:_Force_Arena>)*
 - *[The High Republic: The Eye of Darkness](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Eye_of_Darkness>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_The_Eye_of_Darkness_(audiobook)>)) (Mentioned only)
-- [*The High Republic* (2023) 6](<https://starwars.fandom.com/wiki/The_High_Republic_(2023)_6>)
 - *[The Skywalker Saga](<https://starwars.fandom.com/wiki/The_Skywalker_Saga>)*
 - [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>) (First appearance)
 - *[Star Wars: The Last Jedi: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi:_Expanded_Edition_(audiobook)>))
@@ -105,6 +104,7 @@ In a special feature called *Balance of the Force*, [Rian Johnson](<https://star
 - [*Star Wars: The Last Jedi* Graphic Novel Adaptation](<https://starwars.fandom.com/wiki/Star_Wars:_The_Last_Jedi_Graphic_Novel_Adaptation>)
 - [*The Last Jedi* Read-Along Storybook and CD](<https://starwars.fandom.com/wiki/The_Last_Jedi_Read-Along_Storybook_and_CD>)
 - [*The Last Jedi Adaptation* 6](<https://starwars.fandom.com/wiki/The_Last_Jedi_Adaptation_6>)
+- [*Darth Vader* (2020) 50](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_50>)
 - *[Spark of the Resistance](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance>)* (and [audiobook](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance_(audiobook)>)) (Mentioned only)
 - *[Star Wars: The Rise of Skywalker: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_Expanded_Edition>)* (and [audiobook](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_Expanded_Edition_(audiobook)>)) (Mentioned only)
 
@@ -138,12 +138,10 @@ In a special feature called *Balance of the Force*, [Rian Johnson](<https://star
 [^Spark-of-the-Resistance-4]: *[Spark of the Resistance](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance>)*
 [^Kylo-Ren-DB-5]: [Supreme Leader Kylo Ren](https://www.starwars.com/databank/kylo-ren) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210410082336/https://www.starwars.com/databank/kylo-ren))
 [^Battles-that-Changed-the-Galaxy-6]: *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
-[^THR-6-7]: [*The High Republic* (2023) 6](<https://starwars.fandom.com/wiki/The_High_Republic_(2023)_6>)
-[^Darth-Vader-2020-50-8]: [*Darth Vader* (2020) 50](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_50>)
-[^Date-Note-9]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* places the events of [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>) in [[34 ABY]]. [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>) takes place immediately after the end of *The Force Awakens*.
-[^Dark-Empire-5-10]: [*Dark Empire* 5](<https://starwars.fandom.com/wiki/Dark_Empire_5>)
-[^Publication-1-11]: [Star Wars: Dark Empire (1991) #5](https://www.marvel.com/comics/issue/54061/star_wars_dark_empire_1991_5) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20170703112549/https://www.marvel.com/comics/issue/54061/star_wars_dark_empire_1991_5))
-[^Jedi-Path-12]: *[Star Wars: The Jedi Path](<https://starwars.fandom.com/wiki/Star_Wars:_The_Jedi_Path>)*
+[^Date-Note-7]: *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* places the events of [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>) in [[34 ABY]]. [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>) takes place immediately after the end of *The Force Awakens*.
+[^Dark-Empire-5-8]: [*Dark Empire* 5](<https://starwars.fandom.com/wiki/Dark_Empire_5>)
+[^Publication-1-9]: [Star Wars: Dark Empire (1991) #5](https://www.marvel.com/comics/issue/54061/star_wars_dark_empire_1991_5) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20170703112549/https://www.marvel.com/comics/issue/54061/star_wars_dark_empire_1991_5))
+[^Jedi-Path-10]: *[Star Wars: The Jedi Path](<https://starwars.fandom.com/wiki/Star_Wars:_The_Jedi_Path>)*
 
 In other languages
 

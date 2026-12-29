@@ -1,8 +1,8 @@
 ---
 title: "Grease"
 source: "https://starwars.fandom.com/wiki/Grease"
-revision: 15812920
-archived: 2026-12-02
+revision: 15911609
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Liquids"
@@ -15,7 +15,7 @@ tags:
 
 **Grease** was a lubricant.[^CT-1]
 
-[[Bantha grease]] was a kind of grease created and sold by the [[Rouge Beauty Company]].[^TVoSD-2]
+[[Bantha grease]] was a kind of grease created and sold by the [[Rouge Beauty Company]].[^TVoSD-2] Another type of grease was [[Thread grease|thread grease]]. It was used aboard the *[[Millennium Falcon]]*.[^Smugglers-Guide-3]
 
 ## Appearances
 
@@ -24,12 +24,14 @@ tags:
 
 ## Sources
 
+- *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
 - *[Star Wars: The Lightsaber Collection](<https://starwars.fandom.com/wiki/Star_Wars:_The_Lightsaber_Collection>)*
 
 ## Notes and references
 
 [^CT-1]: *[The High Republic: Race to Crashpoint Tower](<https://starwars.fandom.com/wiki/The_High_Republic:_Race_to_Crashpoint_Tower>)*
 [^TVoSD-2]: *[The Vow of Silver Dawn](<https://starwars.fandom.com/wiki/The_Vow_of_Silver_Dawn>)*
+[^Smugglers-Guide-3]: *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Emperor's Fist"
 source: "https://starwars.fandom.com/wiki/Emperor's_Fist"
-revision: 15892757
-archived: 2026-12-21
+revision: 15912825
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Dark side titles"
@@ -119,6 +119,7 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 - [*This is Obi-Wan*](<https://starwars.fandom.com/wiki/This_is_Obi-Wan>) — *[Star Wars: Meet the Galactic Heroes](<https://starwars.fandom.com/wiki/Star_Wars:_Meet_the_Galactic_Heroes>)*
 - [*Age of Rebellion - Darth Vader* 1](<https://starwars.fandom.com/wiki/Age_of_Rebellion_-_Darth_Vader_1>) (First described)
 - [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>) (First appearance)
+- *[Terror on Mustafar](<https://starwars.fandom.com/wiki/Terror_on_Mustafar>)*
 - [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 - "[Fake It Till You Make It](<https://starwars.fandom.com/wiki/Fake_It_Till_You_Make_It>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)* (and [audiobook](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back_(audiobook)>)) (First identified as Emperor's Fist)
 - [*Darth Vader* (2020) 24](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_24>)
@@ -132,7 +133,7 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 
 ## Notes and references
 
-[^Vader-1]: [*Age of Rebellion - Darth Vader* 1](<https://starwars.fandom.com/wiki/Age_of_Rebellion_-_Darth_Vader_1>)
+| [^Vader-1]: [*Age of Rebellion - Darth Vader* 1](<https://starwars.fandom.com/wiki/Age_of_Rebellion_-_Darth_Vader_1>)
 [^Darth-Vader-24-2]: [*Darth Vader* (2020) 24](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_24>)
 [^FACPOV-ESB-3]: "[Fake It Till You Make It](<https://starwars.fandom.com/wiki/Fake_It_Till_You_Make_It>)" — *[From a Certain Point of View: The Empire Strikes Back](<https://starwars.fandom.com/wiki/From_a_Certain_Point_of_View:_The_Empire_Strikes_Back>)*
 [^ShadowFall-4]: *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)*
@@ -164,7 +165,8 @@ The position of "Emperor's Fist" first appeared through Darth Vader himself in [
 [^Darth-Vader-50-30]: [*Darth Vader* (2020) 50](<https://starwars.fandom.com/wiki/Darth_Vader_(2020)_50>)
 [^Episode-VI-31]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
 [^ANH-32]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
-[^AgeMarvelPage-33]: [Star Wars: Age Of Rebellion - Darth Vader (2019) #1](https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190627040545/https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1))
+[^AgeMarvelPage-33]: [Star Wars: Age Of Rebellion - Darth Vader (2019) #1](https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190627040545/https://www.marvel.com/comics/issue/73001/star_wars_age_of_rebellion_-_darth_vader_2019_1)) |
+| --- |
 
 ## External links
 

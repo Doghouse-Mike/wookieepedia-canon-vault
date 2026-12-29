@@ -1,8 +1,8 @@
 ---
 title: "Vent Cooldown Gloves"
 source: "https://starwars.fandom.com/wiki/Vent_Cooldown_Gloves"
-revision: 15724356
-archived: 2026-12-03
+revision: 15911327
+archived: 2026-12-29
 categories:
   - "Category - Canon articles"
   - "Category - Gloves"
@@ -24,3 +24,7 @@ tags:
 
 [^LastCall-1]: *[Star Wars: Tales from the Galaxy's Edge – Last Call](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_from_the_Galaxy's_Edge_–_Last_Call>)*
 [^date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) to [[34 ABY]].
+
+In other languages
+
+- [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%99%E3%83%B3%E3%83%88%E3%83%BB%E3%82%AF%E3%83%BC%E3%83%AB%E3%83%80%E3%82%A6%E3%83%B3%E3%83%BB%E3%82%B0%E3%83%AD%E3%83%BC%E3%83%96)
