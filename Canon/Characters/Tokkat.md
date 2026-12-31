@@ -1,8 +1,8 @@
 ---
 title: "Tokkat"
 source: "https://starwars.fandom.com/wiki/Tokkat"
-revision: 15759272
-archived: 2026-12-03
+revision: 15913457
+archived: 2026-12-31
 categories:
   - "Category - Bright Tree tribe"
   - "Category - Canon articles"
@@ -110,8 +110,7 @@ At twenty-two years old, Apostolos filmed scenes in both the Ewok village set an
 
 ## Sources
 
-
-   [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Picture only)
+- [Ewoks](https://web.archive.org/web/20140107015757/http://starwars.com/explore/encyclopedia/groups/ewoks) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/ewoks) is defunct) (Picture only)
 - [*Star Wars* Force Attax](<https://starwars.fandom.com/wiki/Star_Wars_Force_Attax>) — [*The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars_Force_Attax:_The_Force_Awakens>) Card: [Tokkat](https://www.tcdb.com/ViewCard.cfm/sid/122192/cid/8287758/2016-Topps-Force-Attax-Star-Wars-The-Force-Awakens-30-Tokkat) ([backup link](https://web.archive.org/web/20250415095110/https://www.tcdb.com/ViewCard.cfm/sid/122192/cid/8287758/2016-Topps-Force-Attax-Star-Wars-The-Force-Awakens-30-Tokkat))
 - [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [Base Series 4](https://starwarscardtrader.fandom.com/wiki/Base_Series_4), Card: [Tokkat](https://starwarscardtrader.fandom.com/wiki/Tokkat_-_Base_Series_4) (First identified as Tokkat)
 - [We Love *Forces of Destiny* Season 2 - Part 3](https://www.starwars.com/news/we-love-forces-of-destiny-season-2-part-3) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20190909190834/https://www.starwars.com/news/we-love-forces-of-destiny-season-2-part-3))
@@ -124,6 +123,7 @@ At twenty-two years old, Apostolos filmed scenes in both the Ewok village set an
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 
 ## Notes and references

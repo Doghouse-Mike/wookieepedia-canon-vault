@@ -7,8 +7,8 @@ aliases:
   - "Maximillian Veers"
   - "Veers"
 source: "https://starwars.fandom.com/wiki/Maximilian_Veers"
-revision: 15909530
-archived: 2026-12-25
+revision: 15913461
+archived: 2026-12-31
 categories:
   - "Category - Blizzard Force personnel"
   - "Category - Canon articles"
@@ -242,6 +242,7 @@ Maximilian Veers appears as the main antagonist in the 2015 [LEGO *Star Wars*](<
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 
 ## Notes and references

@@ -4,8 +4,8 @@ aliases:
   - "Snap Wexley"
   - "Temmin"
 source: "https://starwars.fandom.com/wiki/Temmin_Wexley"
-revision: 15820463
-archived: 2026-12-03
+revision: 15913464
+archived: 2026-12-31
 categories:
   - "Category - Akivans"
   - "Category - Black Squadron (Resistance) personnel"
@@ -504,6 +504,7 @@ Temmin Wexley first appeared in the [2015](<https://starwars.fandom.com/wiki/201
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 

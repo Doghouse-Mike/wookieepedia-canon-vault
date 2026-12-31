@@ -1,8 +1,8 @@
 ---
 title: "Bathoris system"
 source: "https://starwars.fandom.com/wiki/Bathoris_system"
-revision: 15702136
-archived: 2026-12-02
+revision: 15913662
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Star systems in the Inner Rim"
@@ -44,4 +44,4 @@ The **Bathoris system** was an [[Outer Rim Territories]][^Pathfinders-3-1] [[Sta
 [^The-Gilded-Cage-2]: "[The Gilded Cage](<https://starwars.fandom.com/wiki/The_Gilded_Cage>)" — *[Dark Legends](<https://starwars.fandom.com/wiki/Dark_Legends>)*
 [^Pathfinders-2-3]: [*The High Republic Adventures – Pathfinders* 2](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_2>)
 [^Appendix-4]: [Star Systems of the Galaxy](<https://starwars.fandom.com/wiki/Star_Systems_of_the_Galaxy>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([current version](https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([backup link](https://web.archive.org/web/20251013215033/https://cdnvideo.dolimg.com/cdn_assets/02834527f17e4165d39a069a88161e5e330cd883.pdf)) ([previous version](https://web.archive.org/web/20251011065138/https://cdnvideo.dolimg.com/cdn_assets/ff2066584bf86e5376fdfc3b26f0479b8795c403.pdf))
-[^Date-5]: The events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]].
+[^Date-5]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]]. Therefore, the events of the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries must occur around [[362 BBY]].

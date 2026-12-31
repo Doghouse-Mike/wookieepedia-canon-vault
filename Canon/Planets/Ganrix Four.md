@@ -1,8 +1,8 @@
 ---
 title: "Ganrix Four"
 source: "https://starwars.fandom.com/wiki/Ganrix_Four"
-revision: 15769711
-archived: 2026-12-02
+revision: 15913668
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Terrestrial astronomical objects"
@@ -37,6 +37,6 @@ Ganrix Four was mentioned in flashbacks in the [fifth issue](<https://starwars.f
 ## Notes and references
 
 [^Pathfinders-5-1]: [*The High Republic Adventures – Pathfinders* 5](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_5>)
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]]. Therefore, the events of the [*The High Republic Adventures – Pathfinders* 5](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_5>) must occur around [[362 BBY]].
 [^Pathfinders-4-3]: [*The High Republic Adventures – Pathfinders* 4](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_4>)
 [^Dark-Horse-4]: [Star Wars: The High Republic Adventures--Pathfinders #5](https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5) on [Dark Horse Comics](<https://starwars.fandom.com/wiki/Dark_Horse_Comics>)' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260523051611/https://www.darkhorse.com/comics/3017-567/star-wars-the-high-republic-adventures-pathfinders-5))

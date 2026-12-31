@@ -1,8 +1,8 @@
 ---
 title: "Brigade"
 source: "https://starwars.fandom.com/wiki/Brigade"
-revision: 15116862
-archived: 2026-12-02
+revision: 15913488
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Organizational military units"
@@ -47,7 +47,7 @@ During the [[Imperial Era]], the rebellious factions against the [[Galactic Empi
 ## Notes and references
 
 [^Battlefront-II-1]: *[Star Wars Battlefront II](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront_II>)*
-[^SWE-Tion-Medon-2]:  [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
+[^SWE-Tion-Medon-2]: [Tion Medon](https://web.archive.org/web/20140115052541/http://starwars.com/explore/encyclopedia/characters/tionmedon) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/tionmedon) is defunct)
 [^The-End-Battalions-3]: "[The End of the Clone Wars](<https://starwars.fandom.com/wiki/The_End_of_the_Clone_Wars>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (Original French text: "Par conséquent, la flotte de Destroyers stellaires et les bataillons de soldats clones qui accompagnèrent le Général Kenobi sur Utapau étaient trois fois plus importants que le contingent qui aurait été déployé en temps normal pour prendre un petit système stellaire.")
 [^HC-21-4]: [*Star Wars Helmet Collection*: Kylo Ren](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_21>) Databank A-Z: Greedo–Gundarks
 [^Death-Trap-5]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Death Trap](<https://starwars.fandom.com/wiki/Death_Trap>)"
@@ -61,3 +61,6 @@ In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Brigada)
 - [Türkçe](https://starwarsturkiye.com/wiki/Tugay)
+
+- Related categories:
+- [Brigades](<https://starwars.fandom.com/wiki/Category:Brigades>)

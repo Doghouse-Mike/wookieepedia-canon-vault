@@ -4,8 +4,8 @@ aliases:
   - "Admiral Raddus"
   - "General Raddus"
 source: "https://starwars.fandom.com/wiki/Raddus"
-revision: 15887194
-archived: 2026-12-21
+revision: 15913427
+archived: 2026-12-31
 categories:
   - "Category - Alliance Fleet admirals"
   - "Category - Alliance High Command personnel"
@@ -455,6 +455,7 @@ The [August 2](<https://starwars.fandom.com/wiki/August_2>), 2017[^Marvel-82] [f
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Visual_Dictionary,_New_Edition>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[LEGO Star Wars Visual Dictionary Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Visual_Dictionary_Updated_Edition>)*
@@ -541,7 +542,7 @@ The [August 2](<https://starwars.fandom.com/wiki/August_2>), 2017[^Marvel-82] [f
 [^Green-Squadron-77]: [LEGO Star Wars Mini Movies](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Movie_Short>): [A-wing Challenge](https://www.youtube.com/watch?v=IyTV39IbcdA) on the official [LEGO](<https://starwars.fandom.com/wiki/The_LEGO_Group>) [YouTube channel](https://www.youtube.com/c/LEGO) ([backup link](https://web.archive.org/web/20241006164528/https://www.youtube.com/watch?v=IyTV39IbcdA))
 [^Red-Squadron-78]: [LEGO Star Wars Mini Movies](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Movie_Short>): [X-wing Challenge](https://www.youtube.com/watch?v=TLNL-H4NsY4) on the official [LEGO](<https://starwars.fandom.com/wiki/The_LEGO_Group>) [YouTube channel](https://www.youtube.com/c/LEGO) ([backup link](https://web.archive.org/web/20241006164348/https://www.youtube.com/watch?v=TLNL-H4NsY4))
 [^LEGOPAIRS-79]: [Find the pairs](https://web.archive.org/web/20211022205051/https://www.lego.com/en-us/kids/star-wars/find-the-pairs) on [LEGO](<https://starwars.fandom.com/wiki/The_LEGO_Group>)'s [official website](https://www.lego.com)  ([original link](https://www.lego.com/en-us/kids/star-wars/find-the-pairs) is obsolete)
-[^X-wing-date-80]: [Star Wars Build your own X-wing | 1:18 Model on De Agostini Model Space](https://www.model-space.com/us/build-star-wars-x-wing-model.html) on [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [Model Space website](https://web.archive.org/web/20200922003406/https://www.model-space.com/gb/) ([backup link](https://web.archive.org/web/20180819033322/https://www.model-space.com/us/build-star-wars-x-wing-model.html)) indicates that issues of *[Star Wars: Build Your Own X-Wing](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_X-Wing>)* was shipped in sets of four every month starting in [August](<https://starwars.fandom.com/wiki/August>) [2018](<https://starwars.fandom.com/wiki/2018>). Thus issue 90 was released in [June](<https://starwars.fandom.com/wiki/June>) [2020](<https://starwars.fandom.com/wiki/2020>).
+[^X-wing-date-80]: [Star Wars Build your own X-wing | 1:18 Model on De Agostini Model Space](https://www.model-space.com/us/build-star-wars-x-wing-model.html) on [DeAgostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [Model Space website](https://web.archive.org/web/20200922003406/https://www.model-space.com/gb/) ([backup link](https://web.archive.org/web/20180819033322/https://www.model-space.com/us/build-star-wars-x-wing-model.html)) indicates that issues of *[Star Wars: Build Your Own X-Wing](<https://starwars.fandom.com/wiki/Star_Wars:_Build_Your_Own_X-Wing>)* was shipped in sets of four every month starting in [August](<https://starwars.fandom.com/wiki/August>) [2018](<https://starwars.fandom.com/wiki/2018>). Thus issue 90 was released in [June](<https://starwars.fandom.com/wiki/June>) [2020](<https://starwars.fandom.com/wiki/2020>).
 [^USWNE-SWE-81]: *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)* uses the phrase "en route." This detail was removed in the [2024](<https://starwars.fandom.com/wiki/2024>) updated edition, *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*.
 [^Marvel-82]: [Star Wars: Rogue One Adaptation (2017) #5](https://www.marvel.com/comics/issue/64287/star_wars_rogue_one_adaptation_2017_5) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20190523022344/https://www.marvel.com/comics/issue/64287/star_wars_rogue_one_adaptation_2017_5))
 [^ANH-83]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)

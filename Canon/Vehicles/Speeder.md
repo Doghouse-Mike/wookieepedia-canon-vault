@@ -3,8 +3,8 @@ title: "Speeder"
 aliases:
   - "Speeders"
 source: "https://starwars.fandom.com/wiki/Speeder"
-revision: 15910135
-archived: 2026-12-27
+revision: 15913901
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Repulsorcraft types"
@@ -30,6 +30,9 @@ tags:
 ### Non-canon appearances
 
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[The Maker of Zoh](<https://starwars.fandom.com/wiki/The_Maker_of_Zoh>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[Reindeer Walker](<https://starwars.fandom.com/wiki/Reindeer_Walker>)"
 - *[The LEGO Star Wars Holiday Special](<https://starwars.fandom.com/wiki/The_LEGO_Star_Wars_Holiday_Special>)*
 - "[Even a Mandalorian Needs Help](<https://starwars.fandom.com/wiki/Even_a_Mandalorian_Needs_Help>)" — *[Hasbro Star Wars Mission Fleet](<https://starwars.fandom.com/wiki/Hasbro_Star_Wars_Mission_Fleet>)*

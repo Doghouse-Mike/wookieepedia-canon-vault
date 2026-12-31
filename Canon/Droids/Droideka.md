@@ -5,8 +5,8 @@ aliases:
   - "Destroyer droid"
   - "Droidekas"
 source: "https://starwars.fandom.com/wiki/Droideka"
-revision: 15911892
-archived: 2026-12-29
+revision: 15913888
+archived: 2026-12-31
 categories:
   - "Category - Battle droid models"
   - "Category - Canon articles"
@@ -141,6 +141,9 @@ A massive, [golden-plated droideka model](<https://starwars.fandom.com/wiki/Unid
    *[LEGO Star Wars: Droid Tales](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Droid_Tales>)* — "[Exit from Endor](<https://starwars.fandom.com/wiki/Exit_from_Endor>)" (In flashback(s))
 - [*LEGO Star Wars: Revenge of the Sith* picture book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Revenge_of_the_Sith_(Scholastic)>)
 - *[Disney Infinity 3.0](<https://starwars.fandom.com/wiki/Disney_Infinity_3.0>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Gift of Giving](<https://starwars.fandom.com/wiki/The_Gift_of_Giving>)" — [*LEGO Star Wars* 78](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_78>)

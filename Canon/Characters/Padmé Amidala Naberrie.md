@@ -19,8 +19,8 @@ aliases:
   - "Senator Padme Amidala"
   - "Senator Padmé Amidala"
 source: "https://starwars.fandom.com/wiki/Padmé_Amidala_Naberrie"
-revision: 15910811
-archived: 2026-12-27
+revision: 15913224
+archived: 2026-12-31
 categories:
   - "Category - Apprentice Legislators"
   - "Category - Canon articles"
@@ -1130,6 +1130,7 @@ Johnston considered Sabé one of the only things in her life that was completely
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars: Build Your Own Adventure: Galactic Missions](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Build_Your_Own_Adventure:_Galactic_Missions>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)

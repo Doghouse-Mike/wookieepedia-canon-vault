@@ -1,14 +1,14 @@
 ---
 title: "Keeto"
 source: "https://starwars.fandom.com/wiki/Keeto"
-revision: 15794825
-archived: 2026-12-02
+revision: 15913569
+archived: 2026-12-31
 categories:
   - "Category - Anzellans"
   - "Category - Canon articles"
   - "Category - Droidsmiths"
   - "Category - Individuals of unspecified gender"
-  - "Category - Individuals with unspecified pronouns"
+  - "Category - Individuals with he - him pronouns"
 skin_color:
   - "Brown"
 continuity: "Canon"
@@ -25,18 +25,19 @@ tags:
 > | Born | c. [[25 BBY]][^Birth-1] |
 > | **Descriptive information** | |
 > | Species | [[Anzellan]][^Getty-2] |
-> | Height | 0.25 [[Meter\|meters]] (10 in)[^MandoVG-3] |
-> | Hair color | [[Color\|Gray]][^The-Apostate-4] |
-> | Eye color | Black[^The-Apostate-4] |
-> | Skin color | Brown[^The-Apostate-4] |
+> | Pronouns | He/him[^Nightmare-on-Nevarro-3] |
+> | Height | 0.25 [[Meter\|meters]] (10 in)[^MandoVG-4] |
+> | Hair color | [[Color\|Gray]][^The-Apostate-5] |
+> | Eye color | Black[^The-Apostate-5] |
+> | Skin color | Brown[^The-Apostate-5] |
 > | **Chronological & political information** | |
-> | Affiliation(s) | [[Anzellan Droidsmiths]][^The-Apostate-4] |
+> | Affiliation(s) | [[Anzellan Droidsmiths]][^The-Apostate-5] |
 
 **Keeto** was an [[Anzellan]] who accompanied the Anzellans [[Bai]] and [[Clang]] and the [[Youngling|youngling]] [[Din Grogu]] during the [[New Republic Era]].[^Getty-2]
 
 ## Behind the scenes
 
-Keeto was created for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) show *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)*.[^The-Apostate-4]
+Keeto was created for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) show *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)*.[^The-Apostate-5]
 
 ## Appearances
 
@@ -71,8 +72,9 @@ Keeto was created for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) 
 
 [^Birth-1]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)* depicts the state of [[The galaxy|the galaxy]] during the events of [Seasons One](<https://starwars.fandom.com/wiki/The_Mandalorian_Season_One>) through [Three](<https://starwars.fandom.com/wiki/The_Mandalorian_Season_Three>) of *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)*, which take place in [[9 ABY]] per the reasoning here. *Star Wars: The Mandalorian Visual Guide* states that [[Minch]], Keeto, and [[Bai]] are thirty-four during the events of *The Mandalorian*. Therefore, they must have been [[Reproduction|born]] around [[25 BBY]].
 [^Getty-2]: [THND-FF-000192](https://dam.gettyimages.com/thewaltdisneystudios/allaccess/#!asset/4w3whk46tntpq6sj8qhs7k9q) by [The Walt Disney Studios](<https://starwars.fandom.com/wiki/The_Walt_Disney_Company>) on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([September 22](<https://starwars.fandom.com/wiki/September_22>), [2025](<https://starwars.fandom.com/wiki/2025>)) ([backup link](https://ghostarchive.org/archive/IzUJl))
-[^MandoVG-3]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
-[^The-Apostate-4]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 17: The Apostate](<https://starwars.fandom.com/wiki/Chapter_17:_The_Apostate>)"
+[^Nightmare-on-Nevarro-3]: *[The Mandalorian and Grogu: Nightmare on Nevarro](<https://starwars.fandom.com/wiki/The_Mandalorian_and_Grogu:_Nightmare_on_Nevarro>)*
+[^MandoVG-4]: *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
+[^The-Apostate-5]: ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 17: The Apostate](<https://starwars.fandom.com/wiki/Chapter_17:_The_Apostate>)"
 
 ## External links
 

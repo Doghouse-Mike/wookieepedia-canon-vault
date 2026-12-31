@@ -1,8 +1,8 @@
 ---
 title: "Teedo (Niima Outpost)"
 source: "https://starwars.fandom.com/wiki/Teedo_(Niima_Outpost)"
-revision: 15764797
-archived: 2026-12-03
+revision: 15913447
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Individuals with he - him pronouns"
@@ -78,6 +78,7 @@ Teedo is portrayed by [Kiran Shah](<https://starwars.fandom.com/wiki/Kiran_Shah>
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 

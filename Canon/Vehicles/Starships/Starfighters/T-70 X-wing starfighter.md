@@ -3,8 +3,8 @@ title: "T-70 X-wing starfighter"
 aliases:
   - "T-70 X-wing fighter"
 source: "https://starwars.fandom.com/wiki/T-70_X-wing_starfighter"
-revision: 15895334
-archived: 2026-12-21
+revision: 15913874
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Incom-FreiTek products"
@@ -179,6 +179,9 @@ Concept art for the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) televi
 - [*LEGO Star Wars: The Force Awakens* DK Reader](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens_(DK_Readers)>)
 - *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
 - *[LEGO Star Wars: Rebel Princess](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebel_Princess>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Escape of BB-8](<https://starwars.fandom.com/wiki/The_Escape_of_BB-8>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[No Time to Spare](<https://starwars.fandom.com/wiki/No_Time_to_Spare>)" — [*LEGO Star Wars* 41](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_41>)

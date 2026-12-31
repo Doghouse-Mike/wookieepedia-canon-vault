@@ -1,8 +1,8 @@
 ---
 title: "Mission to Hoth (Rebel Alliance)"
 source: "https://starwars.fandom.com/wiki/Mission_to_Hoth_(Rebel_Alliance)"
-revision: 15505560
-archived: 2026-12-02
+revision: 15913426
+archived: 2026-12-31
 categories:
   - "Category - Battles of Hoth"
   - "Category - Canon articles"
@@ -35,3 +35,7 @@ Between [[3 ABY]] and [[4 ABY]],[^Date-3] the [[Alliance to Restore the Republic
 [^SW36-1]: [*Star Wars* (2020) 36](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_36>)
 [^FCBD-2]: "[Return to Echo Base](<https://starwars.fandom.com/wiki/Return_to_Echo_Base>)" — [Free Comic Book Day 2024: *Star Wars* 1](<https://starwars.fandom.com/wiki/Free_Comic_Book_Day_2024:_Star_Wars_1>)
 [^Date-3]: The events of "Return to Echo Base" take place after the [[Escape from Cloud City]] and before the [[Rescue of Han Solo]], which are dated to [[3 ABY]] and [[4 ABY]], respectively, by *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*.
+
+In other languages
+
+- [polski](https://www.ossus.pl/biblioteka/Misja_na_Hoth)

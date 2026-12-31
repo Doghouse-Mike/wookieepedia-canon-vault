@@ -4,8 +4,8 @@ aliases:
   - "Hovercar"
   - "Landspeeders"
 source: "https://starwars.fandom.com/wiki/Landspeeder"
-revision: 15910225
-archived: 2026-12-27
+revision: 15913902
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Speeder types"
@@ -41,6 +41,9 @@ Types of landspeeders include the [[RGC-18 landspeeder]], the [[V-35 Courier]],[
 - [*Club Penguin Star Wars Rebels* Takeover](<https://starwars.fandom.com/wiki/Club_Penguin_Star_Wars_Rebels_Takeover>)
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[Duel of Destiny](<https://starwars.fandom.com/wiki/Duel_of_Destiny>)"
 - *[LEGO Star Wars: Han Solo's Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Han_Solo's_Adventures>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[The Chase with Han](<https://starwars.fandom.com/wiki/The_Chase_with_Han>)"

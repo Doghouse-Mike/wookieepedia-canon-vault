@@ -5,8 +5,8 @@ aliases:
   - "Rey"
   - "Rey Palpatine"
 source: "https://starwars.fandom.com/wiki/Rey_Skywalker"
-revision: 15880907
-archived: 2026-12-03
+revision: 15913435
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Females"
@@ -1348,6 +1348,7 @@ Kira Victory, Karl Lindberg[^Art-of-TLJ-113]
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars: Build Your Own Adventure: Galactic Missions](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Build_Your_Own_Adventure:_Galactic_Missions>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [*LEGO Star Wars* 73](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_73>) (Free Gift)

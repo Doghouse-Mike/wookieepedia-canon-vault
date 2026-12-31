@@ -5,8 +5,8 @@ aliases:
   - "Battle of Sullust (Galactic Civil War)"
   - "Battle of Sullust (Twilight Company)"
 source: "https://starwars.fandom.com/wiki/Siege_of_Inyusu_Tor"
-revision: 15833734
-archived: 2026-12-03
+revision: 15912901
+archived: 2026-12-31
 categories:
   - "Category - Battles in 3 ABY"
   - "Category - Battles of Operation Ringbreaker"
@@ -163,7 +163,7 @@ Thanks to the ties between the Alliance and the Sullustan underground,[^Moving-T
 > ―Zab mentions the loss of the *Thunderstrike*
 >
 
-During the [[Cerberon system campaign|campaign]] in the [[Cerberon system]],[^Shadow-Fall-12] around [[5 ABY]],[^5-ABY-SH-13] [[Sergeant]] [[Zab]], a veteran of the Siege of Inyusu Tor, recalled the loss of the *Thunderstrike* there in a conversation with some other soldiers and the [[New Republic pilot|New Republic pilots]] [[Nath Tensent]] and [[Wyl Lark]].[^Shadow-Fall-12]
+During the [[Cerberon system campaign|campaign]] in the [[Cerberon system]],[^Shadow-Fall-12] in [[5 ABY]],[^5-ABY-13] [[Sergeant]] [[Zab]], a veteran of the Siege of Inyusu Tor, recalled the loss of the *Thunderstrike* there in a conversation with some other soldiers and the [[New Republic pilot|New Republic pilots]] [[Nath Tensent]] and [[Wyl Lark]].[^Shadow-Fall-12]
 
 After the battle[^Rebel-Files-3] and following its transformation into the [[New Republic]], the New Republic[^Siege-4-14] returned to [[Liberation of Sullust|liberate]] Sullust completely.[^Rebel-Files-3] Sometime later, the Empire returned to the planet and reactivated an [[Abandoned weapons depot|abandoned weapons factory]], in an effort to covertly resupply their dwindling forces. The [[Destruction of an abandoned weapons depot|installation was destroyed]] by [[Landonis Balthazar Calrissian|Lando Calrissian]] and [[Shriv Suurgav]], shortly before the [[Battle of Jakku]].[^Battlefront-II-9]
 
@@ -264,7 +264,7 @@ Another image created for the game depicts an aerial battle for Sullust, in whic
 [^Episode-VI-10]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
 [^Alphabet-11]: [*Alphabet Squadron*](<https://starwars.fandom.com/wiki/Alphabet_Squadron_(novel)>)
 [^Shadow-Fall-12]: *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)*
-[^5-ABY-SH-13]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[Before the Awakening](<https://starwars.fandom.com/wiki/Before_the_Awakening>)* states that [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of Endor. Given that *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-13]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* to [[5 ABY]].
 [^Siege-4-14]: [*Battle of Jakku — Republic Under Siege* 4](<https://starwars.fandom.com/wiki/Battle_of_Jakku_—_Republic_Under_Siege_4>)
 [^AtoZ-15]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Alexander Freed: From A to Z](<https://starwars.fandom.com/wiki/Alexander_Freed:_From_A_to_Z>)" — [*Star Wars Insider* 226](<https://starwars.fandom.com/wiki/Star_Wars_Insider_226>)
 [^Battlefront-16]: *[Star Wars Battlefront](<https://starwars.fandom.com/wiki/Star_Wars_Battlefront>)*

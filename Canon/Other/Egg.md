@@ -4,8 +4,8 @@ aliases:
   - "Eggs"
   - "Roe"
 source: "https://starwars.fandom.com/wiki/Egg"
-revision: 15886257
-archived: 2026-12-21
+revision: 15913875
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Reproduction"
@@ -72,6 +72,9 @@ The *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)*-*[Puzzle & Drago
 - *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[The Storms of Taul](<https://starwars.fandom.com/wiki/The_Storms_of_Taul>)" (Mentioned only)
 - *[Happy Color](<https://starwars.fandom.com/wiki/Happy_Color>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Escape of BB-8](<https://starwars.fandom.com/wiki/The_Escape_of_BB-8>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 
 ## Sources
 

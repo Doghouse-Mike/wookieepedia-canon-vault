@@ -3,8 +3,8 @@ title: "PLX-1"
 aliases:
   - "Plex rocket"
 source: "https://starwars.fandom.com/wiki/PLX-1"
-revision: 15228108
-archived: 2026-12-02
+revision: 15912909
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Portable launchers"
@@ -40,7 +40,7 @@ tags:
 > ―Hazram Namir
 >
 
-The **PLX-1**, also known as the **PLEX rocket launcher** or simply **Plex**, was a [[Missile launcher|missile launcher]] used during the [[Galactic Civil War]] by the [[Galactic Empire]] and [[Alliance to Restore the Republic]], later the [[New Republic]]. The Plex was designed to bypass [[Deflector shield|deflector shields]]. It was used by [[Rebel Vanguard|Rebel Vanguards]] and [[Rocket stormtrooper|rocket stormtroopers]] alike. The Alliance's [[61st Mobile Infantry]] used PLX-1s on the [[Planet|planet]] [[Sullust]] in [[3 ABY]] and at the planet [[Troithe]] around [[5 ABY]], where it was feared that Plex armed [[Stormtrooper|stormtroopers]] may counter New Republic [[Starfighter|starfighters]].
+The **PLX-1**, also known as the **PLEX rocket launcher** or simply **Plex**, was a [[Missile launcher|missile launcher]] used during the [[Galactic Civil War]] by the [[Galactic Empire]] and [[Alliance to Restore the Republic]], later the [[New Republic]]. The Plex was designed to bypass [[Deflector shield|deflector shields]]. It was used by [[Rebel Vanguard|Rebel Vanguards]] and [[Rocket stormtrooper|rocket stormtroopers]] alike. The Alliance's [[61st Mobile Infantry]] used PLX-1s on the [[Planet|planet]] [[Sullust]] in [[3 ABY]] and at the planet [[Troithe]] in [[5 ABY]], where it was feared that Plex armed [[Stormtrooper|stormtroopers]] may counter New Republic [[Starfighter|starfighters]].
 
 ## Description
 
@@ -57,7 +57,7 @@ The PLEX rocket launcher was used by the Rebel Alliance,[^BTC-1] which later bec
 
 During the [[Early rebellion against the Galactic Empire|early rebellion against the Galactic Empire]], [[Rocket stormtrooper|rocket stormtroopers]] made use of PLX-1s against the [[Spectres]].[^Recon-Missions-3] Multiple PLEX rocket launchers were used by the Alliance's [[61st Mobile Infantry]].[^BTC-1] In [[3 ABY]],[^Date-5] [[Captain]] [[Hazram Namir]] used one against an Imperial [[Airspeeder|airspeeder]] during the [[Siege of Inyusu Tor|capture]] of the [[Inyusu Tor mineral processing facility]] on the planet [[Sullust]] and Plex-armed anti-air gunners were later positioned to fend off more airspeeders during the Empire's counterattack just two [[Standard day|days]] later.[^BTC-1]
 
-Around [[5 ABY]],[^5-ABY-6] Plex missiles were used on the planet [[Troithe]]. It was feared during one scout mission that a Plex-armed stormtrooper may fire upon New Republic starfighters and one New Republic ground team was later limited to having one Plex when fending off [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighters]] of the Empire's [[204th Imperial Fighter Wing]] at Troithe's [[Thannerhouse District]].[^Shadow-Fall-2]
+In [[5 ABY]],[^5-ABY-6] Plex missiles were used on the planet [[Troithe]]. It was feared during one scout mission that a Plex-armed stormtrooper may fire upon New Republic starfighters and one New Republic ground team was later limited to having one Plex when fending off [[TIE - ln space superiority starfighter|TIE/ln space superiority starfighters]] of the Empire's [[204th Imperial Fighter Wing]] at Troithe's [[Thannerhouse District]].[^Shadow-Fall-2]
 
 ## Behind the scenes
 
@@ -86,7 +86,7 @@ In Legends continuity, the [PLX-1 portable missile launcher](<https://starwars.f
 [^Recon-Missions-3]: *[Star Wars Rebels: Recon Missions](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Recon_Missions>)*
 [^SWC-4]: *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)*
 [^Date-5]: The sections of *[Battlefront: Twilight Company](<https://starwars.fandom.com/wiki/Battlefront:_Twilight_Company>)* including the PLX-1 takes place is set twenty-two [[Standard year|years]] after the [[Clone Wars]], which [[Mission to Mustafar|ended]] in [[19 BBY]], according to *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)*. These sections must have therefore occurred in [[3 ABY]].
-[^5-ABY-6]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[Before the Awakening](<https://starwars.fandom.com/wiki/Before_the_Awakening>)* states that [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of Endor. Given that *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-6]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* to [[5 ABY]].
 [^SWB-7]: *[Star Wars: Battlefront](<https://starwars.fandom.com/wiki/Star_Wars:_Battlefront>)*
 [^Legion-8]: *[Star Wars: Legion](<https://starwars.fandom.com/wiki/Star_Wars:_Legion>)* — [Clone Wars Core Set](<https://starwars.fandom.com/wiki/Clone_Wars_Core_Set>) Card: [E-60R B1 Trooper](https://starwarslegion.fandom.com/wiki/E-60R_B1_Trooper)
 [^GoH-9]: ![SWAJLogo|47](https://static.wikia.nocookie.net/starwars/images/c/cb/SWAJLogo.png/revision/latest/scale-to-width-down/800) "[A Glimmer of Hope](<https://starwars.fandom.com/wiki/A_Glimmer_of_Hope>)" — [*Star Wars Adventure Journal* 1](<https://starwars.fandom.com/wiki/Star_Wars_Adventure_Journal_1>)

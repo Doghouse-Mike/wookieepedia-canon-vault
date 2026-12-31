@@ -4,8 +4,8 @@ aliases:
   - "Max Rebo"
   - "Max Reebo"
 source: "https://starwars.fandom.com/wiki/Maximilian_Rebo"
-revision: 15881250
-archived: 2026-12-02
+revision: 15913428
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Individuals with he - him pronouns"
@@ -151,6 +151,7 @@ Rebo's design in the non-canon [2022](<https://starwars.fandom.com/wiki/2022>) v
 ### Non-canon sources
 
 - *[LEGO Star Wars: Choose Your Side: Doodle Activity Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Choose_Your_Side:_Doodle_Activity_Book>)*
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Star Wars Summer Vacation | Official Trailer | Disney+](https://www.youtube.com/watch?v=RZnXjJqJp8g) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20220621140442/https://www.youtube.com/watch?v=RZnXjJqJp8g)) ([Posted on StarWars.com](https://web.archive.org/web/20220621162626/https://www.starwars.com/video/official-trailer-lego-star-wars-summer-vacation))
 - [5 Things We Love About the *LEGO Star Wars Summer Vacation* Trailer](https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220621141432/https://www.starwars.com/news/lego-star-wars-summer-vacation-trailer)) (Picture only)

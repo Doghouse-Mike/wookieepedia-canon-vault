@@ -1,8 +1,8 @@
 ---
 title: "Macrospecs"
 source: "https://starwars.fandom.com/wiki/Macrospecs"
-revision: 15911690
-archived: 2026-12-29
+revision: 15913685
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Goggles"
@@ -23,7 +23,7 @@ tags:
 > | Type | [[Goggles]][^VII-1] |
 > | Owners | [[Maz Kanata]][^VII-1] |
 
-**Macrospecs** were a type of [[Goggles|goggles]] most famously worn by [[Maz Kanata]].[^VII-1]
+**Macrospecs**[^Smuggler-s-Guide-2] were a type of [[Goggles|goggles]][^VII-1] most famously worn by [[Maz Kanata]].[^Smuggler-s-Guide-2]
 
 ## Behind the scenes
 
@@ -52,3 +52,4 @@ Macrospecs first appeared in the [2015](<https://starwars.fandom.com/wiki/2015>)
 ## Notes and references
 
 [^VII-1]: [*Star Wars*: Episode VII *The Force Awakens*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VII_The_Force_Awakens>)
+[^Smuggler-s-Guide-2]: *[Star Wars: Smuggler's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Smuggler's_Guide>)*

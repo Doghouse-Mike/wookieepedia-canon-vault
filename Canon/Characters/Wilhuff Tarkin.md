@@ -14,8 +14,8 @@ aliases:
   - "Wilhuff tarkin"
   - "Willhuf Tarkin"
 source: "https://starwars.fandom.com/wiki/Wilhuff_Tarkin"
-revision: 15894527
-archived: 2026-12-21
+revision: 15913444
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Death Star residents"
@@ -1406,6 +1406,7 @@ The [2016](<https://starwars.fandom.com/wiki/2016>) magazine [*Star Wars Adventu
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 

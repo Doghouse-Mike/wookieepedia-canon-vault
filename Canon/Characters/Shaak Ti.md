@@ -3,8 +3,8 @@ title: "Shaak Ti"
 aliases:
   - "Shaak ti"
 source: "https://starwars.fandom.com/wiki/Shaak_Ti"
-revision: 15894338
-archived: 2026-12-21
+revision: 15913448
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Females"
@@ -580,6 +580,7 @@ Two cards from the [2015 Topps *Star Wars* Chrome Perspectives: Jedi vs. Sith](<
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 
 ## Notes and references

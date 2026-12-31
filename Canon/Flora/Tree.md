@@ -3,8 +3,8 @@ title: "Tree"
 aliases:
   - "Branch"
 source: "https://starwars.fandom.com/wiki/Tree"
-revision: 15910231
-archived: 2026-12-27
+revision: 15913876
+archived: 2026-12-31
 categories:
   - "Category - Botanical classifications"
   - "Category - Canon articles"
@@ -63,6 +63,9 @@ The [[Tree of Te Ani'la|trees of Te Ani'la]] were used as ornamental plants for 
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[The Pit and the Pinnacle](<https://starwars.fandom.com/wiki/The_Pit_and_the_Pinnacle>)"
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[A Perilous Rescue](<https://starwars.fandom.com/wiki/A_Perilous_Rescue>)"
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[Free Fall](<https://starwars.fandom.com/wiki/Free_Fall>)"
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Escape of BB-8](<https://starwars.fandom.com/wiki/The_Escape_of_BB-8>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Racing Winner](<https://starwars.fandom.com/wiki/The_Racing_Winner>)" — [*LEGO Star Wars* 57](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_57>)

@@ -1,8 +1,8 @@
 ---
 title: "Training droid"
 source: "https://starwars.fandom.com/wiki/Training_droid"
-revision: 15721500
-archived: 2026-12-03
+revision: 15913892
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Class four droid models"
@@ -81,6 +81,9 @@ Training droids are used to advance character levels in the [canon](<https://sta
 - *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
 - *[LEGO Star Wars: The Freemaker Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Freemaker_Adventures>)* — "[Duel of Destiny](<https://starwars.fandom.com/wiki/Duel_of_Destiny>)"
 - *[LEGO Star Wars: Han Solo's Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Han_Solo's_Adventures>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[All I Want For Life Day](<https://starwars.fandom.com/wiki/All_I_Want_For_Life_Day>)"
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[Wrapping Up The Falcon](<https://starwars.fandom.com/wiki/Wrapping_Up_The_Falcon>)" (As ornament)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
@@ -148,5 +151,5 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%83%88%E3%83%AC%E3%83%BC%E3%83%8B%E3%83%B3%E3%82%B0%E3%83%BB%E3%83%89%E3%83%AD%E3%82%A4%E3%83%89)
 
 - Related categories:
-- Training droid models
-- Training droids
+- [Training droid models](<https://starwars.fandom.com/wiki/Category:Training_droid_models>)
+- [Training droids](<https://starwars.fandom.com/wiki/Category:Training_droids>)

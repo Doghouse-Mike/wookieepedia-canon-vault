@@ -3,8 +3,8 @@ title: "Ben Kenobi's home"
 aliases:
   - "Obi-Wan's hut"
 source: "https://starwars.fandom.com/wiki/Ben_Kenobi's_home"
-revision: 15703819
-archived: 2026-12-02
+revision: 15913897
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Residential buildings"
@@ -74,6 +74,9 @@ In the original script of [*Star Wars*: Episode IV *A New Hope*](<https://starwa
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
    "[The Short Memory](<https://starwars.fandom.com/wiki/The_Short_Memory>)" — [*LEGO Star Wars* 31](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_31>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![Star-Wars-Visions-series-logo-short|85](https://static.wikia.nocookie.net/starwars/images/e/e2/Star-Wars-Visions-series-logo-short.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Visions](<https://starwars.fandom.com/wiki/Star_Wars:_Visions>)* — "[Tatooine Rhapsody](<https://starwars.fandom.com/wiki/Tatooine_Rhapsody>)"

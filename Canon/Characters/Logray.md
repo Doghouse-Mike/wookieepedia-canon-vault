@@ -1,8 +1,8 @@
 ---
 title: "Logray"
 source: "https://starwars.fandom.com/wiki/Logray"
-revision: 15759192
-archived: 2026-12-02
+revision: 15913275
+archived: 2026-12-31
 categories:
   - "Category - Bright Tree tribe"
   - "Category - Canon articles"
@@ -154,6 +154,7 @@ Logray was portrayed by [Mike Edmonds](<https://starwars.fandom.com/wiki/Mike_Ed
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 

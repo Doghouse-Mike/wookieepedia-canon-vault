@@ -3,8 +3,8 @@ title: "Forest"
 aliases:
   - "Rainforest"
 source: "https://starwars.fandom.com/wiki/Forest"
-revision: 15884847
-archived: 2026-12-02
+revision: 15913877
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Terrestrial biomes"
@@ -56,6 +56,9 @@ Forests first appeared as a whole in [Star Wars: Episode VI Return of the Jedi](
 - *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
+   "[The Escape of BB-8](<https://starwars.fandom.com/wiki/The_Escape_of_BB-8>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
    "[Fighter Flight](<https://starwars.fandom.com/wiki/Fighter_Flight_(comic_story)>)" — [*LEGO Star Wars* 96](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_96>)
 - ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
 
@@ -105,5 +108,5 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Orman)
 
 - Related categories:
-- Arboreal astronomical objects
-- Forests and woods
+- [Arboreal astronomical objects](<https://starwars.fandom.com/wiki/Category:Arboreal_astronomical_objects>)
+- [Forests and woods](<https://starwars.fandom.com/wiki/Category:Forests_and_woods>)

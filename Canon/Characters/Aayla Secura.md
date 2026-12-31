@@ -5,8 +5,8 @@ aliases:
   - "Aayla"
   - "General Secura"
 source: "https://starwars.fandom.com/wiki/Aayla_Secura"
-revision: 15911296
-archived: 2026-12-29
+revision: 15913433
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Females"
@@ -332,6 +332,7 @@ Aayla Secura was introduced as a playable character of the same name in the 2015
 
 - [CELEBRATE STAR WARS™ DAY WITH NEW COSTUMES IN THE SIMS 4](https://web.archive.org/web/20200828051141/https://www.ea.com/games/the-sims/the-sims-4/news/star-wars-day) on [Electronic Arts](<https://starwars.fandom.com/wiki/Electronic_Arts>)' [official website](https://www.ea.com)  ([original link](https://www.ea.com/games/the-sims/the-sims-4/news/star-wars-day) is obsolete)
 - *[LEGO Star Wars: Choose Your Side: Doodle Activity Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Choose_Your_Side:_Doodle_Activity_Book>)*
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 
 ## Notes and references

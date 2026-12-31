@@ -1,8 +1,8 @@
 ---
 title: "D'Qar"
 source: "https://starwars.fandom.com/wiki/D'Qar"
-revision: 15814342
-archived: 2026-12-02
+revision: 15913865
+archived: 2026-12-31
 categories:
   - "Category - Alliance to Restore the Republic planets"
   - "Category - Canon articles"
@@ -162,6 +162,9 @@ The planet D'Qar was first revealed by the magazine *Empire* on [November 26](<h
 
 - *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
 - *[LEGO Star Wars: Rebel Princess](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Rebel_Princess>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[The Escape of BB-8](<https://starwars.fandom.com/wiki/The_Escape_of_BB-8>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[The Droid Rescue Gambit](<https://starwars.fandom.com/wiki/The_Droid_Rescue_Gambit>)"
@@ -254,4 +257,4 @@ In other languages
 - [suomi](https://www.jedipedia.fi/wiki/D%27Qar)
 
 - Related categories:
-- D'Qar locations
+- [D'Qar locations](<https://starwars.fandom.com/wiki/Category:D'Qar_locations>)

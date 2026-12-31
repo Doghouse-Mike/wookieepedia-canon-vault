@@ -1,8 +1,8 @@
 ---
 title: "Neva Kee"
 source: "https://starwars.fandom.com/wiki/Neva_Kee"
-revision: 15759027
-archived: 2026-12-02
+revision: 15913270
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Males"
@@ -82,6 +82,10 @@ In the revised [rough draft](<https://starwars.fandom.com/wiki/Star_Wars:_Episod
 - *[Star Wars: The Galactic Explorer's Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Galactic_Explorer's_Guide>)*
 - [*Star Wars* Inside Intel: Podracing](<https://starwars.fandom.com/wiki/Star_Wars_Inside_Intel>) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([article](https://www.starwars.com/news/star-wars-inside-intel-podracing)) ([backup link](https://web.archive.org/web/20220131140446/https://www.starwars.com/news/star-wars-inside-intel-podracing))
 - [*Star Wars: Darth Vader* 25](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_25_(magazine)>) [Galactic Villains: Aurra Sing](<https://starwars.fandom.com/wiki/Galactic_Villains>)
+
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 
 ## Notes and references
 

@@ -3,8 +3,8 @@ title: "Thrail Le-Norra"
 aliases:
   - "Thrail LeNorra"
 source: "https://starwars.fandom.com/wiki/Thrail_Le-Norra"
-revision: 14346309
-archived: 2026-12-03
+revision: 15912926
+archived: 2026-12-31
 categories:
   - "Category - 204th Imperial Fighter Wing members"
   - "Category - Canon articles"
@@ -19,7 +19,7 @@ tags:
 > | | |
 > |---|---|
 > | **Biographical information** | |
-> | Died | c. [[5 ABY]],[^5-ABY-1] [[Troithe]][^Shadow-Fall-2] |
+> | Died | [[5 ABY]],[^5-ABY-1] [[Troithe]][^Shadow-Fall-2] |
 > | **Descriptive information** | |
 > | Species | [[Human]][^USW-3] |
 > | Gender | [[Gender\|Male]][^Shadow-Fall-2] |
@@ -38,6 +38,6 @@ Thrail Le-Norra was mentioned in the [2020](<https://starwars.fandom.com/wiki/20
 
 ## Notes and references
 
-[^5-ABY-1]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that [*Shadow Fall*](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>) takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[Before the Awakening](<https://starwars.fandom.com/wiki/Before_the_Awakening>)* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-1]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* to [[5 ABY]].
 [^Shadow-Fall-2]: *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)*
 [^USW-3]: In the reference book *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*, it is stated that the [[Imperial Starfighter Pilot|TIE fighter pilots]] of the [[Galactic Empire]] were all [[Human|humans]].

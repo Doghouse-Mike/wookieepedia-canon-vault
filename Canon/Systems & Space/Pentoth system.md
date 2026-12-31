@@ -1,8 +1,8 @@
 ---
 title: "Pentoth system"
 source: "https://starwars.fandom.com/wiki/Pentoth_system"
-revision: 15770615
-archived: 2026-12-02
+revision: 15913666
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Star systems in the Outer Rim Territories"
@@ -33,4 +33,4 @@ The **Pentoth system** was a [[Star system|star system]] in the [[Outer Rim Terr
 ## Notes and references
 
 [^Pathfinders-2-1]: [*The High Republic Adventures – Pathfinders* 2](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_2>)
-[^Date-2]: The events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]]. Therefore, the events of the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries must occur around [[362 BBY]].

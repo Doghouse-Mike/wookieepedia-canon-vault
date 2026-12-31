@@ -1,8 +1,8 @@
 ---
 title: "Wullffwarro"
 source: "https://starwars.fandom.com/wiki/Wullffwarro"
-revision: 15822353
-archived: 2026-12-03
+revision: 15913467
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Chiefs"
@@ -101,6 +101,7 @@ In [[3 BBY]], he counseled his son to find a forested planet where he could find
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*

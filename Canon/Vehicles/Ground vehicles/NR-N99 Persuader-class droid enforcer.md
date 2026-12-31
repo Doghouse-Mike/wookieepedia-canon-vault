@@ -5,8 +5,8 @@ aliases:
   - "NR-N99 Persuader-class Droid Enforcer"
   - "Tank Droid"
 source: "https://starwars.fandom.com/wiki/NR-N99_Persuader-class_droid_enforcer"
-revision: 15897881
-archived: 2026-12-21
+revision: 15914278
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Corporate Alliance"
@@ -99,6 +99,7 @@ Nicknamed the snail droid, the NR-N99 *Persuader*-class droid enforcer was origi
 - *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Old Friends Not Forgotten](<https://starwars.fandom.com/wiki/Old_Friends_Not_Forgotten>)"
 - [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>) (First appearance)
 - *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Aftermath](<https://starwars.fandom.com/wiki/Aftermath_(episode)>)" (In flashback(s))
+- *[Star Wars: The Bad Batch](<https://starwars.fandom.com/wiki/Star_Wars:_The_Bad_Batch>)* — "[Ruins of War](<https://starwars.fandom.com/wiki/Ruins_of_War>)" (Wreckage only)
 - *[Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order>)* (Wreckage only)
 - ![Star Wars Galaxy of Adventures logo|41](https://static.wikia.nocookie.net/starwars/images/e/e6/Star_Wars_Galaxy_of_Adventures_logo.png/revision/latest/scale-to-width-down/800)
 

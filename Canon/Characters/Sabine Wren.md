@@ -6,8 +6,8 @@ aliases:
   - "Spectre-5"
   - "Stevie"
 source: "https://starwars.fandom.com/wiki/Sabine_Wren"
-revision: 15908577
-archived: 2026-12-25
+revision: 15913466
+archived: 2026-12-31
 categories:
   - "Category - Alliance Military officers"
   - "Category - Artists"
@@ -2086,6 +2086,7 @@ In the epilogue to *Star Wars Rebels* that aired as part of the final episode, "
 ### Non-canon sources
 
 - *[LEGO Star Wars: Free the Galaxy](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Free_the_Galaxy>)*
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[The Art of Star Wars: Visions](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_Visions>)*

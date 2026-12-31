@@ -5,8 +5,8 @@ aliases:
   - "Short lightsaber"
   - "Shoto"
 source: "https://starwars.fandom.com/wiki/Shoto_lightsaber"
-revision: 15718461
-archived: 2026-12-03
+revision: 15912911
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Lightsaber variations"
@@ -107,7 +107,14 @@ The Imperial [[Inquisitorius|Inquisitor]] known as the [[Tenth Brother]], former
 > ―Ashley Eckstein, voice of Ahsoka Tano
 >
 
-A shoto lightsaber first appeared in [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>) through Yoda's lightsaber.[^AOTC-1] The weapon's name was first given in [canon](<https://starwars.fandom.com/wiki/Canon>) via the mobile game *[Star Wars Journeys: Beginnings](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_Beginnings>)*,[^Beginnings-27] while the alternate name "lightdagger" was given in the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) audio description for *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* episode "[Night](<https://starwars.fandom.com/wiki/Night>)."[^Night-AD-28] In the *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* animated series, the character of Ahsoka Tano was given a shoto lightsaber as her second blade for her redesign in the show's [third season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Three>). Tano's voice actress [Ashley Eckstein](<https://starwars.fandom.com/wiki/Ashley_Eckstein>) was quite pleased with the new weapon, describing it as a "lightsaber dagger" that she thought was very cool.[^Insider-123-26]
+![Ahsoka Tano makes use of a shoto lightsaber in Star Wars: The Clone Wars.|300](https://static.wikia.nocookie.net/starwars/images/1/17/Ahsoka2-SWE.jpg/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Ahsoka Tano makes use of a shoto lightsaber in Star Wars: The Clone Wars.
+
+Ahsoka Tano makes use of a shoto lightsaber in *Star Wars: The Clone Wars*.
+
+A shoto lightsaber first appeared in the [2002](<https://starwars.fandom.com/wiki/2002>) film [*Star Wars*: Episode II *Attack of the Clones*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_II_Attack_of_the_Clones>) through Yoda's lightsaber.[^AOTC-1] The weapon's name was first given in [canon](<https://starwars.fandom.com/wiki/Canon>) via the [2014](<https://starwars.fandom.com/wiki/2014>) mobile game *[Star Wars Journeys: Beginnings](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_Beginnings>)*,[^Beginnings-27] while the alternate name "lightdagger" was given in the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) audio description for *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* episode "[Night](<https://starwars.fandom.com/wiki/Night>),"[^Night-AD-28] which debuted on [June 25](<https://starwars.fandom.com/wiki/June_25>), [2024](<https://starwars.fandom.com/wiki/2024>).[^Press-29] In the *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* animated series, the character of Ahsoka Tano was given a shoto lightsaber as her second blade for her redesign in the show's [third season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Three>). Tano's voice actress [Ashley Eckstein](<https://starwars.fandom.com/wiki/Ashley_Eckstein>) was quite pleased with the new weapon, describing it as a "lightsaber dagger" that she thought was very cool.[^Insider-123-26]
 
 ## Appearances
 
@@ -173,6 +180,7 @@ A shoto lightsaber first appeared in [*Star Wars*: Episode II *Attack of the Clo
 [^Insider-123-26]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Coming of Age](<https://starwars.fandom.com/wiki/Coming_of_Age>)" — [*Star Wars Insider* 123](<https://starwars.fandom.com/wiki/Star_Wars_Insider_123>)
 [^Beginnings-27]: *[Star Wars Journeys: Beginnings](<https://starwars.fandom.com/wiki/Star_Wars_Journeys:_Beginnings>)*
 [^Night-AD-28]: ![The Acolyte logo Celebration|56](https://static.wikia.nocookie.net/starwars/images/1/14/The_Acolyte_logo_Celebration.png/revision/latest/scale-to-width-down/800) *[Star Wars: The Acolyte](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte>)* — "[Night](<https://starwars.fandom.com/wiki/Night>)" (Audio description from [Disney+](<https://starwars.fandom.com/wiki/Disney+>))
+[^Press-29]: [Next on Disney+: June 2024](https://press.disneyplus.com/news/next-on-disney-plus-june-2024) on [Disney+](<https://starwars.fandom.com/wiki/Disney+>) ([backup link](https://web.archive.org/web/20240607174601/https://press.disneyplus.com/news/next-on-disney-plus-june-2024))
 
 In other languages
 

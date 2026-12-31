@@ -8,8 +8,8 @@ aliases:
   - "Ezra Brider"
   - "Spectre-6"
 source: "https://starwars.fandom.com/wiki/Ezra_Bridger"
-revision: 15911271
-archived: 2026-12-29
+revision: 15913229
+archived: 2026-12-31
 categories:
   - "Category - 19 BBY births"
   - "Category - Alliance Military officers"
@@ -1771,6 +1771,7 @@ Many fans shipped Bridger and Sabine Wren while *Star Wars Rebels* was airing,[^
 - *[LEGO Star Wars: The Dark Side](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Dark_Side>)*
 - *[LEGO Star Wars: Free the Galaxy](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Free_the_Galaxy>)*
 - *[LEGO Star Wars: Tales of the Rebellion](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Tales_of_the_Rebellion>)*
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars: The Official Force Training Manual](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Official_Force_Training_Manual>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)

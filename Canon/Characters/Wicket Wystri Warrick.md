@@ -6,8 +6,8 @@ aliases:
   - "Wicket W. Warrick"
   - "Wicket Warrick"
 source: "https://starwars.fandom.com/wiki/Wicket_Wystri_Warrick"
-revision: 15908406
-archived: 2026-12-25
+revision: 15913462
+archived: 2026-12-31
 categories:
   - "Category - Alliance to Restore the Republic members"
   - "Category - Bright Tree tribe"
@@ -264,6 +264,13 @@ Concurrent to the shooting of *Return of the Jedi*, first assistant director [Da
 
 ### Other appearances
 
+![Art of Wicket the Ewok on Endor by artist .|250](https://static.wikia.nocookie.net/starwars/images/1/1d/Acme-WickettheEwok.png/revision/latest/scale-to-width-down/800)
+
+> [!quote] Image text
+> Art of Wicket the Ewok on Endor by artist .
+
+Art of Wicket the Ewok on Endor by artist Kim Gromoll.
+
 Davis reprised his role for the [Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) TV movies *[Caravan of Courage: An Ewok Adventure](<https://starwars.fandom.com/wiki/Caravan_of_Courage:_An_Ewok_Adventure>)* ([1984](<https://starwars.fandom.com/wiki/1984>)) and *[Ewoks: The Battle for Endor](<https://starwars.fandom.com/wiki/Ewoks:_The_Battle_for_Endor>)* ([1985](<https://starwars.fandom.com/wiki/1985>)), and later for the [canon](<https://starwars.fandom.com/wiki/Canon>) film [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>) ([2019](<https://starwars.fandom.com/wiki/2019>)). For the latter, a new Wicket costume had to be built, since the original costume and design had been lost. Costume designers used Davis' personal photos for reference in recreating the costume.[^27]
 
 Wicket was also a main character in the Legends animated TV series [*Ewoks*](<https://starwars.fandom.com/wiki/Ewoks_(television_series)>) from 1985–[1986](<https://starwars.fandom.com/wiki/1986>), a related [14-issue comic book series](<https://starwars.fandom.com/wiki/Star_Wars:_Ewoks_(1985)>) from [Marvel's](<https://starwars.fandom.com/wiki/Marvel_Comics>) [Star Comics](<https://starwars.fandom.com/wiki/Star_Comics>) imprint, and a number of [children's books](<https://starwars.fandom.com/wiki/Category:Ewok_Adventure_books>). The animated series and comics introduced Wicket's family and friends, including his love interest Princess Kneesaa, although they would not enter canon until much later. *[The Essential Guide to Characters](<https://starwars.fandom.com/wiki/The_Essential_Guide_to_Characters>)* established that Wicket's middle name is Wystri.
@@ -295,6 +302,7 @@ When Wicket and several other Ewoks were given Cosbaby merchandize by [Hot Toys]
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 

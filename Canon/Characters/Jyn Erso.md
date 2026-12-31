@@ -12,8 +12,8 @@ aliases:
   - "Nari Mcvee"
   - "Tannith Ponta"
 source: "https://starwars.fandom.com/wiki/Jyn_Erso"
-revision: 15911145
-archived: 2026-12-29
+revision: 15913254
+archived: 2026-12-31
 categories:
   - "Category - Alliance Military enlisted personnel"
   - "Category - Canon articles"
@@ -535,6 +535,7 @@ In an earlier draft of *Rogue One*, Jyn was given the rank of sergeant. This was
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*

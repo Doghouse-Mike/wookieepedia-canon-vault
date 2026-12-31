@@ -3,8 +3,8 @@ title: "Alphabet Squadron"
 aliases:
   - "Caern Adan's Task Force"
 source: "https://starwars.fandom.com/wiki/Alphabet_Squadron"
-revision: 15891976
-archived: 2026-12-21
+revision: 15912898
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - New Republic intelligence organizations"
@@ -189,7 +189,7 @@ Alphabet Squadron first appeared in the [2019](<https://starwars.fandom.com/wiki
 [^Victory-s-Price-3]: *[Victory's Price: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Victory's_Price:_An_Alphabet_Squadron_Novel>)*
 [^Timelines-4]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 [^After-Endor-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[After Endor](<https://starwars.fandom.com/wiki/After_Endor>)" — [*Star Wars Insider* 222](<https://starwars.fandom.com/wiki/Star_Wars_Insider_222>)
-[^5-ABY-6]: [In *Shadow Fall*, the Dark Secrets of *Alphabet Squadron* Revealed](https://www.starwars.com/news/shadow-fall-author-interview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200625180809/https://www.starwars.com/news/shadow-fall-author-interview)) establishes that *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* takes place approximately half a [[Standard year|year]] after the [[Battle of Endor]], while *[Before the Awakening](<https://starwars.fandom.com/wiki/Before_the_Awakening>)* states [[Kes Dameron]] and [[Shara Bey]] moved to [[Yavin 4]] around six [[Standard month|months]] after the Battle of [[Endor]]. Given that *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates their move to [[5 ABY]], the events of *Shadow Fall* must also take place around that [[Time|time]].
+[^5-ABY-6]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Shadow Fall: An Alphabet Squadron Novel](<https://starwars.fandom.com/wiki/Shadow_Fall:_An_Alphabet_Squadron_Novel>)* to [[5 ABY]].
 [^Star-Wars-Explained-7]: [Alexander Freed Talks Shadow Fall, the Conclusion of The Alphabet Squadron Trilogy, and More!](https://www.youtube.com/watch?v=0h5Bn3R_Buc) on the [Star Wars Explained](https://www.youtube.com/@StarWarsExplained) [YouTube channel](https://www.youtube.com/@StarWarsExplained): "I got the chance to speak with Alexander Freed about his Star Wars novels, specifically the recent release, Shadow Fall!" ([backup link](https://web.archive.org/web/20200714143427/https://www.youtube.com/watch?v=0h5Bn3R_Buc))
 [^TROS-novel-8]: *[Star Wars: The Rise of Skywalker: Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_Expanded_Edition>)*
 

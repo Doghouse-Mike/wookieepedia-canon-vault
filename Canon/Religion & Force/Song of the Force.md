@@ -5,8 +5,8 @@ aliases:
   - "Force song"
   - "Sabersong"
 source: "https://starwars.fandom.com/wiki/Song_of_the_Force"
-revision: 15265334
-archived: 2026-12-03
+revision: 15913529
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Light side powers"
@@ -48,7 +48,7 @@ Kriss used her ability to continually observe and direct the efforts on Hetzal u
 > ―Charles Soule
 >
 
-Author Charles Soule compared Avar Kriss's song of the Force network to the Force power of [[Battle meditation|Battle Meditation]], which first [appeared](<https://starwars.fandom.com/wiki/Battle_meditation/Legends>) in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>)[^Polygon-6] but has also been [canonized](<https://starwars.fandom.com/wiki/Canon>), even appearing within *[The High Republic](<https://starwars.fandom.com/wiki/The_High_Republic_(disambiguation)>)* through Kriss's fellow Jedi [[Porter Engle]].[^THR-Char-Encyclopedia-7] Kriss's power is also similar to the Legends [Force power](<https://starwars.fandom.com/wiki/Force_power/Legends>) [Force meld](<https://starwars.fandom.com/wiki/Force-meld>).[^OF-8]
+Author Charles Soule compared Avar Kriss's song of the Force network to the Force power of [[Battle meditation|Battle Meditation]], which first [appeared](<https://starwars.fandom.com/wiki/Battle_meditation/Legends>) in [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>)[^Polygon-6] and has also been [canonized](<https://starwars.fandom.com/wiki/Canon>), even appearing within *[The High Republic](<https://starwars.fandom.com/wiki/The_High_Republic_(disambiguation)>)* through Kriss's fellow Jedi [[Porter Engle]].[^THR-Char-Encyclopedia-7] Kriss's power is also similar to the Legends [Force power](<https://starwars.fandom.com/wiki/Force_power/Legends>) [Force meld](<https://starwars.fandom.com/wiki/Force-meld>).[^OF-8]
 
 ## Appearances
 

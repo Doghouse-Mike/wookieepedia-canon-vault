@@ -1,8 +1,8 @@
 ---
 title: "Exoh"
 source: "https://starwars.fandom.com/wiki/Exoh"
-revision: 15912828
-archived: 2026-12-29
+revision: 15914132
+archived: 2026-12-31
 categories:
   - "Category - Astromech droids"
   - "Category - Canon articles"
@@ -45,5 +45,5 @@ Exoh appeared in the [first issue](<https://starwars.fandom.com/wiki/The_High_Re
 ## Notes and references
 
 [^Pathfinders-1-1]: [*The High Republic Adventures – Pathfinders* 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_1>)
-[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]].
+[^Date-2]: [NYCC 2025: All the News and Reveals from the Lucasfilm Publishing Panel](https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20251011163751/https://www.starwars.com/news/nycc-2025-lucasfilm-publishing-reveals)) establishes the events of *[Star Wars: The High Republic Adventures – Pathfinders](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Adventures_–_Pathfinders>)* take place around twenty [[Standard year|years]] after the events of [*The High Republic* Phase II](<https://starwars.fandom.com/wiki/Phase_II:_Quest_of_the_Jedi>), which *[Star Wars: The High Republic Character Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic_Character_Encyclopedia>)* dates to [[382 BBY]]. Therefore, the events of the [*The High Republic Adventures – Pathfinders* 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Pathfinders_1>) must occur around [[362 BBY]].
 [^Dark-Horse-3]: [Star Wars: The High Republic Adventures--Pathfinders #1](https://www.darkhorse.com/comics/3017-563/star-wars-the-high-republic-adventures-pathfinders-1) on [Dark Horse Comics](<https://starwars.fandom.com/wiki/Dark_Horse_Comics>)' [official website](https://www.darkhorse.com) ([backup link](https://web.archive.org/web/20260127044740/https://www.darkhorse.com/comics/3017-563/star-wars-the-high-republic-adventures-pathfinders-1))

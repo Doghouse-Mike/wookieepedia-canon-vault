@@ -1,8 +1,8 @@
 ---
 title: "Goss Toowers"
 source: "https://starwars.fandom.com/wiki/Goss_Toowers"
-revision: 15181856
-archived: 2026-12-02
+revision: 15913459
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Individuals with he - him pronouns"
@@ -65,6 +65,10 @@ Goss Toowers was created for the [2015](<https://starwars.fandom.com/wiki/2015>)
 - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
 - *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
 - [Goss Toowers](https://www.starwars.com/databank/goss-toowers) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20161216124705/https://www.starwars.com/databank/goss-toowers))
+
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 
 ## Notes and references
 

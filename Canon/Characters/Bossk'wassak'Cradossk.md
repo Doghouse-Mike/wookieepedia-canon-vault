@@ -3,8 +3,8 @@ title: "Bossk'wassak'Cradossk"
 aliases:
   - "Bossk"
 source: "https://starwars.fandom.com/wiki/Bossk'wassak'Cradossk"
-revision: 15893514
-archived: 2026-12-21
+revision: 15913249
+archived: 2026-12-31
 categories:
   - "Category - Bounty Hunters' Guild bounty hunters"
   - "Category - Canon articles"
@@ -610,6 +610,7 @@ Bossk appeared in the *[LEGO Star Wars: The Freemaker Adventures](<https://starw
 ### Non-canon sources
 
 - [LEGO *Star Wars*](<https://starwars.fandom.com/wiki/LEGO_Star_Wars>) (Set: [75167 Bounty Hunter Speeder Bike Battle Pack](https://brickipedia.fandom.com/wiki/75167_Bounty_Hunter_Speeder_Bike_Battle_Pack))
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars: Build Your Own Adventure: Galactic Missions](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Build_Your_Own_Adventure:_Galactic_Missions>)*
 - [LEGO Kids Memory Game](<https://starwars.fandom.com/wiki/LEGO_Kids_Memory_Game>)
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*

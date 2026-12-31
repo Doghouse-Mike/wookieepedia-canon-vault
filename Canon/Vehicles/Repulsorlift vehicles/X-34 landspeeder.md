@@ -4,8 +4,8 @@ aliases:
   - "Luke's landspeeder"
   - "X-34"
 source: "https://starwars.fandom.com/wiki/X-34_landspeeder"
-revision: 15822360
-archived: 2026-12-03
+revision: 15913903
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Landspeeder models"
@@ -129,6 +129,9 @@ The X-34 landspeeder first appeared in the film [*Star Wars*: Episode IV *A New 
 
    "[Save the Millennium Falcon!](<https://starwars.fandom.com/wiki/Save_the_Millennium_Falcon!>)" — [*LEGO Star Wars* 20](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_20>)
 - *[Fortnite Battle Royale](<https://starwars.fandom.com/wiki/Fortnite_Battle_Royale>)* in *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - ![AllStarsLogo-Dplus|48](https://static.wikia.nocookie.net/starwars/images/c/c6/AllStarsLogo-Dplus.png/revision/latest/scale-to-width-down/800)
 
    *[LEGO Star Wars: All-Stars](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_All-Stars>)* — "[The Chase with Han](<https://starwars.fandom.com/wiki/The_Chase_with_Han>)"

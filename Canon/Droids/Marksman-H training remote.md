@@ -3,8 +3,8 @@ title: "Marksman-H training remote"
 aliases:
   - "Training remote"
 source: "https://starwars.fandom.com/wiki/Marksman-H_training_remote"
-revision: 15889028
-archived: 2026-12-21
+revision: 15913893
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Droid models of the Galactic Empire"
@@ -109,6 +109,9 @@ According to [*Star Wars* Insider 215](<https://starwars.fandom.com/wiki/Star_Wa
 - *[LEGO Star Wars: The Force Awakens](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_The_Force_Awakens>)*
 - *[LEGO Star Wars: Han Solo's Adventures](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Han_Solo's_Adventures>)*
 - *[Fortnite](<https://starwars.fandom.com/wiki/Fortnite>)*
+- ![LegoSWLogo-Template|49](https://static.wikia.nocookie.net/starwars/images/4/4b/LegoSWLogo-Template.svg/revision/latest)
+
+   "[Luke's First Test](<https://starwars.fandom.com/wiki/Luke's_First_Test>)" — [*LEGO Star Wars* 40](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_40>)
 - *The Sims 4 Star Wars: Journey to Batuu*
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[All I Want For Life Day](<https://starwars.fandom.com/wiki/All_I_Want_For_Life_Day>)"
 - *[LEGO STAR WARS: Celebrate the Season](<https://starwars.fandom.com/wiki/LEGO_STAR_WARS:_Celebrate_the_Season>)* — "[Wrapping Up The Falcon](<https://starwars.fandom.com/wiki/Wrapping_Up_The_Falcon>)" (As ornament)

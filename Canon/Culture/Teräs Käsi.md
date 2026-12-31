@@ -4,8 +4,8 @@ aliases:
   - "Teras Kasi"
   - "Teraskasi"
 source: "https://starwars.fandom.com/wiki/Teräs_Käsi"
-revision: 15834718
-archived: 2026-12-03
+revision: 15913492
+archived: 2026-12-31
 categories:
   - "Category - Canon articles"
   - "Category - Martial arts"
@@ -64,7 +64,7 @@ According to writer [Gary Whitta](<https://starwars.fandom.com/wiki/Gary_Whitta>
 - *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)*
 - [5 Behind-the-Pages Secrets of *Star Wars: Crimson Climb*](https://www.starwars.com/news/e-k-johnston-crimson-climb) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20231010151925/https://www.starwars.com/news/e-k-johnston-crimson-climb))
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
-- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Ashes of the Empire](<https://starwars.fandom.com/wiki/Ashes_of_the_Empire>)* Card: [Qi'ra: Master of Teräs Käsi](https://starwarsunlimited.com/cards?cid=7886747371)  ([backup link](https://megalodon.jp/2026-1118-1903-37/https://starwarsunlimited.com:443/cards?cid=7886747371))
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Ashes of the Empire](<https://starwars.fandom.com/wiki/Ashes_of_the_Empire>)* Card: [Qi'ra: Master of Teräs Käsi](https://starwarsunlimited.com/cards?cid=7886747371)  (content now obsolete; [backup link](https://megalodon.jp/2026-1118-1903-37/https://starwarsunlimited.com:443/cards?cid=7886747371))
 - [Kyuzo petars](https://www.starwars.com/databank/kyuzo-petars) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910055411/https://www.starwars.com/databank/kyuzo-petars))
 
 ## Notes and references
@@ -90,4 +90,4 @@ In other languages
 - [українська](https://starwars.fandom.com/uk/wiki/%D0%A2%D0%B5%D1%80%D3%93%D1%81-%D0%BA%D3%93%D1%81%D1%96)
 
 - Related categories:
-- Teräs Käsi
+- [Teräs Käsi](<https://starwars.fandom.com/wiki/Category:Teräs_Käsi>)
