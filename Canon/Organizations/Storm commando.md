@@ -3,8 +3,8 @@ title: "Storm commando"
 aliases:
   - "Storm Commando"
 source: "https://starwars.fandom.com/wiki/Storm_commando"
-revision: 15671683
-archived: 2026-12-03
+revision: 15915032
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire stormtrooper subvariants"
@@ -74,6 +74,9 @@ In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends
 - *[Knights of Fate](<https://starwars.fandom.com/wiki/Knights_of_Fate>)*
 - *[Gadgets and Gear](<https://starwars.fandom.com/wiki/Gadgets_and_Gear>)*
 - *[Starships and Speeders](<https://starwars.fandom.com/wiki/Starships_and_Speeders>)*
+- ![SWLegion-NewLogo-template|41](https://static.wikia.nocookie.net/starwars/images/2/29/SWLegion-NewLogo-template.png/revision/latest/scale-to-width-down/800)
+
+   *[Star Wars: Legion](<https://starwars.fandom.com/wiki/Star_Wars:_Legion>)* (New Edition) — [Special Operations](<https://starwars.fandom.com/wiki/Special_Operations>) Card: Shock and Awe (Picture only)
 
 ## Notes and references
 
@@ -95,15 +98,10 @@ In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends
 [^RS-16]: *[Star Wars: Rogue Squadron III: Rebel Strike](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_Squadron_III:_Rebel_Strike>)*
 [^ROTJ-17]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
 
-## External links
-
-- [*Star Wars: Legion* Special Operations (PDF)](https://web.archive.org/web/20240826003510/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) on [Asmodee's](<https://starwars.fandom.com/wiki/Asmodee_Group>) [official website](https://store.asmodee.com)  ([original link](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/07/Spec-Ops_v1.1.pdf) is obsolete) (Picture only)
-- [*Star Wars: Legion* Special Operations (PDF)](https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf) on [Asmodee's](<https://starwars.fandom.com/wiki/Asmodee_Group>) [official website](https://store.asmodee.com) ([backup link](https://web.archive.org/web/20250102105430/https://cdn.svc.asmodee.net/production-amgcom/uploads/2024/11/Spec-Ops_Small.pdf)) (Picture only)
-
 In other languages
 
 - [español](https://starwars.fandom.com/es/wiki/Comando_de_asalto)
 - [한국어](https://starwars.fandom.com/ko/wiki/%EC%8A%A4%ED%86%B0_%EC%BD%94%EB%A7%8C%EB%8F%84)
 
 - Related categories:
-- Storm Commando units
+- [Storm Commando units](<https://starwars.fandom.com/wiki/Category:Storm_Commando_units>)

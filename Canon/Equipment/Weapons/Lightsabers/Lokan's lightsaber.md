@@ -5,8 +5,8 @@ aliases:
   - "Unidentified tri-bladed lightsaber"
   - "Unidentified triple-bladed lightsaber"
 source: "https://starwars.fandom.com/wiki/Lokan's_lightsaber"
-revision: 15912217
-archived: 2026-12-29
+revision: 15915443
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Turquoise lightsabers"
@@ -46,7 +46,7 @@ The [[Jedi]] [[Lokan]] wielded a [[Color|cyan]] **lightsaber**. The weapon could
 
 The Ubese Thorn-Back War Dragon, by Mark Rehkopf.
 
-The lightsaber is set to appear in [Season Two](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>) of the live-action television series *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, which will premiere on [January 20](<https://starwars.fandom.com/wiki/January_20>), [2027](<https://starwars.fandom.com/wiki/2027>). The lightsaber was first shown in the season's first teaser trailer released on [August 14](<https://starwars.fandom.com/wiki/August_14>), [2026](<https://starwars.fandom.com/wiki/2026>).[^Teaser-4] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, a similar [lightsaber](<https://starwars.fandom.com/wiki/Lightsaber/Legends>) appeared in the [third issue](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Magazine_3>) of *[Star Wars Galaxy Magazine](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Magazine>)*, published in [1995](<https://starwars.fandom.com/wiki/1995>). The weapon was created by [Mark Rehkopf](<https://starwars.fandom.com/wiki/Mark_Rehkopf>) as part of their entry in the magazine's "[Design An Alien](<https://starwars.fandom.com/wiki/Design_An_Alien>)" competion, which invited fans to submit their original creature designs, based on the [original](<https://starwars.fandom.com/wiki/Original_trilogy>) *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* trilogy.[^Design-an-Alien-5]
+The lightsaber is set to appear in [Season Two](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>) of the live-action television series *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*, which will premiere on [January 20](<https://starwars.fandom.com/wiki/January_20>), [2027](<https://starwars.fandom.com/wiki/2027>). The lightsaber was first shown in the season's first teaser trailer released on [August 14](<https://starwars.fandom.com/wiki/August_14>), [2026](<https://starwars.fandom.com/wiki/2026>).[^Teaser-4] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, a similar [lightsaber](<https://starwars.fandom.com/wiki/Lightsaber/Legends>) appeared in the [seventh issue](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Magazine_7>) of *[Star Wars Galaxy Magazine](<https://starwars.fandom.com/wiki/Star_Wars_Galaxy_Magazine>)*, published in [1996](<https://starwars.fandom.com/wiki/1996>). The weapon was created by [Mark Rehkopf](<https://starwars.fandom.com/wiki/Mark_Rehkopf>) as part of their entry in the magazine's "[Design An Alien](<https://starwars.fandom.com/wiki/Design_An_Alien>)" competion, which invited fans to submit their original creature designs, based on the [original](<https://starwars.fandom.com/wiki/Original_trilogy>) *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* trilogy.[^Design-an-Alien-5]
 
 The audio description for *[Ahsoka Season 2: A Special Look](<https://starwars.fandom.com/wiki/Ahsoka_Season_2:_A_Special_Look>)* in [Disney+](<https://starwars.fandom.com/wiki/Disney+>) states that the lightsaber is green.[^Special-Look-AD-3] However, in the teaser trailer and in the special look itself, the lightsaber is visually depicted to be cyan.[^Special-Look-1][^Teaser-4] This article assumes the visual depiction to be correct.
 
@@ -58,6 +58,7 @@ The audio description for *[Ahsoka Season 2: A Special Look](<https://starwars.f
 
 - [Star Wars: Ahsoka Season 2 | Teaser Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=Fdar7gTQnog) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260815061338/https://www.youtube.com/watch?v=Fdar7gTQnog)) (First pictured)
 - *[Ahsoka Season 2: A Special Look](<https://starwars.fandom.com/wiki/Ahsoka_Season_2:_A_Special_Look>)*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

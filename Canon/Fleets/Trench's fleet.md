@@ -1,8 +1,8 @@
 ---
 title: "Trench's fleet"
 source: "https://starwars.fandom.com/wiki/Trench's_fleet"
-revision: 15532103
-archived: 2026-12-03
+revision: 15914595
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Confederacy of Independent Systems fleets"
@@ -52,3 +52,7 @@ During the later stages of the [[Clone Wars]], a **fleet** was under the command
 [^Unfinished-Business-3]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Unfinished Business](<https://starwars.fandom.com/wiki/Unfinished_Business_(episode)>)"
 [^Battles-4]: *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
 [^The-Unknown-5]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[The Unknown](<https://starwars.fandom.com/wiki/The_Unknown>)"
+
+In other languages
+
+- [español](https://starwars.fandom.com/es/wiki/Flota_de_Trench)

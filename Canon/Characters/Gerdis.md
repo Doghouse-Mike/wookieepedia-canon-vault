@@ -1,8 +1,8 @@
 ---
 title: "Gerdis"
 source: "https://starwars.fandom.com/wiki/Gerdis"
-revision: 15128628
-archived: 2026-12-02
+revision: 15914944
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -56,6 +56,8 @@ Gerdis first appeared in the [first](<https://starwars.fandom.com/wiki/One_Year_
 - [Andor Season 2 | We Ask the Questions | Now Streaming on Disney+](https://www.youtube.com/watch?v=WUpflQHbJhc) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250424191455/https://www.youtube.com/watch?v=WUpflQHbJhc))
 - [Secrets from the Set of *Andor* Season 2: Week 3 Trivia](https://www.starwars.com/news/andor-trivia-guide-week-3) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250507143156/https://www.starwars.com/news/andor-trivia-guide-week-3))
 - [Making a Revolutionary: Inside *Andor* Season 2 with Tony Gilroy](https://www.starwars.com/news/andor-season-2-interview-tony-gilroy) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250521185443/https://www.starwars.com/news/andor-season-2-interview-tony-gilroy))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #189: Gerdis
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #189: Gerdis
 - [Bardi](https://www.starwars.com/databank/bardi) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250423054234/https://www.starwars.com/databank/bardi)) (Picture only)
 - [Gerdis](https://www.starwars.com/databank/gerdis) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250423051715/https://www.starwars.com/databank/gerdis))
 

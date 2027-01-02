@@ -1,8 +1,8 @@
 ---
 title: "List of planets F"
 source: "https://starwars.fandom.com/wiki/List_of_planets_F"
-revision: 15685043
-archived: 2026-12-02
+revision: 15919675
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Lists of planets"
@@ -65,7 +65,7 @@ tags:
 [^Collapse-16]: *[Collapse of the Republic](<https://starwars.fandom.com/wiki/Collapse_of_the_Republic>)*
 [^Galactic-Defense-17]: *[Star Wars: Galactic Defense](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Defense>)*
 [^Galaxy-s-Edge-18]: [*Star Wars*: Galaxy's Edge](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge>) – The park has official backstory elements that, though not directly published for the public, are officially canon per the location's show guides and employees, and the details can be obtained verbally from cast members working the stores.
-[^CV-New-19]: *[Star Wars Complete Vehicles, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles,_New_Edition>)*
+[^CV-New-19]: *[Star Wars: Complete Vehicles, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles,_New_Edition>)*
 [^Spark-of-the-Resistance-20]: *[Spark of the Resistance](<https://starwars.fandom.com/wiki/Spark_of_the_Resistance>)*
 [^Nobody-s-Listening--21]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Nobody's Listening!](<https://starwars.fandom.com/wiki/Nobody's_Listening!>)"
 [^Dawn-of-Rebellion-VG-22]: *[Star Wars: Dawn of Rebellion: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_Rebellion:_The_Visual_Guide>)*
@@ -77,7 +77,7 @@ tags:
 [^Inquisitor-Rise-of-the-Red-Blade-28]: *[Inquisitor: Rise of the Red Blade](<https://starwars.fandom.com/wiki/Inquisitor:_Rise_of_the_Red_Blade>)*
 [^Florrum-DB-29]: [Florrum](https://www.starwars.com/databank/florrum) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170806132403/https://www.starwars.com/databank/florrum))
 [^Revival-30]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Revival](<https://starwars.fandom.com/wiki/Revival_(episode)>)"
-[^Gwarm-31]:  [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
+[^Gwarm-31]: [Gwarm](https://web.archive.org/web/20130617130622/http://starwars.com/explore/encyclopedia/characters/gwarm) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/gwarm) is defunct)
 [^Dooku-Captured-32]: *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* — "[Dooku Captured](<https://starwars.fandom.com/wiki/Dooku_Captured>)"
 [^Florrum-Coordinates-33]: *[Star Wars: Galaxy's Edge: Traveler's Guide to Batuu](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge:_Traveler's_Guide_to_Batuu>)* places Florrum in what [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>) identifies as grid square R-5 of the [[Standard Galactic Grid]].
 [^The-Lost-Jedi-Ship-34]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[The Lost Jedi Ship](<https://starwars.fandom.com/wiki/The_Lost_Jedi_Ship>)"

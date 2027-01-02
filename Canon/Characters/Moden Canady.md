@@ -4,8 +4,8 @@ aliases:
   - "Canady"
   - "Captain Canady"
 source: "https://starwars.fandom.com/wiki/Moden_Canady"
-revision: 15714184
-archived: 2026-12-02
+revision: 15914953
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Captains"
@@ -121,6 +121,8 @@ In the [2020](<https://starwars.fandom.com/wiki/2020>) reference book *[Star War
 - [In *Star Wars: Battles that Changed the Galaxy*, Go Inside the Crucible of War](https://www.starwars.com/news/star-wars-battles-that-changed-the-galaxy-announce) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20210617191043/https://www.starwars.com/news/star-wars-battles-that-changed-the-galaxy-announce))
 - *[Star Wars: Battles that Changed the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars:_Battles_that_Changed_the_Galaxy>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #157: Captain Canady
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #157: Captain Canady
 - [Captain Canady](https://www.starwars.com/databank/captain-canady) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220221085200/https://www.starwars.com/databank/captain-canady))
 
 ## Notes and references

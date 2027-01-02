@@ -4,8 +4,8 @@ aliases:
   - "B-2 Series Mercenary Sentry Droid"
   - "B-2 series mercenary sentry droid"
 source: "https://starwars.fandom.com/wiki/B-2_Mercenary_Droid"
-revision: 15873615
-archived: 2026-12-02
+revision: 15914946
+archived: 2027-01-02
 categories:
   - "Category - B-series battle droid models"
   - "Category - Canon articles"
@@ -57,12 +57,13 @@ The mercenary droids were created for the [2026](<https://starwars.fandom.com/wi
 
 - [The Mandalorian and Grogu | Official Trailer | In Theaters May 22](https://www.youtube.com/watch?v=IHWlvwu8t1w) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20260217140303/https://www.youtube.com/watch?v=IHWlvwu8t1w)) (First pictured)
 - [Trailer - Pedro Pascal Stars in The Mandalorian and Grogu](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260217174809/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2))
-- [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: B-2 Mercenary Droid
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #186: B-2 Mercenary Droid
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #186: B-2 Mercenary Droid
 
 ## Notes and references
 
 [^TMAG-1]: *[Star Wars: The Mandalorian and Grogu](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_and_Grogu>)*
-[^SWCT-2]: [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: B-2 Mercenary Droid
+[^SWCT-2]: [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: B-2 Mercenary Droid
 [^Official-Trailer-swcom-3]: [Trailer - Pedro Pascal Stars in The Mandalorian and Grogu](https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260217174809/https://www.starwars.com/news/star-wars-the-mandalorian-and-grogu-trailer-key-art-2))
 
 ## External links

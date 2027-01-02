@@ -1,8 +1,8 @@
 ---
 title: "Korin Pers' office"
 source: "https://starwars.fandom.com/wiki/Korin_Pers'_office"
-revision: 15657155
-archived: 2026-12-02
+revision: 15914621
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Nar Shaddaa locations"
@@ -26,6 +26,10 @@ An **office** located on the [[Smuggler]]'s [[Moon]] [[Nar Shaddaa]] was used by
 
 In [[0 ABY]],[^Lando-date-5] the smuggler [[Landonis Balthazar Calrissian|Lando Calrissian]] visited the office with his friend [[Lobot]] to recruit Pers for an upcoming [[Theft of the Imperialis|job]] he was to undertake for [[Toren|Papa Toren]]. Pers initially dismissed the offer, as she had lost an [[Eye|eye]] during a previous job with Calrissian, though she changed her mind after Calrissian gave her a [[Datapad|datapad]] that detailed what the job was.[^Lando-1-2]
 
+## Behind the scenes
+
+The office first appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-1-2] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-6]
+
 ## Appearances
 
 - [*Han Solo & Chewbacca* 9](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_9>)
@@ -38,3 +42,4 @@ In [[0 ABY]],[^Lando-date-5] the smuggler [[Landonis Balthazar Calrissian|Lando 
 [^Date-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Star Wars: Han Solo & Chewbacca](<https://starwars.fandom.com/wiki/Star_Wars:_Han_Solo_&_Chewbacca>)* to between around [[8 BBY]] and [[2 BBY]].
 [^Han-Chewie-2-4]: [*Han Solo & Chewbacca* 2](<https://starwars.fandom.com/wiki/Han_Solo_&_Chewbacca_2>)
 [^Lando-date-5]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>) to around [[0 ABY]].
+[^Marvel-6]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))

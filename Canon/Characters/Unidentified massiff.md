@@ -1,8 +1,8 @@
 ---
 title: "Unidentified massiff"
 source: "https://starwars.fandom.com/wiki/Unidentified_massiff"
-revision: 15188983
-archived: 2026-12-03
+revision: 15915493
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Massiffs"
@@ -66,7 +66,7 @@ The massiff first appeared in "[Chapter 1: Stranger in a Strange Land](<https://
 ## Notes and references
 
 [^Chapter-1-1]: *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 1: Stranger in a Strange Land](<https://starwars.fandom.com/wiki/Chapter_1:_Stranger_in_a_Strange_Land>)"
-[^Death-date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the [[Massacre of a Tusken Raider tribe|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the [[Massiff|massiff]] according to "[Chapter 3: The Streets of Mos Espa](<https://starwars.fandom.com/wiki/Chapter_3:_The_Streets_of_Mos_Espa>)," to around [[5 ABY]].
+[^Death-date-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the [[Tusken massacre|massacre]] of the [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] on [[Tatooine]], which saw the [[Death|death]] of the [[Massiff|massiff]] according to "[Chapter 3: The Streets of Mos Espa](<https://starwars.fandom.com/wiki/Chapter_3:_The_Streets_of_Mos_Espa>)," to around [[5 ABY]].
 
 In other languages
 

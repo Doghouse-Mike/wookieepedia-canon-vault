@@ -3,8 +3,8 @@ title: "Theft of the Imperialis"
 aliases:
   - "Heist at Orbital Shipyard CC-24"
 source: "https://starwars.fandom.com/wiki/Theft_of_the_Imperialis"
-revision: 15475005
-archived: 2026-12-03
+revision: 15914615
+archived: 2027-01-02
 categories:
   - "Category - Battles in 0 ABY"
   - "Category - Battles of Castell"
@@ -116,7 +116,7 @@ Meanwhile, Lando heeded Lobot's words to find something to believe in and to use
 
 ## Behind the scenes
 
-The theft of the *Imperialis* served as the main plot for the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) arc [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The comic was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), drawn by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and colored by [Paul Mounts](<https://starwars.fandom.com/wiki/Paul_Mounts>).
+The theft of the *Imperialis* first appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-1-3] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-14]
 
 ## Appearances
 
@@ -160,3 +160,4 @@ The theft of the *Imperialis* served as the main plot for the [2015](<https://st
 [^Lando-4-11]: [*Lando* 4](<https://starwars.fandom.com/wiki/Lando_4>)
 [^Episode-V-12]: [*Star Wars*: Episode V *The Empire Strikes Back*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_V_The_Empire_Strikes_Back>)
 [^Episode-VI-13]: [*Star Wars*: Episode VI *Return of the Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VI_Return_of_the_Jedi>)
+[^Marvel-14]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))

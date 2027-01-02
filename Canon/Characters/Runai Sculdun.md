@@ -1,8 +1,8 @@
 ---
 title: "Runai Sculdun"
 source: "https://starwars.fandom.com/wiki/Runai_Sculdun"
-revision: 15818516
-archived: 2026-12-03
+revision: 15914918
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Chandrilans"
@@ -75,6 +75,8 @@ Runai Sculdun appeared in "[Rix Road](<https://starwars.fandom.com/wiki/Rix_Road
 
 - [Andor | Season 2 Trailer | Streaming April 22 on Disney+](https://www.youtube.com/watch?v=AE4wxt70aUM) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250224171916/https://www.youtube.com/watch?v=AE4wxt70aUM))
 - [*Andor* Costume Designer and Emmy Nominee Michael Wilkinson Weaves Character into the Fabric of Season 2](https://www.starwars.com/news/andor-costumes-ghorman-chandrila) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250716134933/https://www.starwars.com/news/andor-costumes-ghorman-chandrila))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #34: Runai Sculdun
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #34: Runai Sculdun
 - [Runai Sculdun](https://www.starwars.com/databank/runai-sculdun) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20221129141850/https://www.starwars.com/databank/runai-sculdun))
 
 ## Notes and references

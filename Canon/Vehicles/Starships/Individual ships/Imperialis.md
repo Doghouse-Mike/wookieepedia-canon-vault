@@ -3,8 +3,8 @@ title: "Imperialis"
 aliases:
   - "Emperor's pleasure craft"
 source: "https://starwars.fandom.com/wiki/Imperialis"
-revision: 15904342
-archived: 2026-12-21
+revision: 15914631
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Captured starships"
@@ -123,7 +123,7 @@ Despite the loss of the *Imperialis*, each of the Emperor's [[Observatory|Observ
 
 ## Behind the scenes
 
-The *Imperialis* first appeared in the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) series [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The starship was created by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), drawn by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and colored by [Paul Mounts](<https://starwars.fandom.com/wiki/Paul_Mounts>).[^Lando-2-3]
+The *Imperialis* first appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-1-5] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-13] It was later identified in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the same comic series, which was also written by Soule, illustrated by Maleev, and published by Marvel Comics on [August 12](<https://starwars.fandom.com/wiki/August_12>), 2015.[^Marvel-2-14]
 
 ## Appearances
 
@@ -171,6 +171,8 @@ The *Imperialis* first appeared in the [2015](<https://starwars.fandom.com/wiki/
 [^Date-10]: [[Gallius Rax]]'s prelude and epilogue chapters in *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)* are set three decades before the [[Battle of Jakku]], which takes place in [[5 ABY]].
 [^Life-Debt-11]: *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)*
 [^Life-Debt-Date-12]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of *[Aftermath: Life Debt](<https://starwars.fandom.com/wiki/Aftermath:_Life_Debt>)* to [[5 ABY]].
+[^Marvel-13]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
+[^Marvel-2-14]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

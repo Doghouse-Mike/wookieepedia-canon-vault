@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Emperor's Royal Guard"
 source: "https://starwars.fandom.com/wiki/Unidentified_Emperor's_Royal_Guard"
-revision: 14888696
-archived: 2026-12-03
+revision: 15914645
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -30,7 +30,11 @@ tags:
 > ―Lando Calrissian and [[Korin Pers]]
 >
 
-A [[Human|human]][^Human-1] served as a **member** of [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine's]] [[Emperor's Royal Guard|Royal Guard]]. She once knew [[Landonis Balthazar Calrissian|Lando Calrissian]],[^Lando-3-2] a [[Smuggler|smuggler]] from [[Socorro]].[^Ultimate-Star-Wars-4] Upon inspecting the corrupted corpses of two Royal Guards aboard the luxury [[Yacht|pleasure craft]] *[[Imperialis]]*, Calrissian evoked this Royal Guard, noting that she looked nothing like the deceased Guardsman. [[Korin Pers]], an associate of Calrissian's, assumed that she and Calrissian were once romantically involved.[^Lando-3-2]
+A [[Human|human]][^Human-1] served as a **member** of [[Galactic Emperor|Emperor]] [[Darth Sidious|Palpatine's]] [[Emperor's Royal Guard|Royal Guard]]. She once knew [[Landonis Balthazar Calrissian|Lando Calrissian]],[^Lando-3-2] a [[Smuggler|smuggler]] from [[Socorro]].[^Ultimate-Star-Wars-4] Upon inspecting the corrupted corpses of two Royal Guards aboard the luxury [[Yacht|pleasure craft]] *[[Imperialis]]*, Calrissian evoked this Royal Guard, noting that she looked nothing like the deceased Guardsman. [[Korin Pers]], an associate of Calrissian's, assumed that she and Calrissian were once romantically involved.[^Lando-3-2] Like all other Royal Guards, she stood at a height of at least 1.83 [[Meter|meters]].[^EmpRoyGuard-3]
+
+## Behind the scenes
+
+The Royal Guard was mentioned in the [third issue](<https://starwars.fandom.com/wiki/Lando_3>) to the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-3-2] on [August 26](<https://starwars.fandom.com/wiki/August_26>), 2015.[^Marvel-5]
 
 ## Appearances
 
@@ -42,6 +46,7 @@ A [[Human|human]][^Human-1] served as a **member** of [[Galactic Emperor|Emperor
 [^Lando-3-2]: [*Lando* 3](<https://starwars.fandom.com/wiki/Lando_3>)
 [^EmpRoyGuard-3]: [Imperial Royal Guard](https://www.starwars.com/databank/imperial-royal-guard) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20191217193908/https://www.starwars.com/databank/imperial-royal-guard))
 [^Ultimate-Star-Wars-4]: *[Ultimate Star Wars](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars>)*
+[^Marvel-5]: [Lando (2015) #3](https://www.marvel.com/comics/issue/57419/lando_2015_3) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040532/https://www.marvel.com/comics/issue/57419/lando_2015_3))
 
 In other languages
 

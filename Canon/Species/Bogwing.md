@@ -1,8 +1,8 @@
 ---
 title: "Bogwing"
 source: "https://starwars.fandom.com/wiki/Bogwing"
-revision: 15704571
-archived: 2026-12-02
+revision: 15919255
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Aleen"
@@ -91,7 +91,11 @@ The bogwings were originally supposed to appear in the episode "[Hunt for Ziro](
 - *[Star Wars By the Numbers](<https://starwars.fandom.com/wiki/Star_Wars_By_the_Numbers>)*: [Every Creature in the Star Wars Movies](https://web.archive.org/web/20211217030312/https://www.youtube.com/watch?v=liYY0_DcgE8) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=liYY0_DcgE8) is obsolete)
 - "[Scarif and Other Planets in the Outer Rim](<https://starwars.fandom.com/wiki/Scarif_and_Other_Planets_in_the_Outer_Rim>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
 - *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)* (Picture only)
-- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Twilight of the Republic](<https://starwars.fandom.com/wiki/Twilight_of_the_Republic>)* Card: [Multi-Troop Transport](https://starwarsunlimited.com/cards?cid=0857435973)  ([backup link](https://megalodon.jp/2026-0919-1151-12/https://starwarsunlimited.com:443/cards?cid=0857435973)) (Picture only)
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Twilight of the Republic](<https://starwars.fandom.com/wiki/Twilight_of_the_Republic>)* Card: [Multi-Troop Transport](https://starwarsunlimited.com/cards?cid=0857435973)  (content now obsolete; [backup link](https://megalodon.jp/2026-0919-1151-12/https://starwarsunlimited.com:443/cards?cid=0857435973)) (Picture only)
+
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 
 ## Notes and references
 

@@ -1,8 +1,8 @@
 ---
 title: "Unidentified Nautolan (Nakano Lash)"
 source: "https://starwars.fandom.com/wiki/Unidentified_Nautolan_(Nakano_Lash)"
-revision: 15821646
-archived: 2026-12-03
+revision: 15916700
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Individuals of unspecified gender"
@@ -24,7 +24,7 @@ tags:
 > |---|---|
 > | **Biographical information** | |
 > | Homeworld | [[Glee Anselm]][^Bounty-Hunters-5-1] |
-> | Died | By c. [[10 BBY]], Glee Anselm[^Date-note-2] |
+> | Died | By c. [[33 BBY]], Glee Anselm[^Date-2] |
 > | **Descriptive information** | |
 > | Species | [[Nautolan]][^Bounty-Hunters-5-1] |
 > | Eye color | [[Color\|Black]][^Bounty-Hunters-5-1] |
@@ -52,7 +52,7 @@ The Nautolan first appeared as a depiction on a grave in [*Bounty Hunters* 2](<h
 ## Notes and references
 
 [^Bounty-Hunters-5-1]: [*Bounty Hunters* 5](<https://starwars.fandom.com/wiki/Bounty_Hunters_5>)
-[^Date-note-2]: [*Bounty Hunters* 5](<https://starwars.fandom.com/wiki/Bounty_Hunters_5>) establishes that the [[Nautolan]] [[Death|died]] on [[Glee Anselm]] before the [[Mission to Corellia (Nakano Lash's crew)|skirmish on Corellia]], which *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates to around [[10 BBY]].
+[^Date-2]: [*Jango Fett* 3](<https://starwars.fandom.com/wiki/Jango_Fett_3>) establishes that the [[Nautolan]] [[Death|died]] on [[Glee Anselm]] before the [[Heist of the Hope of Glee Anselm|heist of the Hope of Glee Anselm]]. Since writer [Ethan Sacks](<https://starwars.fandom.com/wiki/Ethan_Sacks>) confirmed the [*Star Wars: Jango Fett*](<https://starwars.fandom.com/wiki/Star_Wars:_Jango_Fett_(comic_series)>) [comic series](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) takes place around [[33 BBY]], per here, the Nautolan must have die by around that [[Standard year|year]].
 [^Bounty-Hunters-2-3]: [*Bounty Hunters* 2](<https://starwars.fandom.com/wiki/Bounty_Hunters_2>)
 [^Marvel-4]: [Star Wars: Bounty Hunters (2020) #2](https://www.marvel.com/comics/issue/80120/star_wars_bounty_hunters_2020_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20200326233739/https://www.marvel.com/comics/issue/80120/star_wars_bounty_hunters_2020_2))
 

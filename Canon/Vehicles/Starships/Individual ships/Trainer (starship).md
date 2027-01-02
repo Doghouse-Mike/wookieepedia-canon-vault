@@ -22,7 +22,7 @@ The RZ-1T, an A-wing trainer
 > ―Ezra Bridger and a Rebel soldier
 >
 
-A **trainer** was a type of [[Starship|starship]] used for the training of [[Pilot|pilots]]. The [[RZ-1T trainer]] was a model of [[RZ-1 A-wing interceptor|A-wing]] trainer developed during the early rebellion against the [[Galactic Empire]] which,[^RZ-1T-2] unlike the base RZ-1,[^RotJ-3] featured an instructor's seat at the back of the [[Cockpit|cockpit]].[^RZ-1T-2]
+A **trainer** was a type of [[Starship|starship]] used for the training of [[Pilot|pilots]]. The RZ-1T trainer was a model of [[RZ-1 A-wing interceptor|A-wing]] trainer developed during the early rebellion against the [[Galactic Empire]] which,[^RZ-1T-2] unlike the base RZ-1,[^RotJ-3] featured an instructor's seat at the back of the [[Cockpit|cockpit]].[^RZ-1T-2]
 
 ## Appearances
 

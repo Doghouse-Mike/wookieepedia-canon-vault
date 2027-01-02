@@ -4,8 +4,8 @@ aliases:
   - "Captain Peavey"
   - "Peavey"
 source: "https://starwars.fandom.com/wiki/Edrison_Peavey"
-revision: 15525200
-archived: 2026-12-02
+revision: 15914952
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -140,6 +140,8 @@ Edrison Peavey was portrayed by [Adrian Edmondson](<https://starwars.fandom.com/
    "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 220](<https://starwars.fandom.com/wiki/Star_Wars_Insider_220>)
 - *[Star Wars: The Rise and Fall of the Galactic Empire](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_and_Fall_of_the_Galactic_Empire>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #150: Captain Peavey
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #150: Captain Peavey
 - [Captain Peavey](https://www.starwars.com/databank/captain-peavey) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220221053231/https://www.starwars.com/databank/captain-peavey))
 
 ## Notes and references

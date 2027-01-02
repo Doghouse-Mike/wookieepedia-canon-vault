@@ -1,8 +1,8 @@
 ---
 title: "Firebee"
 source: "https://starwars.fandom.com/wiki/Firebee"
-revision: 15894519
-archived: 2026-12-21
+revision: 15919883
+archived: 2027-01-02
 categories:
   - "Category - Bees"
   - "Category - Canon articles"
@@ -31,11 +31,11 @@ tags:
 > | Point of origin | [[Yavin 4]][^DV-6-1] |
 > | Habitat | • [[Forest]][^DV-6-1]<br>• [[Jungle]][^DV-6-1] |
 
-**Firebees** were a [[Species|species]] of [[Bee|bee]] [[Homeworld|native]] to [[Yavin 4]], the fourth [[Moon|moon]] of the [[Gas giant|gas giant]] [[Yavin Prime]]. Upon the largely [[Forest|forested]] [[Jungle|jungle]] moon, the bees swarmed in a multitude of numbers.[^DV-6-1]
+**Firebees** were a type of [[Bee|bee]] [[Homeworld|native]] to [[Yavin 4]], the fourth [[Moon|moon]] of the [[Gas giant|gas giant]] [[Yavin Prime]]. Upon the largely [[Forest|forested]] [[Jungle|jungle]] moon, the bees swarmed in a multitude of numbers.[^DV-6-1]
 
 ## Behind the scenes
 
-Firebees were mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the "Planets" section of [*Star Wars: Darth Vader* 6](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_6_(magazine)>), an issue of [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [*Star Wars: Darth Vader*](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_(magazine)>) magazine[^DV-6-1] which published around [February](<https://starwars.fandom.com/wiki/February>) [2025](<https://starwars.fandom.com/wiki/2025>).[^Issue-Date-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [firebees](<https://starwars.fandom.com/wiki/Firebee/Legends>) first appeared in *[Jedi's Honor](<https://starwars.fandom.com/wiki/Jedi's_Honor>)*, a solitaire adventure book written by [Troy Denning](<https://starwars.fandom.com/wiki/Troy_Denning>) for *[Star Wars: The Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Roleplaying_Game>)*[^JH-3] which released in [June](<https://starwars.fandom.com/wiki/June>) [1990](<https://starwars.fandom.com/wiki/1990>).[^Cargo-4]
+Firebees were mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the "Planets" section of [*Star Wars: Darth Vader* 6](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_6_(magazine)>), an issue of [DeAgostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [*Star Wars: Darth Vader*](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_(magazine)>) magazine[^DV-6-1] which published around [February](<https://starwars.fandom.com/wiki/February>) [2025](<https://starwars.fandom.com/wiki/2025>).[^Issue-Date-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [firebees](<https://starwars.fandom.com/wiki/Firebee/Legends>) first appeared in *[Jedi's Honor](<https://starwars.fandom.com/wiki/Jedi's_Honor>)*, a solitaire adventure book written by [Troy Denning](<https://starwars.fandom.com/wiki/Troy_Denning>) for *[Star Wars: The Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Roleplaying_Game>)*[^JH-3] which released in [1990](<https://starwars.fandom.com/wiki/1990>).[^Cargo-4]
 
 ## Sources
 

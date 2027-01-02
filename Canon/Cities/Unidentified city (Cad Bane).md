@@ -1,8 +1,8 @@
 ---
 title: "Unidentified city (Cad Bane)"
 source: "https://starwars.fandom.com/wiki/Unidentified_city_(Cad_Bane)"
-revision: 15722586
-archived: 2026-12-03
+revision: 15914926
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Cities"
@@ -53,11 +53,13 @@ A **city** existed[^AGoodTurn-4] on the [[Planet|planet]] [[Duro]][^Durounderwor
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[Tales of Destiny](<https://starwars.fandom.com/wiki/Tales_of_Destiny>)" — [*Star Wars Insider* 236](<https://starwars.fandom.com/wiki/Star_Wars_Insider_236>) (Indirect mention only)
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #92: Niro
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #92: Niro
 
 ## Notes and references
 
 [^OneGoodDeed-1]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Tales of the Underworld](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Underworld>)* — "[One Good Deed](<https://starwars.fandom.com/wiki/One_Good_Deed>)"
-[^DurounderworldID-2]: [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [widevision 2025](https://starwarscardtrader.fandom.com/wiki/widevision_2025), Card: [Duro](https://starwarscardtrader.fandom.com/wiki/Duro_-_widevision_2025)
+[^DurounderworldID-2]: [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [Widevision 2025](https://starwarscardtrader.fandom.com/wiki/Widevision_2025), Card: [Duro](https://starwarscardtrader.fandom.com/wiki/Duro_-_Widevision_2025)
 [^TheGoodLife-3]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Tales of the Underworld](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Underworld>)* — "[The Good Life](<https://starwars.fandom.com/wiki/The_Good_Life>)"
 [^AGoodTurn-4]: ![TalesoftheUnderworld-Logo|61](https://static.wikia.nocookie.net/starwars/images/e/e6/TalesoftheUnderworld-Logo.png/revision/latest/scale-to-width-down/800) *[Star Wars: Tales of the Underworld](<https://starwars.fandom.com/wiki/Star_Wars:_Tales_of_the_Underworld>)* — "[A Good Turn](<https://starwars.fandom.com/wiki/A_Good_Turn>)"
 

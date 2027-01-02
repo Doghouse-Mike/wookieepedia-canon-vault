@@ -4,8 +4,8 @@ aliases:
   - "Degree"
   - "In"
 source: "https://starwars.fandom.com/wiki/List_of_measurement_units"
-revision: 15892157
-archived: 2026-12-21
+revision: 15919676
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Lists"
@@ -146,7 +146,7 @@ Although US/Imperial measurements, such as the foot and the inch, have been used
 [^EOSAOV-7]: *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)*
 [^Epic-Battles-8]: *[Star Wars Rebels: Visual Guide: Epic Battles](<https://starwars.fandom.com/wiki/Star_Wars_Rebels:_Visual_Guide:_Epic_Battles>)*
 [^Visual-Dictionary-9]: *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)*
-[^CVNE-10]: *[Star Wars Complete Vehicles, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles,_New_Edition>)*
+[^CVNE-10]: *[Star Wars: Complete Vehicles, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Complete_Vehicles,_New_Edition>)*
 [^Catalyst-11]: *[Catalyst: A Rogue One Novel](<https://starwars.fandom.com/wiki/Catalyst:_A_Rogue_One_Novel>)*
 [^Centimeter-12]: *[Star Wars: Character Encyclopedia, Updated and Expanded Edition](<https://starwars.fandom.com/wiki/Star_Wars:_Character_Encyclopedia,_Updated_and_Expanded_Edition>)* establishes that the height of [[R5-D4]] is 97 centimeters, while  [R5-D4](https://www.starwars.com/databank/r5-d4) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20170904003357/https://www.starwars.com/databank/r5-d4)) gives the height as 0.97 [[Meter|meters]].
 [^BB-Episode-Guide-13]: ["The Bad Batch" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/the-bad-batch-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200418015147/https://www.starwars.com/series/clone-wars/the-bad-batch-episode-guide))

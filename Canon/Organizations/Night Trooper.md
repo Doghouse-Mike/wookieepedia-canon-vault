@@ -2,10 +2,11 @@
 title: "Night Trooper"
 aliases:
   - "Death Trooper (Peridea)"
+  - "New Romantic Commandos"
   - "Night Troopers"
 source: "https://starwars.fandom.com/wiki/Night_Trooper"
-revision: 15905352
-archived: 2026-12-21
+revision: 15915323
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Thrawn's forces units"
@@ -169,6 +170,7 @@ The official [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) [Da
 - [LEGO *Star Wars*](<https://starwars.fandom.com/wiki/LEGO_Star_Wars>) (Set: [75412 Death Trooper & Night Trooper Battle Pack](https://brickipedia.fandom.com/wiki/75412_Death_Trooper_%26_Night_Trooper_Battle_Pack))
 - [Databank Download: Enoch & Night Troopers](https://www.atomicmassgames.com/transmission/databank-download-enoch-night-troopers) on [Atomic Mass Games](<https://starwars.fandom.com/wiki/Atomic_Mass_Games>)' [official website](https://www.atomicmassgames.com) ([backup link](https://web.archive.org/web/20260422175039/https://www.atomicmassgames.com/transmission/databank-download-enoch-night-troopers))
 - [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[Legacy of Skywalker](<https://starwars.fandom.com/wiki/Legacy_of_Skywalker>)* Card: [Thrawn's Legionnaire](https://swudb.com/card/SKY/044)  ([backup link](https://megalodon.jp/2026-1209-1203-56/https://swudb.com:443/card/SKY/044))
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 - [Night Troopers](https://www.starwars.com/databank/night-troopers) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20231006020914/https://www.starwars.com/databank/night-troopers))
 
 ## Notes and references

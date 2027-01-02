@@ -3,8 +3,8 @@ title: "God"
 aliases:
   - "Godforsaken"
 source: "https://starwars.fandom.com/wiki/God"
-revision: 15812834
-archived: 2026-12-02
+revision: 15915221
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Deities"
@@ -61,6 +61,8 @@ tags:
 - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 96](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_96>)
 - [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [2020 Base Series 2](https://starwarscardtrader.fandom.com/wiki/2020_Base_Series_2), Card: [Logray](https://starwarscardtrader.fandom.com/wiki/Logray_-_2020_Base_Series_2)
 - "[R2-D2](<https://starwars.fandom.com/wiki/R2-D2_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
+- [*Star Wars: Ahsoka* Season 2 - Final Trailer Revealed](https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20270101014742/https://www.starwars.com/news/ahsoka-final-trailer-podcast-announce))
 
 ## Notes and references
 

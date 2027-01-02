@@ -1,8 +1,8 @@
 ---
 title: "Ralakili"
 source: "https://starwars.fandom.com/wiki/Ralakili"
-revision: 15818037
-archived: 2026-12-02
+revision: 15914914
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Criminals"
@@ -57,6 +57,8 @@ Ralakili is a character created for the [2018](<https://starwars.fandom.com/wiki
 - *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)*
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - *[Chikyu no Arukikata Sutā Wōzu](<https://starwars.fandom.com/wiki/Chikyu_no_Arukikata_Sutā_Wōzu>)* (Indirect mention only)
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #36: Ralakili
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #36: Ralakili
 - [WG-22](https://www.starwars.com/databank/wg-22) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20191225160724/https://www.starwars.com/databank/wg-22))
 
 ## Notes and references

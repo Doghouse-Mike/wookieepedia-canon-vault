@@ -1,8 +1,8 @@
 ---
 title: "Sabine Wren's howler"
 source: "https://starwars.fandom.com/wiki/Sabine_Wren's_howler"
-revision: 15717783
-archived: 2026-12-03
+revision: 15919539
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Personnel of Thrawn's forces"
@@ -51,6 +51,7 @@ The howler lived on the [[Extragalactic|extragalactic]] [[Planet|planet]] [[Peri
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)"
+- [*Ahsoka Season* 2](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>)
 
 ## Sources
 

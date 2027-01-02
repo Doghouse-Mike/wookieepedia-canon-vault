@@ -24,7 +24,7 @@ tags:
 > | **Chronological and political information** | |
 > | Affiliation | • [[Alliance to Restore the Republic]][^Rebel-Files-1]<br>• [[Rebel Alliance Starfighter Command]][^Rebel-Files-1] |
 
-Around [[5 BBY]], a **flight school** was located on [[Farstey]] that was used to train [[Rebel pilot|rebel pilots]]. In a message from [[Commander]] [[Jun Sato]] of [[Phoenix Cell]] to [[General]] [[Jan Dodonna]], Sato believed that the [[RZ-1T trainer]] was extremely helpful in certifying bush [[Pilot|pilots]] for [[A-wing starfighter|A-wing starfighters]], and stated that if models were available, the Farstey and [[Homon flight school|Homon]] [[Flight school|flight schools]] could use them.[^Rebel-Files-1]
+Around [[5 BBY]], a **flight school** was located on [[Farstey]] that was used to train [[Rebel pilot|rebel pilots]]. In a message from [[Commander]] [[Jun Sato]] of [[Phoenix Cell]] to [[General]] [[Jan Dodonna]], Sato believed that the RZ-1T trainer was extremely helpful in certifying bush [[Pilot|pilots]] for [[A-wing starfighter|A-wing starfighters]], and stated that if models were available, the Farstey and [[Homon flight school|Homon]] [[Flight school|flight schools]] could use them.[^Rebel-Files-1]
 
 ## Sources
 

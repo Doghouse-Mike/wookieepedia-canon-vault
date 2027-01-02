@@ -1,8 +1,8 @@
 ---
 title: "List of planets E"
 source: "https://starwars.fandom.com/wiki/List_of_planets_E"
-revision: 15771596
-archived: 2026-12-02
+revision: 15919573
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Lists of planets"
@@ -104,7 +104,7 @@ tags:
 [^Tarkin-36]: [*Tarkin*](<https://starwars.fandom.com/wiki/Tarkin_(novel)>)
 [^Commander-37]: *[Star Wars: Commander](<https://starwars.fandom.com/wiki/Star_Wars:_Commander>)*
 [^HRA-1-38]: [The High Republic Adventures 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_1_(disambiguation)>)
-[^A-Crash-of-Fate-39]: *[A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
+[^A-Crash-of-Fate-39]: *[Galaxy's Edge: A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
 [^Heart-of-Eroudac-40]: "[The Adventures of Churo the Hutt and the Heart of Eroudac](<https://starwars.fandom.com/wiki/The_Adventures_of_Churo_the_Hutt_and_the_Heart_of_Eroudac>)" — *[The High Republic Adventures Phase III Annual](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_Phase_III_Annual>)*
 [^Eroudac-Coordinates-41]: *[Star Wars: Galaxy's Edge: Traveler's Guide to Batuu](<https://starwars.fandom.com/wiki/Star_Wars:_Galaxy's_Edge:_Traveler's_Guide_to_Batuu>)* places Eroudac in what [*Star Wars: The Force Awakens* Beginner Game](<https://starwars.fandom.com/wiki/Star_Wars:_The_Force_Awakens_Beginner_Game>) identifies as grid square P-15 of the [[Standard Galactic Grid]].
 [^Uprising-42]: *[Star Wars: Uprising](<https://starwars.fandom.com/wiki/Star_Wars:_Uprising>)*

@@ -1,8 +1,10 @@
 ---
-title: "Massacre of a Tusken Raider tribe"
-source: "https://starwars.fandom.com/wiki/Massacre_of_a_Tusken_Raider_tribe"
-revision: 15816360
-archived: 2026-12-02
+title: "Tusken massacre"
+aliases:
+  - "Massacre of a Tusken Raider tribe"
+source: "https://starwars.fandom.com/wiki/Tusken_massacre"
+revision: 15915502
+archived: 2027-01-02
 categories:
   - "Category - Battles in 5 ABY"
   - "Category - Battles of Tatooine"
@@ -14,7 +16,7 @@ kind: "Battles & Events"
 tags:
   - fandom/starwars
 ---
-> [!infobox|battle300] Massacre of a Tusken Raider tribe
+> [!infobox|battle300] Tusken massacre
 > ![BobaFettFindsTribeMassacred-BOBFCE|250](https://static.wikia.nocookie.net/starwars/images/8/87/BobaFettFindsTribeMassacred-BOBFCE.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
@@ -33,7 +35,7 @@ tags:
 > ―Mok Shaiz and a Pyke boss
 >
 
-A **massacre** of a [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] was carried out[^The-Streets-of-Mos-Espa-4] in [[5 ABY]][^Insider231-3] by the [[Pyke Syndicate]].[^Name-of-Honor-5] [[Pyke|Pykes]] used [[CC-420 pistol|CC-420 pistols]] to slaughter the tribe.[^Comprehensive-SWE-6]
+The **Tusken massacre**[^Comprehensive-SWE-6] was a slaughter of a [[Unidentified Tusken Raider tribe|Tusken Raider tribe]] carried out[^The-Streets-of-Mos-Espa-4] in [[5 ABY]][^Insider231-3] by the [[Pyke Syndicate]].[^Name-of-Honor-5] [[Pyke|Pykes]] used [[CC-420 pistol|CC-420 pistols]] to slaughter the tribe.[^Comprehensive-SWE-6]
 
 When [[Boba Fett]] returned to their camp after speaking with a [[Pyke Boss|Pyke boss]] in [[Mos Eisley]], he discovered that several members of the tribe were [[Death|killed]], and the symbol of the [[Nikto]] [[Kintan Striders Gang|Kintan Striders]] gang was painted on a tent in their [[Unidentified Tusken Raider camp (Boba Fett)|camp]].[^The-Streets-of-Mos-Espa-4] Later, Fett rescued [[Fennec Shand]], and when he told her about the massacre, Shand replied that it was highly unlikely that the Nikto speeder bikers were able to massacre the [[Tusken Raider|Tusken]] tribe by themselves. After Fett and Shand [[Firespray heist|recovered]] the [[Slave I]], they [[Attack on the Kintan Striders|attacked]] the Kintan Striders to avenge the death of the Tuskens.[^Gathering-Storm-2] Later, The [[Pyke]] boss revealed to [[Cad Bane]] that the Pykes had killed the Tuskens and blamed it on the speeder bike gang. Shortly after, Bane revealed it to Fett.[^Name-of-Honor-5]
 
@@ -60,6 +62,7 @@ The massacre of Boba Fett's Tusken Raider tribe was first mentioned through its 
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[World Building](<https://starwars.fandom.com/wiki/World_Building_(Star_Wars_Insider_227)>)" — [*Star Wars Insider* 227](<https://starwars.fandom.com/wiki/Star_Wars_Insider_227>)
+- *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* (First identified as Tusken massacre)
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 231](<https://starwars.fandom.com/wiki/Star_Wars_Insider_231>)

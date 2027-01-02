@@ -1,8 +1,8 @@
 ---
 title: "Pasqual"
 source: "https://starwars.fandom.com/wiki/Pasqual"
-revision: 15817489
-archived: 2026-12-02
+revision: 15914603
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -39,7 +39,7 @@ Emperor Palpatine dispatched [[Commodore]] [[Idel]], [[Captain]] [[Conro]], and 
 
 ## Behind the scenes
 
-Pasqual first appeared in the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>), which was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>) and published in [2015](<https://starwars.fandom.com/wiki/2015>).
+Pasqual appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L1-1] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-3]
 
 ## Appearances
 
@@ -53,6 +53,7 @@ Pasqual first appeared in the [comic book](<https://starwars.fandom.com/wiki/Sta
 
 [^L1-1]: [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>)
 [^Lando-2-2]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
+[^Marvel-3]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

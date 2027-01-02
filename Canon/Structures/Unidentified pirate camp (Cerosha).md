@@ -1,13 +1,14 @@
 ---
-title: "Unidentified pirate camp (Solace)"
-source: "https://starwars.fandom.com/wiki/Unidentified_pirate_camp_(Solace)"
-revision: 15507030
-archived: 2026-12-03
+title: "Unidentified pirate camp (Cerosha)"
+source: "https://starwars.fandom.com/wiki/Unidentified_pirate_camp_(Cerosha)"
+revision: 15920068
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
+  - "Category - Cerosha locations"
   - "Category - Pirate bases"
 affiliation:
-  - "[[Unidentified pirate group (Solace)]]"
+  - "Unidentified pirate group (Cerosha)"
 continuity: "Canon"
 kind: "Structures"
 tags:
@@ -19,9 +20,9 @@ tags:
 > | **General information** | |
 > | Location | [[Solace]][^Wanderer-1] |
 > | **Chronological and political information** | |
-> | Affiliation | A [[Unidentified pirate group (Solace)\|pirate group]][^Wanderer-1] |
+> | Affiliation | A pirate group[^Wanderer-1] |
 
-A **camp** in the craggy [[Mountain|mountains]] near the [[City|city]] of [[Solace]] on the [[Planet|planet]] [[Cerosha]]. It was the base of operations for a [[Unidentified pirate group (Solace)|pirate group]]. It was abandoned after the [Wanderer](<https://starwars.fandom.com/wiki/Wanderer>) intervened to protect the citizens of Solace.[^Wanderer-1]
+A **camp** in the craggy [[Mountain|mountains]] near the [[City|city]] of [[Solace]] on the [[Planet|planet]] [[Cerosha]]. It was the base of operations for a pirate group. It was abandoned after [[The Wanderer|the Wanderer]] intervened to protect the citizens of Solace.[^Wanderer-1]
 
 ## Appearances
 

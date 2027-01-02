@@ -1,8 +1,8 @@
 ---
 title: "List of planets U"
 source: "https://starwars.fandom.com/wiki/List_of_planets_U"
-revision: 15828776
-archived: 2026-12-02
+revision: 15919575
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Lists of planets"
@@ -139,7 +139,7 @@ tags:
 [^Ring-Race-52]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[Ring Race](<https://starwars.fandom.com/wiki/Ring_Race>)" — [*Star Wars Rebels Magazine* 1](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_1>)
 [^The-Inhabitant-53]: "[The Inhabitant](<https://starwars.fandom.com/wiki/The_Inhabitant>)" — [*Darth Vader – Black, White & Red* 4](<https://starwars.fandom.com/wiki/Darth_Vader_–_Black,_White_&_Red_4>)
 [^RitR-54]: *[Servants of the Empire: Rebel in the Ranks](<https://starwars.fandom.com/wiki/Servants_of_the_Empire:_Rebel_in_the_Ranks>)*
-[^A-Crash-of-Fate-55]: *[A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
+[^A-Crash-of-Fate-55]: *[Galaxy's Edge: A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
 [^Chaos-Rising-56]: *[Thrawn Ascendancy: Chaos Rising](<https://starwars.fandom.com/wiki/Thrawn_Ascendancy:_Chaos_Rising>)*
 [^M-A-57]: *[Master & Apprentice](<https://starwars.fandom.com/wiki/Master_&_Apprentice>)*
 [^Jar-Jar-1-58]: [*Jar Jar* 1](<https://starwars.fandom.com/wiki/Jar_Jar_1>)

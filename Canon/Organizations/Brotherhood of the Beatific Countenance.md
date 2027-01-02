@@ -1,8 +1,8 @@
 ---
 title: "Brotherhood of the Beatific Countenance"
 source: "https://starwars.fandom.com/wiki/Brotherhood_of_the_Beatific_Countenance"
-revision: 15809970
-archived: 2026-12-02
+revision: 15914370
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Force-based organizations"
@@ -65,6 +65,7 @@ The Brotherhood of the Beatific Countenance was a religious organization created
 
 ## Sources
 
+- [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>)
 - *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* (First mentioned)
 - *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)* (First identified as Brotherhood of the Beatific Countenance)
 - [*Star Wars Helmet Collection*: Tam Posla](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_65>) Weapons & Uniforms: Inhabitants of Jedha

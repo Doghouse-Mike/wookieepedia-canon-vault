@@ -1,8 +1,8 @@
 ---
 title: "Idel's Star Destroyer"
 source: "https://starwars.fandom.com/wiki/Idel's_Star_Destroyer"
-revision: 15710955
-archived: 2026-12-02
+revision: 15914640
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Imperial-class Star Destroyers"
@@ -65,6 +65,10 @@ tags:
 
 An ***Imperial*-class Star Destroyer** was commanded by [[Commodore]] [[Idel]] during his mission to capture the stolen [[Yacht|yacht]] *[[Imperialis]]*. Following his failure to prevent the yacht escaping the [[Castell system]], Idel committed [[Death|suicide]] onboard the vessel's bridge.[^Lando-2-2]
 
+## Behind the scenes
+
+The Star Destroyer first appeared in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-2-2] on [August 12](<https://starwars.fandom.com/wiki/August_12>), 2015.[^Marvel-8]
+
 ## Appearances
 
 - [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>) (First appearance)
@@ -79,6 +83,7 @@ An ***Imperial*-class Star Destroyer** was commanded by [[Commodore]] [[Idel]] d
 [^SWCT-5]: [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>) Set: [Blueprints](https://starwarscardtrader.fandom.com/wiki/Blueprints), Card: [Star Destroyer](https://starwarscardtrader.fandom.com/wiki/Star_Destroyer_-_Blueprints)
 [^TIE-models-set-6]: *[IncrediBuilds: Star Wars: TIE Fighter](<https://starwars.fandom.com/wiki/IncrediBuilds:_Star_Wars:_TIE_Fighter>)*
 [^AbEverything-7]: *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
+[^Marvel-8]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

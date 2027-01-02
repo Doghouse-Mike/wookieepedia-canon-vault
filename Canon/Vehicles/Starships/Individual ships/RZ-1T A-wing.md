@@ -1,11 +1,10 @@
 ---
-title: "RZ-1T trainer"
+title: "RZ-1T A-wing"
 aliases:
-  - "A-wing Trainer"
-  - "RZ-1T"
-source: "https://starwars.fandom.com/wiki/RZ-1T_trainer"
-revision: 15717750
-archived: 2026-12-02
+  - "RZ-1T trainer"
+source: "https://starwars.fandom.com/wiki/RZ-1T_A-wing"
+revision: 15917991
+archived: 2027-01-02
 categories:
   - "Category - A-wing starfighter models"
   - "Category - Canon articles"
@@ -27,7 +26,7 @@ ship_class: "Individual ships"
 tags:
   - fandom/starwars
 ---
-> [!infobox|starship] RZ-1T trainer
+> [!infobox|starship] RZ-1T A-wing
 > ![RZ-1T - SW Rebels - SW Databank|250](https://static.wikia.nocookie.net/starwars/images/7/7f/RZ-1T_-_SW_Rebels_-_SW_Databank.png/revision/latest/scale-to-width-down/800)
 >
 > | | |
@@ -88,7 +87,7 @@ The very first appearance of a two-seater A-Wing was in the [*Star Wars* Legends
 - ["The Holocrons of Fate" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/the-holocrons-of-fate-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200309234816/https://www.starwars.com/series/star-wars-rebels/the-holocrons-of-fate-episode-guide))
 - [*Star Wars Helmet Collection*: Wedge Antilles](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_57>) Weapons & Uniforms: Chopper Base — Atollon
 - ["Twin Suns" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/twin-suns-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200310014433/https://www.starwars.com/series/star-wars-rebels/twin-suns-episode-guide))
-- *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)*
+- *[Star Wars: The Rebel Files](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rebel_Files>)* (First identified as RZ-1T trainer)
 - *[IncrediBuilds: Journey to Star Wars: The Last Jedi: A-wing](<https://starwars.fandom.com/wiki/IncrediBuilds:_Journey_to_Star_Wars:_The_Last_Jedi:_A-wing>)*
 - *[Star Wars Encyclopedia of Starfighters and Other Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_of_Starfighters_and_Other_Vehicles>)*
 - *[Ultimate Star Wars, New Edition](<https://starwars.fandom.com/wiki/Ultimate_Star_Wars,_New_Edition>)*

@@ -3,8 +3,8 @@ title: "Gorg"
 aliases:
   - "Chuba"
 source: "https://starwars.fandom.com/wiki/Gorg"
-revision: 15836023
-archived: 2026-12-02
+revision: 15919267
+archived: 2027-01-02
 categories:
   - "Category - Amphibians"
   - "Category - Canon articles"
@@ -71,6 +71,10 @@ The [2023](<https://starwars.fandom.com/wiki/2023>) non-[canon](<https://starwar
 | - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)* (First identified as Gorg) - *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)* - *[Star Wars: Absolutely Everything You Need to Know, Updated and Expanded](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know,_Updated_and_Expanded>)* - *[The Last Jedi: Bomber Command](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Bomber_Command>)* - *[The Last Jedi: Rose Tico: Resistance Fighter](<https://starwars.fandom.com/wiki/The_Last_Jedi:_Rose_Tico:_Resistance_Fighter>)* (Picture only) - *[Solo: A Star Wars Story: Tales from Vandor](<https://starwars.fandom.com/wiki/Solo:_A_Star_Wars_Story:_Tales_from_Vandor>)* (Mentioned only) - *[Star Wars: The Complete Visual Dictionary, New Edition](<https://starwars.fandom.com/wiki/Star_Wars:_The_Complete_Visual_Dictionary,_New_Edition>)* - *[Star Wars By the Numbers](<https://starwars.fandom.com/wiki/Star_Wars_By_the_Numbers>)*: [Every Creature in the Star Wars Movies](https://web.archive.org/web/20211217030312/https://www.youtube.com/watch?v=liYY0_DcgE8) on the official [*Star Wars* Kids](<https://starwars.fandom.com/wiki/StarWarsKids.com>) [YouTube channel](https://www.youtube.com/c/StarWarsKids)  ([original link](https://www.youtube.com/watch?v=liYY0_DcgE8) is obsolete) - *[Star Wars: How Not to Get Eaten by Ewoks and Other Galactic Survival Skills](<https://starwars.fandom.com/wiki/Star_Wars:_How_Not_to_Get_Eaten_by_Ewoks_and_Other_Galactic_Survival_Skills>)* - *[Star Wars: Creatures Big & Small](<https://starwars.fandom.com/wiki/Star_Wars:_Creatures_Big_&_Small>)* - "[Database](<https://starwars.fandom.com/wiki/Database>)" — [*Star Wars - Das offizielle Magazin* 99](<https://starwars.fandom.com/wiki/Star_Wars_-_Das_offizielle_Magazin_99>) - "[Tatooine](<https://starwars.fandom.com/wiki/Tatooine_(reference_book)>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* - [SWCA 2022: 5 Product Reveals We Love from the *Star Wars* Merchandise Sneak Peek Panel](https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220528220823/https://www.starwars.com/news/swca-2022-disney-parks-merchandise-panel)) - *[Star Wars: Dawn of Rebellion: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_Rebellion:_The_Visual_Guide>)* - [*Star Wars: Young Jedi Adventures* Returns for Season 2](https://www.starwars.com/news/young-jedi-adventures-season-2-and-nubs-shorts) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20240614163337/https://www.starwars.com/news/young-jedi-adventures-season-2-and-nubs-shorts)) - *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)* - [Bitey](https://www.starwars.com/databank/bitey) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910140046/https://www.starwars.com/databank/bitey)) - [Gorg](https://www.starwars.com/databank/gorg) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190909203641/https://www.starwars.com/databank/gorg)) - [Hype Fazon](https://www.starwars.com/databank/hype-fazon) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200418133357/https://www.starwars.com/databank/hype-fazon)) (Picture only) - [Office of Acquisitions](https://www.starwars.com/databank/office-of-acquisitions) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20200222121335/https://www.starwars.com/databank/office-of-acquisitions)) |
 | --- |
 
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
+
 ## Notes and references
 
 [^VE-1]: *[Star Wars: The Visual Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars:_The_Visual_Encyclopedia>)*
@@ -91,4 +95,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B4%E3%83%BC%E3%82%B0)
 
 - Related categories:
-- Gorgs
+- [Gorgs](<https://starwars.fandom.com/wiki/Category:Gorgs>)

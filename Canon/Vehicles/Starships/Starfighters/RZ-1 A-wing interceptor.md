@@ -141,7 +141,7 @@ The A-wing was also notable for carrying a [[4x-Phantom Short-Range Sensor Jamme
 
 The A-wing was ideal for missions that required speed: hit-and-run raids, surgical strikes on capital ships, and intelligence gathering missions. A capable pilot could emerge from hyperspace, engage the fighter's powerful suite of imagers and sensors, streak around the objective at top speed, and vanish back into hyperspace all while enemy ground crews scrambled to get fighters airborne.[^TLJ-ICS-22]
 
-During the early rebellion against the [[Galactic Empire]], a [[Trainer (starship)|trainer]] variant of the A-wing, called the [[RZ-1T trainer|RZ-1T]], was developed and used to train aspiring rebel [[Pilot|pilots]]. In addition to the pilot seat, the model also featured a seat for an instructor.[^RZ-1T-24]
+During the early rebellion against the [[Galactic Empire]], a [[Trainer (starship)|trainer]] variant of the A-wing, called the RZ-1T, was developed and used to train aspiring rebel [[Pilot|pilots]]. In addition to the pilot seat, the model also featured a seat for an instructor.[^RZ-1T-24]
 
 ## History
 
@@ -158,7 +158,7 @@ The RZ-1 was based off the original R-22 prototype developed as a replacement fo
 
 Some of the earliest uses of the RZ-1 included use in forces secretly allied with [[Bail Prestor Organa|Bail Organa]] one [[Standard year|year]] after [[Order 66]].[^Ahsoka-14] Years later, a group of A-wing fighters were part of [[Commander]] [[Jun Sato]]'s [[Phoenix Cell]], which was part of a larger rebellion.[^Siege-25]
 
-During the time of early rebellion approximately two years before the [[Battle of Yavin]],[^VK09-Date-26] an [[RZ-1T trainer]] was used by [[Jedi]] [[Padawan]] [[Ezra Bridger]] and [[Jedi Knight]] [[Kanan Jarrus]] to [[Maul's capture of the Ghost crew|save]] their [[Spectres|friends]] from former [[Sith Lord]] [[Maul]], delivering him a [[Sith holocron]] at [[Vizsla Keep 09]].[^THoF-27]
+During the time of early rebellion approximately two years before the [[Battle of Yavin]],[^VK09-Date-26] an RZ-1T trainer was used by [[Jedi]] [[Padawan]] [[Ezra Bridger]] and [[Jedi Knight]] [[Kanan Jarrus]] to [[Maul's capture of the Ghost crew|save]] their [[Spectres|friends]] from former [[Sith Lord]] [[Maul]], delivering him a [[Sith holocron]] at [[Vizsla Keep 09]].[^THoF-27]
 
 ### Galactic Civil War
 

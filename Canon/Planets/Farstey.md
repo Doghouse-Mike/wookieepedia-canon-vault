@@ -47,7 +47,7 @@ tags:
 > ―Jun Sato, in a message to Jan Dodonna
 >
 
-**Farstey** was an unsettled [[Planet|planet]] in the [[Expansion Region]] that became home to a [[Farstey flight school|flight school]] for [[Senator]] [[Mon Mothma]]'s [[Early rebellion against the Galactic Empire|organized rebellion]] against the [[Galactic Empire]]. In a message to [[General]] [[Jan Dodonna]] between [[4 BBY]] and [[3 BBY]], rebel [[Commander]] [[Jun Sato]] recommended having the [[Flight school|flight school]] use [[RZ-1T trainer|RZ-1T trainers]]. Around [[3 ABY]], the [[Imperial Security Bureau]] was suspicious that Farstey was the site of activity from the since-[[Declaration of the Rebel Alliance|formalized]] [[Alliance to Restore the Republic|Rebel Alliance]].
+**Farstey** was an unsettled [[Planet|planet]] in the [[Expansion Region]] that became home to a [[Farstey flight school|flight school]] for [[Senator]] [[Mon Mothma]]'s [[Early rebellion against the Galactic Empire|organized rebellion]] against the [[Galactic Empire]]. In a message to [[General]] [[Jan Dodonna]] between [[4 BBY]] and [[3 BBY]], rebel [[Commander]] [[Jun Sato]] recommended having the [[Flight school|flight school]] use RZ-1T trainers. Around [[3 ABY]], the [[Imperial Security Bureau]] was suspicious that Farstey was the site of activity from the since-[[Declaration of the Rebel Alliance|formalized]] [[Alliance to Restore the Republic|Rebel Alliance]].
 
 ## Description
 
@@ -60,7 +60,7 @@ Farstay was a terrestrial[^Rebel-Files-2] [[Planet|planet]][^Scum-Villainy-3] lo
 > ―Report by Andressa Divo
 >
 
-By the [[Imperial Era|time]] of the [[Galactic Empire]], Farstey was largely unsettled.[^Scum-Villainy-3] However, it eventually became home to a [[Farstey flight school|flight school]] for an [[Early rebellion against the Galactic Empire|organized rebellion]] against the Empire secretly led by [[Senator]] [[Mon Mothma]].[^Rebel-Files-2] Between [[4 BBY]] and [[3 BBY]],[^Date-4] rebel [[Commander]] [[Jun Sato]] wrote a message to [[General]] [[Jan Dodonna]] detailing how helpful[^Rebel-Files-2] he[^Timelines-5] had found the [[RZ-1T trainer]] in certifying [[Pilot|bush pilots]] for [[A-wing starfighter|A-wing starfighters]], stating that the [[Flight school|flight schools]] at Farstey and the astronomical object [[Homon]] could use models of the former if available.[^Rebel-Files-2]
+By the [[Imperial Era|time]] of the [[Galactic Empire]], Farstey was largely unsettled.[^Scum-Villainy-3] However, it eventually became home to a [[Farstey flight school|flight school]] for an [[Early rebellion against the Galactic Empire|organized rebellion]] against the Empire secretly led by [[Senator]] [[Mon Mothma]].[^Rebel-Files-2] Between [[4 BBY]] and [[3 BBY]],[^Date-4] rebel [[Commander]] [[Jun Sato]] wrote a message to [[General]] [[Jan Dodonna]] detailing how helpful[^Rebel-Files-2] he[^Timelines-5] had found the RZ-1T trainer in certifying [[Pilot|bush pilots]] for [[A-wing starfighter|A-wing starfighters]], stating that the [[Flight school|flight schools]] at Farstey and the astronomical object [[Homon]] could use models of the former if available.[^Rebel-Files-2]
 
 ![Farstey was mapped, albeit in the wrong region, in an Imperial Security Bureau report on suspected Rebel Alliance locations.|300](https://static.wikia.nocookie.net/starwars/images/f/f8/Farstey-SV.jpg/revision/latest/scale-to-width-down/800)
 

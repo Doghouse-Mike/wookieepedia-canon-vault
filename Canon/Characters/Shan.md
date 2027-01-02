@@ -1,8 +1,8 @@
 ---
 title: "Shan"
 source: "https://starwars.fandom.com/wiki/Shan"
-revision: 14818660
-archived: 2026-12-03
+revision: 15914634
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -58,7 +58,7 @@ Shan was a [[Color|fair]]-skinned human with brown [[Hair|hair]]. Shan considere
 
 ## Behind the scenes
 
-Shan first appeared in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) mini-series. The comic was published in [2015](<https://starwars.fandom.com/wiki/2015>) and was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) with illustrations by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>).
+Shan appeared in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L2-1] on [August 12](<https://starwars.fandom.com/wiki/August_12>), 2015.[^Marvel-2]
 
 ## Appearances
 
@@ -67,6 +67,7 @@ Shan first appeared in the [second issue](<https://starwars.fandom.com/wiki/Land
 ## Notes and references
 
 [^L2-1]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
+[^Marvel-2]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Jensen Corbyt"
 source: "https://starwars.fandom.com/wiki/Jensen_Corbyt"
-revision: 15807560
-archived: 2026-12-02
+revision: 15916585
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Executive officers"
@@ -99,7 +99,13 @@ Jensen Corbyt wore a brown and blue [New Republic officer's uniform](<https://st
 
 ## Behind the scenes
 
-Jensen Corbyt was portrayed by [Shakira Barrera](<https://starwars.fandom.com/wiki/Shakira_Barrera>) in "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)," the first episode in the [first season](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) of the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) television series *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*,[^Part-One-4] which aired on [August 22](<https://starwars.fandom.com/wiki/August_22>), [2023](<https://starwars.fandom.com/wiki/2023>).[^Release-6] Prior to the episode's release, Corbyt was first revealed in a teaser trailer for the series released on [April 7](<https://starwars.fandom.com/wiki/April_7>) of the same year.[^Teaser-7] The character's name was then revealed by official promotional assets linked to the show released by [Walt Disney Studios](<https://starwars.fandom.com/wiki/The_Walt_Disney_Company>) via [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [August 15](<https://starwars.fandom.com/wiki/August_15>), 2023.[^Getty-8]
+> "*Our allies make an earlier appearance than was expected.*"\
+> "*Nay, 'tis not* Home One*.*"
+>
+> ―Corbyt and the nav droid's altered dialogue in *William Shakespeare's Star Wars: Ahsoka's Tale - Part the First*
+>
+
+Jensen Corbyt was portrayed by [Shakira Barrera](<https://starwars.fandom.com/wiki/Shakira_Barrera>) in "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)," the first episode in the [first season](<https://starwars.fandom.com/wiki/Ahsoka_Season_1>) of the [Disney+](<https://starwars.fandom.com/wiki/Disney+>) television series *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)*,[^Part-One-4] which aired on [August 22](<https://starwars.fandom.com/wiki/August_22>), [2023](<https://starwars.fandom.com/wiki/2023>).[^Release-7] Prior to the episode's release, Corbyt was first revealed in a teaser trailer for the series released on [April 7](<https://starwars.fandom.com/wiki/April_7>) of the same year.[^Teaser-8] The character's name was then revealed by official promotional assets linked to the show released by [Walt Disney Studios](<https://starwars.fandom.com/wiki/The_Walt_Disney_Company>) via [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) on [August 15](<https://starwars.fandom.com/wiki/August_15>), 2023.[^Getty-9] In [Ian Doescher](<https://starwars.fandom.com/wiki/Ian_Doescher>)'s [2026](<https://starwars.fandom.com/wiki/2026>) adaptation of *Ahsoka*, *[William Shakespeare's Star Wars: Ahsoka's Tale - Part the First](<https://starwars.fandom.com/wiki/William_Shakespeare's_Star_Wars:_Ahsoka's_Tale_-_Part_the_First>)*, Corbyt appears in the script as just "First Mate" and has altered dialogue to that in the show.[^Shakespeare-6]
 
 ## Appearances
 
@@ -107,6 +113,10 @@ Jensen Corbyt was portrayed by [Shakira Barrera](<https://starwars.fandom.com/wi
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)" (First appearance)
 - [*Ahsoka* 1](<https://starwars.fandom.com/wiki/Ahsoka_1>)
+
+### Non-canon appearances
+
+- *[William Shakespeare's Star Wars: Ahsoka's Tale - Part the First](<https://starwars.fandom.com/wiki/William_Shakespeare's_Star_Wars:_Ahsoka's_Tale_-_Part_the_First>)*
 
 ## Sources
 
@@ -128,9 +138,10 @@ Jensen Corbyt was portrayed by [Shakira Barrera](<https://starwars.fandom.com/wi
 [^Databank-3]: [First Officer Jensen Corbyt](https://www.starwars.com/databank/first-officer-jensen-corbyt) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20231124001113/https://www.starwars.com/databank/first-officer-jensen-corbyt))
 [^Part-One-4]: ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800) *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part One: Master and Apprentice](<https://starwars.fandom.com/wiki/Part_One:_Master_and_Apprentice>)"
 [^Vesper-5]: [*Star Wars Starships & Vehicles*: *Vesper*](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles_99>) [History of the Ship: *Vesper*](<https://starwars.fandom.com/wiki/History_of_the_Ship>)
-[^Release-6]: [*Ahsoka* Premiere Moves Up to Tuesday, August 22](https://www.starwars.com/news/ahsoka-new-premiere-date) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230818174755/https://www.starwars.com/news/ahsoka-new-premiere-date))
-[^Teaser-7]: [Ahsoka | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=HnzNZ0Mdx4I) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230612045222/https://www.youtube.com/watch?v=HnzNZ0Mdx4I)) ([Posted on StarWars.com](https://web.archive.org/web/20230606075452/https://www.starwars.com/video/ahsoka-teaser-trailer))
-[^Getty-8]: [The Walt Disney Studios All Access - STC-027272 R](https://dam.gettyimages.com/thewaltdisneystudios/allaccess#!asset/vnm39j474kmhgmmcg849xk3) by [The Walt Disney Studios](<https://starwars.fandom.com/wiki/The_Walt_Disney_Company>) on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([August 15](<https://starwars.fandom.com/wiki/August_15>), [2023](<https://starwars.fandom.com/wiki/2023>)) ([backup link](https://ghostarchive.org/archive/1WUmX))
+[^Shakespeare-6]: *[William Shakespeare's Star Wars: Ahsoka's Tale - Part the First](<https://starwars.fandom.com/wiki/William_Shakespeare's_Star_Wars:_Ahsoka's_Tale_-_Part_the_First>)*
+[^Release-7]: [*Ahsoka* Premiere Moves Up to Tuesday, August 22](https://www.starwars.com/news/ahsoka-new-premiere-date) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230818174755/https://www.starwars.com/news/ahsoka-new-premiere-date))
+[^Teaser-8]: [Ahsoka | Teaser Trailer | Disney+](https://www.youtube.com/watch?v=HnzNZ0Mdx4I) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20230612045222/https://www.youtube.com/watch?v=HnzNZ0Mdx4I)) ([Posted on StarWars.com](https://web.archive.org/web/20230606075452/https://www.starwars.com/video/ahsoka-teaser-trailer))
+[^Getty-9]: [The Walt Disney Studios All Access - STC-027272 R](https://dam.gettyimages.com/thewaltdisneystudios/allaccess#!asset/vnm39j474kmhgmmcg849xk3) by [The Walt Disney Studios](<https://starwars.fandom.com/wiki/The_Walt_Disney_Company>) on [Getty Images](https://en.wikipedia.org/wiki/Getty_Images) ([August 15](<https://starwars.fandom.com/wiki/August_15>), [2023](<https://starwars.fandom.com/wiki/2023>)) ([backup link](https://ghostarchive.org/archive/1WUmX))
 
 ## External links
 

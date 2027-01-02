@@ -1,8 +1,8 @@
 ---
 title: "Hera's A-wing"
 source: "https://starwars.fandom.com/wiki/Hera's_A-wing"
-revision: 15517991
-archived: 2026-12-02
+revision: 15915337
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Phoenix Squadron starships"
@@ -63,6 +63,8 @@ Hera piloting her A-wing over Concord Dawn
 
 In [[3 BBY]], Syndulla flew her A-wing alongside other Phoenix Squadron pilots in the [[Concord Dawn system]], hoping to gain permission from the [[Journeyman Protector|Mandalorian Protectors]] to pass through the [[Star system|system]] as part of a new [[Hyperspace route|hyperspace route]] to the [[Planet|planet]] [[Lothal]], however the rebels were [[Dogfight over Concord Dawn|attacked]] by the Protectors, who were working with the Empire, leaving Syndulla's fighter badly damaged.[^The-Protector-of-Concord-Dawn-2]
 
+At some point prior to Phoenix Squadron's near-destruction at the [[Battle of Atollon]], Syndulla's A-wing and two other interceptors came under fire in orbit of an unidentified world.[^ALT-7]
+
 ## Appearances
 
 - ![Rebels-mini-logo|74](https://static.wikia.nocookie.net/starwars/images/b/b9/Rebels-mini-logo.png/revision/latest/scale-to-width-down/800)
@@ -74,6 +76,7 @@ In [[3 BBY]], Syndulla flew her A-wing alongside other Phoenix Squadron pilots i
 - ["The Protector of Concord Dawn" Episode Guide | Star Wars Rebels](https://www.starwars.com/series/star-wars-rebels/the-protector-of-concord-dawn-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200309223124/https://www.starwars.com/series/star-wars-rebels/the-protector-of-concord-dawn-episode-guide)) (First identified as Hera's A-wing)
 - *[The Art of Star Wars Rebels](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars_Rebels>)*
 - *[Star Wars: X-Wing Second Edition](<https://starwars.fandom.com/wiki/Star_Wars:_X-Wing_Second_Edition>)* — [Phoenix Cell Squadron Pack](<https://starwars.fandom.com/wiki/Phoenix_Cell_Squadron_Pack>) Card: [Hera Syndulla — RZ-1 A-Wing](https://xwing-miniatures-second-edition.fandom.com/wiki/Hera_Syndulla_(RZ-1_A-Wing%29)
+- [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[A Lawless Time](<https://starwars.fandom.com/wiki/A_Lawless_Time>)* Card: [Phoenix Squadron Fighters](https://starwarsunlimited.com/card/6abb97903b9783d8c34814bd?printing=6abbc7fc59d166755bdcd78e)  (**[backup link](https://ghostarchive.org/archive/X3M47)**) (Picture only)
 
 ## Notes and references
 
@@ -83,6 +86,7 @@ In [[3 BBY]], Syndulla flew her A-wing alongside other Phoenix Squadron pilots i
 [^AbEverything-4]: *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
 [^FlightLog-5]: *[Poe Dameron: Flight Log](<https://starwars.fandom.com/wiki/Poe_Dameron:_Flight_Log>)*
 [^Art-Gallery-6]: ["The Protector of Concord Dawn" Concept Art Gallery](https://www.starwars.com/series/star-wars-rebels/the-protector-of-concord-dawn-concept-art-gallery) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200309223301/https://www.starwars.com/series/star-wars-rebels/the-protector-of-concord-dawn-concept-art-gallery)) (slide 9)
+[^ALT-7]: [*Star Wars*: Unlimited](<https://starwars.fandom.com/wiki/Star_Wars:_Unlimited>) — *[A Lawless Time](<https://starwars.fandom.com/wiki/A_Lawless_Time>)* Card: [Phoenix Squadron Fighters](https://starwarsunlimited.com/card/6abb97903b9783d8c34814bd?printing=6abbc7fc59d166755bdcd78e)  (**[backup link](https://ghostarchive.org/archive/X3M47)**)
 
 In other languages
 

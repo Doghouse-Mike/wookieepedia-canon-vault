@@ -1,8 +1,8 @@
 ---
 title: "Ahsoka Tano's howler"
 source: "https://starwars.fandom.com/wiki/Ahsoka_Tano's_howler"
-revision: 13811370
-archived: 2026-12-02
+revision: 15919538
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Personnel of Thrawn's forces"
@@ -42,6 +42,7 @@ A **[[Howler|howler]]** was ridden by [[Baylan Skoll]] and later by [[Ahsoka Tan
 - ![AhsokaTitle-Template|66](https://static.wikia.nocookie.net/starwars/images/a/a1/AhsokaTitle-Template.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: Ahsoka](<https://starwars.fandom.com/wiki/Star_Wars:_Ahsoka>)* — "[Part Eight: The Jedi, the Witch, and the Warlord](<https://starwars.fandom.com/wiki/Part_Eight:_The_Jedi,_the_Witch,_and_the_Warlord>)"
+- [*Ahsoka Season* 2](<https://starwars.fandom.com/wiki/Ahsoka_Season_2>)
 
 ## Notes and references
 

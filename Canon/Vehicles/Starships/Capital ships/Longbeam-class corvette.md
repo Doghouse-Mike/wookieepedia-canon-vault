@@ -4,8 +4,8 @@ aliases:
   - "Longbeam"
   - "Longbeam cruiser"
 source: "https://starwars.fandom.com/wiki/Longbeam-class_corvette"
-revision: 15816017
-archived: 2026-12-02
+revision: 15915647
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Corvette classes"
@@ -39,11 +39,11 @@ tags:
 > | **Usage** | |
 > | Affiliation | • [[Galactic Republic]][^Light-of-the-Jedi-3]<br>• [[Republic Defense Coalition]][^Light-of-the-Jedi-3] |
 
-The ***Longbeam*-class corvette**,[^Trials-of-the-Jedi-1] also known as the **Longbeam cruiser**,[^Fallen-Star-2] or **Jedi longbeam**,[^Art-of-THR-4] was a type of [[Warship|warship]] classified as both a [[Corvette|corvette]] and as a [[Cruiser|cruiser]] that utilized by the [[Galactic Republic]], a brand-new design at the time of the [[Great Hyperspace Disaster]] during the [[High Republic Era]]. They were multi-purpose craft that could be used for combat, search and rescue, transport, or other purposes. Longbeams were constructed at the [[Republic shipyards (2)|Republic shipyards]] on [[Hosnian Prime]]. Their shape reminded [[Nautolan]] [[Captain]] [[Finial Bright]] of the [[Hammerfish|hammerfish]] of [[Glee Anselm]]: a blunt "skull" tapering into a sinuous shape reminiscent of a tailfin. Longbeam armaments included a total of six [[Missile|missiles]]. Many of the ships, including Bright's *[[Aurora IX]]*, were used during the Republic and [[Jedi]] effort to save the [[Hetzal system]] during the Great Disaster.[^Light-of-the-Jedi-3]
+The ***Longbeam*-class corvette**,[^Trials-of-the-Jedi-1] also known as the **Longbeam cruiser**,[^Fallen-Star-2] or **Jedi longbeam**,[^Art-of-THR-4] was a type of [[Warship|warship]] classified as both a [[Corvette|corvette]] and as a [[Cruiser|cruiser]] that utilized by the [[Galactic Republic]], a brand-new design at the time of the [[Great Hyperspace Disaster]] during the [[High Republic Era]]. They were multi-purpose craft that could be used for combat, search and rescue, transport, or other purposes. Longbeams were constructed at the [[Republic shipyards (2)|Republic shipyards]] on [[Hosnian Prime]][^Light-of-the-Jedi-3] as well as [[Santhe Shipyards|Corellian Shipyards]] on [[Corellia]].[^CotJ-5] Their shape reminded [[Nautolan]] [[Captain]] [[Finial Bright]] of the [[Hammerfish|hammerfish]] of [[Glee Anselm]]: a blunt "skull" tapering into a sinuous shape reminiscent of a tailfin. Longbeam armaments included a total of six [[Missile|missiles]]. Many of the ships, including Bright's *[[Aurora IX]]*, were used during the Republic and [[Jedi]] effort to save the [[Hetzal system]] during the Great Disaster.[^Light-of-the-Jedi-3]
 
 ## Behind the scenes
 
-The Longbeam cruiser was created for the *[Star Wars: The High Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic>)* multimedia project, making its debut in [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>)'s short story "[Starlight: Go Together](<https://starwars.fandom.com/wiki/Starlight:_Go_Together>)," the first part of which was published in the *[Star Wars Insider](<https://starwars.fandom.com/wiki/Star_Wars_Insider>)* magazine's [199th issue](<https://starwars.fandom.com/wiki/Star_Wars_Insider_199>) on [December 15](<https://starwars.fandom.com/wiki/December_15>), [2020](<https://starwars.fandom.com/wiki/2020>).[^Go-Together-5] Prior to its release, the ship was introduced in "Inside *Star Wars: The High Republic*: Meet the Ships and Vehicles," an article by [Dan Brooks](<https://starwars.fandom.com/wiki/Dan_Brooks>) published on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) on [December 11](<https://starwars.fandom.com/wiki/December_11>) of that year. The design was previously[^Meet-HR-Ships-6] an unused design for the [[MG-100 StarFortress SF-17 heavy bomber]] created for the [2017](<https://starwars.fandom.com/wiki/2017>) [sequel trilogy](<https://starwars.fandom.com/wiki/Sequel_trilogy>) film, [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>), by [James Clyne](<https://starwars.fandom.com/wiki/James_Clyne>).[^Art-of-TLJ-7]
+The Longbeam cruiser was created for the *[Star Wars: The High Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic>)* multimedia project, making its debut in [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>)'s short story "[Starlight: Go Together](<https://starwars.fandom.com/wiki/Starlight:_Go_Together>)," the first part of which was published in the *[Star Wars Insider](<https://starwars.fandom.com/wiki/Star_Wars_Insider>)* magazine's [199th issue](<https://starwars.fandom.com/wiki/Star_Wars_Insider_199>) on [December 15](<https://starwars.fandom.com/wiki/December_15>), [2020](<https://starwars.fandom.com/wiki/2020>).[^Go-Together-6] Prior to its release, the ship was introduced in "Inside *Star Wars: The High Republic*: Meet the Ships and Vehicles," an article by [Dan Brooks](<https://starwars.fandom.com/wiki/Dan_Brooks>) published on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) on [December 11](<https://starwars.fandom.com/wiki/December_11>) of that year. The design was previously[^Meet-HR-Ships-7] an unused design for the [[MG-100 StarFortress SF-17 heavy bomber]] created for the [2017](<https://starwars.fandom.com/wiki/2017>) [sequel trilogy](<https://starwars.fandom.com/wiki/Sequel_trilogy>) film, [*Star Wars*: Episode VIII *The Last Jedi*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_VIII_The_Last_Jedi>), by [James Clyne](<https://starwars.fandom.com/wiki/James_Clyne>).[^Art-of-TLJ-8]
 
 ## Appearances
 
@@ -81,9 +81,10 @@ The Longbeam cruiser was created for the *[Star Wars: The High Republic](<https:
 [^Fallen-Star-2]: [A Much-Needed Jedi Victory in *Star Wars: The High Republic: The Fallen Star* – Exclusive Excerpt](https://www.starwars.com/news/star-wars-the-high-republic-the-fallen-star-exclusive-excerpt) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20211206165225/https://www.starwars.com/news/star-wars-the-high-republic-the-fallen-star-exclusive-excerpt))
 [^Light-of-the-Jedi-3]: *[The High Republic: Light of the Jedi](<https://starwars.fandom.com/wiki/The_High_Republic:_Light_of_the_Jedi>)*
 [^Art-of-THR-4]: *[The Art of Star Wars: The High Republic: Volume II](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_High_Republic:_Volume_II>)*
-[^Go-Together-5]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Starlight: Go Together](<https://starwars.fandom.com/wiki/Starlight:_Go_Together>)" — [*Star Wars Insider* 199](<https://starwars.fandom.com/wiki/Star_Wars_Insider_199>)–[200](<https://starwars.fandom.com/wiki/Star_Wars_Insider_200>)
-[^Meet-HR-Ships-6]: [Inside *Star Wars: The High Republic*: Meet the Ships and Vehicles](https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20201211200745/https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles))
-[^Art-of-TLJ-7]: *[The Art of Star Wars: The Last Jedi](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_Last_Jedi>)*
+[^CotJ-5]: *[Star Wars: The High Republic: Chronicles of the Jedi](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic:_Chronicles_of_the_Jedi>)*
+[^Go-Together-6]: ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800) "[Starlight: Go Together](<https://starwars.fandom.com/wiki/Starlight:_Go_Together>)" — [*Star Wars Insider* 199](<https://starwars.fandom.com/wiki/Star_Wars_Insider_199>)–[200](<https://starwars.fandom.com/wiki/Star_Wars_Insider_200>)
+[^Meet-HR-Ships-7]: [Inside *Star Wars: The High Republic*: Meet the Ships and Vehicles](https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20201211200745/https://www.starwars.com/news/inside-star-wars-the-high-republic-meet-the-ships-and-vehicles))
+[^Art-of-TLJ-8]: *[The Art of Star Wars: The Last Jedi](<https://starwars.fandom.com/wiki/The_Art_of_Star_Wars:_The_Last_Jedi>)*
 
 In other languages
 
@@ -93,4 +94,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Longbeam)
 
 - Related categories:
-- Longbeam cruisers
+- [Longbeam cruisers](<https://starwars.fandom.com/wiki/Category:Longbeam_cruisers>)

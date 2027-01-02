@@ -13,7 +13,7 @@ affiliation:
   - "[[Phoenix Squadron]]"
 type: "Starfighter"
 model:
-  - "[[RZ-1T trainer]]"
+  - "RZ-1T trainer"
 product_line:
   - "[[A-wing starfighter]]"
 crew: "1 pilot"
@@ -32,7 +32,7 @@ tags:
 > |---|---|
 > | **Production information** | |
 > | Product line | [[A-wing starfighter]][^RZ-1T-1] |
-> | Model | [[RZ-1T trainer]][^RZ-1T-1] |
+> | Model | RZ-1T trainer[^RZ-1T-1] |
 > | Type | [[Starfighter]][^RZ-1T-1] |
 > | **Technical specifications** | |
 > | Hyperdrive system | Equipped[^THoF-2] |
@@ -42,7 +42,7 @@ tags:
 > | Destroyed | [[2 BBY]],[^Date-3] [[Tatooine]][^Twin-Suns-4] |
 > | Affiliation | • [[Phoenix Cell]][^THoF-2]<br>• [[Alliance to Restore the Republic]][^Twin-Suns-4]<br>• [[Phoenix Squadron]][^Twin-Suns-4] |
 
-**Ezra Bridger's A-wing** was a [[RZ-1T trainer]] used by [[Jedi]] [[Padawan|padawan]] [[Ezra Bridger]][^THoF-2] in [[2 BBY]].[^Date-3]
+**Ezra Bridger's A-wing** was a RZ-1T trainer used by [[Jedi]] [[Padawan|padawan]] [[Ezra Bridger]][^THoF-2] in [[2 BBY]].[^Date-3]
 
 ## Appearances
 

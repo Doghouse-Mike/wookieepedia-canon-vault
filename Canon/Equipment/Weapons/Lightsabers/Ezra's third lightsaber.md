@@ -3,8 +3,8 @@ title: "Ezra's third lightsaber"
 aliases:
   - "Ezra Bridger's third lightsaber"
 source: "https://starwars.fandom.com/wiki/Ezra's_third_lightsaber"
-revision: 15713658
-archived: 2026-12-02
+revision: 15915329
+archived: 2027-01-02
 categories:
   - "Category - Blue lightsabers"
   - "Category - Canon articles"
@@ -96,6 +96,7 @@ Ezra Bridger wielded his new lightsaber against a zombie death trooper.
 
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)* (First identified as Ezra's third lightsaber)
 - [*Ahsoka*: The Complete First Season](<https://starwars.fandom.com/wiki/Ahsoka:_The_Complete_First_Season>) — "[Ghosts of the Past](<https://starwars.fandom.com/wiki/Ghosts_of_the_Past>)" Featurette
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

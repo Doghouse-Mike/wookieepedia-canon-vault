@@ -223,7 +223,7 @@ While floating in space, AP-5 reflected that he should be frightened but that he
 > ―A rebel trooper to Ezra Bridger on AP-5
 >
 
-After hearing from [[Kanan Jarrus' holocron]] and the [[Sith holocron (Malachor)|Sith holocron]] that the former [[Sith apprentice]] [[Maul]] was planning to kill [[Jedi Master]] [[Obi-Wan Kenobi]], Ezra produced a faux manifest purportedly from AP-5 delivering munitions to Phoenix Squadron's [[RZ-1 A-wing interceptor|A-wing fighters]]. The rebel trooper guarding the airfield was distracted long enough for Ezra to borrow an [[RZ-1T trainer]] and travel to [[Tatooine]] to [[Mission to Tatooine (Imperial Era)|find]] Kenobi.[^Twin-Suns-19]
+After hearing from [[Kanan Jarrus' holocron]] and the [[Sith holocron (Malachor)|Sith holocron]] that the former [[Sith apprentice]] [[Maul]] was planning to kill [[Jedi Master]] [[Obi-Wan Kenobi]], Ezra produced a faux manifest purportedly from AP-5 delivering munitions to Phoenix Squadron's [[RZ-1 A-wing interceptor|A-wing fighters]]. The rebel trooper guarding the airfield was distracted long enough for Ezra to borrow an RZ-1T trainer and travel to [[Tatooine]] to [[Mission to Tatooine (Imperial Era)|find]] Kenobi.[^Twin-Suns-19]
 
 #### Mission to Konkiv
 

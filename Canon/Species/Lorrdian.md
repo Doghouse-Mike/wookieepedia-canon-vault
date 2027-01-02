@@ -3,8 +3,8 @@ title: "Lorrdian"
 aliases:
   - "Lorrdian/Canon"
 source: "https://starwars.fandom.com/wiki/Lorrdian"
-revision: 15713235
-archived: 2026-12-02
+revision: 15914369
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Outer Rim Territories sentient species"
@@ -49,6 +49,7 @@ tags:
 
 ## Sources
 
+- [*Star Wars*: Card Trader](<https://starwars.fandom.com/wiki/Star_Wars:_Card_Trader>)
 - *[Star Wars: Rogue One: The Ultimate Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Rogue_One:_The_Ultimate_Visual_Guide>)* (First identified as Lorrdian)
 - [Much to Learn You Still Have: Talking *Rogue One* Aliens with Pablo Hidalgo](https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20191014043904/https://www.starwars.com/news/much-to-learn-you-still-have-talking-rogue-one-aliens-with-pablo-hidalgo))
 - [*Star Wars Helmet Collection*: Tam Posla](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_65>) Weapons & Uniforms: Inhabitants of Jedha (Picture only)
@@ -70,4 +71,4 @@ In other languages
 - [polski](https://www.ossus.pl/biblioteka/Lorrdianie)
 
 - Related categories:
-- Lorrdians
+- [Lorrdians](<https://starwars.fandom.com/wiki/Category:Lorrdians>)

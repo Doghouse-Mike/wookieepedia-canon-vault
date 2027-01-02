@@ -1,8 +1,8 @@
 ---
 title: "Omera"
 source: "https://starwars.fandom.com/wiki/Omera"
-revision: 15693526
-archived: 2026-12-02
+revision: 15914923
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Farmers"
@@ -147,6 +147,8 @@ Omera was portrayed by [Julia Jones](<https://starwars.fandom.com/wiki/Julia_Jon
 - [Explore Jedha of the High Republic Era and More from Marvel's October 2022 *Star Wars* Comics – Exclusive Preview](https://www.starwars.com/news/marvel-october-2022-star-wars-comics-preview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20220719130626/https://www.starwars.com/news/marvel-october-2022-star-wars-comics-preview)) (Picture only)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - *[Star Wars: The Mandalorian Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian_Visual_Guide>)*
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #95: Omera
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #95: Omera
 - [Omera](https://www.starwars.com/databank/omera) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210124101147/https://www.starwars.com/databank/omera))
 - [Winta](https://www.starwars.com/databank/winta) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20210124100444/https://www.starwars.com/databank/winta))
 

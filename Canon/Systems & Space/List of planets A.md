@@ -1,8 +1,8 @@
 ---
 title: "List of planets A"
 source: "https://starwars.fandom.com/wiki/List_of_planets_A"
-revision: 15693793
-archived: 2026-12-02
+revision: 15919571
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Lists of planets"
@@ -157,7 +157,7 @@ tags:
 [^Rise-of-the-Separatists-20]: *[Rise of the Separatists](<https://starwars.fandom.com/wiki/Rise_of_the_Separatists>)*
 [^Secrets-21]: ![SWRM|62](https://static.wikia.nocookie.net/starwars/images/d/dc/SWRM.png/revision/latest/scale-to-width-down/800) "[Secrets of Sienar](<https://starwars.fandom.com/wiki/Secrets_of_Sienar>)" — [*Star Wars Rebels Magazine* 13](<https://starwars.fandom.com/wiki/Star_Wars_Rebels_Magazine_13>)
 [^Saber-for-Hire-1-22]: [*The High Republic Adventures – Saber for Hire* 1](<https://starwars.fandom.com/wiki/The_High_Republic_Adventures_–_Saber_for_Hire_1>)
-[^A-Crash-of-Fate-23]: *[A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
+[^A-Crash-of-Fate-23]: *[Galaxy's Edge: A Crash of Fate](<https://starwars.fandom.com/wiki/Galaxy's_Edge:_A_Crash_of_Fate>)*
 [^Shadow-of-the-Sith-24]: *[Shadow of the Sith](<https://starwars.fandom.com/wiki/Shadow_of_the_Sith>)*
 [^Dawn-of-Rebellion-VG2-25]: *[Star Wars: Dawn of Rebellion: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_Dawn_of_Rebellion:_The_Visual_Guide>)*
 [^The-New-World-26]: ![SWResistanceLogo|51](https://static.wikia.nocookie.net/starwars/images/0/03/SWResistanceLogo.jpg/revision/latest/scale-to-width-down/800) *[Star Wars Resistance](<https://starwars.fandom.com/wiki/Star_Wars_Resistance>)* — "[The New World](<https://starwars.fandom.com/wiki/The_New_World>)"
@@ -181,7 +181,7 @@ tags:
 [^Collapse-44]: *[Collapse of the Republic](<https://starwars.fandom.com/wiki/Collapse_of_the_Republic>)*
 [^Episode-IV-45]: [*Star Wars*: Episode IV *A New Hope*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IV_A_New_Hope>)
 [^Episode-III-46]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
-[^swe-Bail-47]:  [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
+[^swe-Bail-47]: [Bail Organa](https://web.archive.org/web/20140105185105/http://starwars.com/explore/encyclopedia/characters/bailorgana) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/characters/bailorgana) is defunct)
 [^LPOA-48]: *[Leia, Princess of Alderaan](<https://starwars.fandom.com/wiki/Leia,_Princess_of_Alderaan>)*
 [^The-Eye-49]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[The Eye](<https://starwars.fandom.com/wiki/The_Eye>)"
 [^RiseFall-50]: *[Star Wars: The Rise and Fall of the Galactic Empire](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_and_Fall_of_the_Galactic_Empire>)*

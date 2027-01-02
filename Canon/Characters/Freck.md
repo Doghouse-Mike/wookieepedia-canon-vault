@@ -1,8 +1,8 @@
 ---
 title: "Freck"
 source: "https://starwars.fandom.com/wiki/Freck"
-revision: 15815040
-archived: 2026-12-02
+revision: 15914912
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Condlurans"
@@ -164,6 +164,8 @@ Braff was surprised that, because of the secrecy behind *Obi-Wan Kenobi*'s produ
 - *[The Ultimate Star Wars Quiz Book](<https://starwars.fandom.com/wiki/The_Ultimate_Star_Wars_Quiz_Book>)*
 - [2024 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2024_Topps_Star_Wars_Chrome>) Card: [Freck](https://www.tcdb.com/ViewCard.cfm/sid/445521/cid/25666619/2024-Topps-Chrome-Star-Wars-81-Freck)  ([backup link](https://web.archive.org/web/20251218021900/https://www.tcdb.com/ViewCard.cfm/sid/445521/cid/25666619/2024-Topps-Chrome-Star-Wars-81-Freck))
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #11: Freck
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #11: Freck
 - [Freck](https://www.starwars.com/databank/freck) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220805034719/https://www.starwars.com/databank/freck))
 
 ## Notes and references

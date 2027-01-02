@@ -1,8 +1,8 @@
 ---
 title: "Gharial"
 source: "https://starwars.fandom.com/wiki/Gharial"
-revision: 15894960
-archived: 2026-12-21
+revision: 15914910
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -175,14 +175,15 @@ Gharial was portrayed by [Andrew Brooke](<https://starwars.fandom.com/wiki/Andre
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[*Andor* Season 2 Companion](<https://starwars.fandom.com/wiki/Andor_Season_2_Companion>)" — [*Star Wars Insider* 233](<https://starwars.fandom.com/wiki/Star_Wars_Insider_233>) (Indirect mention only)
-- [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: Sergeant Gharial
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #67: Sergeant Gharial
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #67: Sergeant Gharial
 - [Sergeant Gharial](https://www.starwars.com/databank/sergeant-gharial) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250514145022/https://www.starwars.com/databank/sergeant-gharial))
 
 ## Notes and references
 
 [^Date-1]: "[Make It Stop](<https://starwars.fandom.com/wiki/Make_It_Stop>)" dates the events of "[Who Else Knows?](<https://starwars.fandom.com/wiki/Who_Else_Knows?>)" and "[Jedha, Kyber, Erso](<https://starwars.fandom.com/wiki/Jedha,_Kyber,_Erso>)" to [[1 BBY]]. The audio description of the latter episode established that Gharial is [[Death|killed]] on [[Coruscant]] during its events.
 [^WhoElse-2]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Who Else Knows?](<https://starwars.fandom.com/wiki/Who_Else_Knows?>)"
-[^Card-Trader-3]: [2026 Topps Star Wars Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: Sergeant Gharial
+[^Card-Trader-3]: [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: Sergeant Gharial
 [^WhoElseAD-4]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Who Else Knows?](<https://starwars.fandom.com/wiki/Who_Else_Knows?>)" (Audio description from [Disney+](<https://starwars.fandom.com/wiki/Disney+>))
 [^Kyber-5]: ![Andor logo new|40](https://static.wikia.nocookie.net/starwars/images/7/75/Andor_logo_new.png/revision/latest/scale-to-width-down/800) *[Star Wars: Andor](<https://starwars.fandom.com/wiki/Star_Wars:_Andor>)* — "[Jedha, Kyber, Erso](<https://starwars.fandom.com/wiki/Jedha,_Kyber,_Erso>)"
 [^Databank-6]: [Sergeant Gharial](https://www.starwars.com/databank/sergeant-gharial) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250514145022/https://www.starwars.com/databank/sergeant-gharial))

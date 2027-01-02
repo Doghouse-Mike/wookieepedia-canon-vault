@@ -3,8 +3,8 @@ title: "Zia Zaldor Zanna"
 aliases:
   - "Zia Zanna"
 source: "https://starwars.fandom.com/wiki/Zia_Zaldor_Zanna"
-revision: 15725578
-archived: 2026-12-03
+revision: 15918792
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Humans"
@@ -105,7 +105,7 @@ Zanna later accompanied the Jedi younglings to the windy planet [[Kondoraan]], w
 
 Zanna was a [[Force-sensitive]] [[Human|human]] with [[Color|black]] [[Hair|hair]], green [[Eye|eyes]], and tan skin.[^Encyclopedia-1]
 
-She was wise, kind, patient, and gentle with the younglings she instructed.[^TYJ-5] She had a childhood rivalry with the pirate, Ace Kallisto, but as they both grew older she came to realize that Kallisto wasn't all bad.[^The-Jedi-and-the-Thief-4] A realization that would lead her to a life–long[^Encyclopedia-1] belief that people who do bad things could later make the choice to do good.[^The-Jedi-and-the-Thief-4]
+She was wise, kind, patient, and gentle with the younglings she instructed.[^TYJ-5] She had a childhood rivalry with the pirate, Ace Kallisto, but as they both grew older she came to realize that Kallisto wasn't all bad.[^The-Jedi-and-the-Thief-4] A realization that would lead her to a life–long[^Encyclopedia-1] belief that people who do bad things could later make the choice to do good.[^The-Jedi-and-the-Thief-4] She was scared of [[Spider|spiders]] and had a dislike to [[Snap rat|snap rats]].[^A-Sticky-Situation-18]
 
 ## Appearances
 
@@ -145,6 +145,7 @@ She was wise, kind, patient, and gentle with the younglings she instructed.[^TYJ
 [^TGGD-15]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[The Growing Green Danger](<https://starwars.fandom.com/wiki/The_Growing_Green_Danger>)"
 [^Charhound-Chase-16]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[Charhound Chase](<https://starwars.fandom.com/wiki/Charhound_Chase>)"
 [^TGLG-17]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[The Great Leaf Glide](<https://starwars.fandom.com/wiki/The_Great_Leaf_Glide>)"
+[^A-Sticky-Situation-18]: *[Star Wars: Young Jedi Adventures](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Adventures>)* — "[A Sticky Situation](<https://starwars.fandom.com/wiki/A_Sticky_Situation>)"
 
 In other languages
 

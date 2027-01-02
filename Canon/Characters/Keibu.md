@@ -1,8 +1,8 @@
 ---
 title: "Keibu"
 source: "https://starwars.fandom.com/wiki/Keibu"
-revision: 15769896
-archived: 2026-12-02
+revision: 15914945
+archived: 2027-01-02
 categories:
   - "Category - Anoobas"
   - "Category - Canon articles"
@@ -79,6 +79,8 @@ Keibu was first pictured in a trailer for the film released on the official *[St
 - [Who is Embo?](https://www.starwars.com/news/who-is-embo) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260601075449/https://www.starwars.com/news/who-is-embo))
 - [LEGO *Star Wars*](<https://starwars.fandom.com/wiki/LEGO_Star_Wars>) (Set: [75451 Hutt Palace Sentry Droid Showdown](https://brickipedia.fandom.com/wiki/75451_Hutt_Palace_Sentry_Droid_Showdown))
 - [The Galactically Good "Doggos" of *Star Wars* - Update](https://www.starwars.com/news/star-wars-dogs) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20260918145522/https://www.starwars.com/news/star-wars-dogs))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #188: Keibu
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #188: Keibu
 
 ## Notes and references
 

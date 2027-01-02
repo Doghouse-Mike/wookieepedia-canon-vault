@@ -1,8 +1,8 @@
 ---
 title: "Dasi Oran"
 source: "https://starwars.fandom.com/wiki/Dasi_Oran"
-revision: 15835149
-archived: 2026-12-02
+revision: 15914915
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Galactic Empire senators"
@@ -67,6 +67,8 @@ Oran was portrayed by [Raphael Roger Levy](<https://starwars.fandom.com/wiki/Rap
 - [*Andor* Season 2](<https://starwars.fandom.com/wiki/Andor_Season_2>) — [Celebration Europe](<https://starwars.fandom.com/wiki/Celebration_Europe_(2023)>) exclusive trailer (First pictured)
 - [Andor | Official Trailer | Final Season Streaming April 22 on Disney+](https://www.youtube.com/watch?v=duN-KQgOjYs) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250324152119/https://www.youtube.com/watch?v=duN-KQgOjYs))
 - [Star Wars Celebration LIVE! 2025 - DAY 2](https://www.youtube.com/watch?v=q0trVP56Cy0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250418195329/https://www.youtube.com/watch?v=q0trVP56Cy0))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #41: Senator Oran
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #41: Senator Oran
 - [Dasi Oran](https://www.starwars.com/databank/dasi-oran) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250507140407/https://www.starwars.com/databank/dasi-oran))
 
 ## Notes and references

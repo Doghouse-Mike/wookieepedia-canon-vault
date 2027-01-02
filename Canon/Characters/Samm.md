@@ -1,8 +1,8 @@
 ---
 title: "Samm"
 source: "https://starwars.fandom.com/wiki/Samm"
-revision: 15717860
-archived: 2026-12-03
+revision: 15914951
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Ghormans"
@@ -77,6 +77,8 @@ Samm was created for the [second season](<https://starwars.fandom.com/wiki/Andor
 
 ## Sources
 
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #159: Samm
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #159: Samm
 - [Samm](https://www.starwars.com/databank/samm) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20250501150008/https://www.starwars.com/databank/samm))
 
 ## Notes and references

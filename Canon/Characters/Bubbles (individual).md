@@ -1,8 +1,8 @@
 ---
 title: "Bubbles (individual)"
 source: "https://starwars.fandom.com/wiki/Bubbles_(individual)"
-revision: 15809981
-archived: 2026-12-02
+revision: 15919954
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Individuals of unspecified gender"
@@ -50,6 +50,8 @@ Bubbles first appeared in "[Zero Friends Again](<https://starwars.fandom.com/wik
 - ["Zero Friends Again" Episode Guide | Star Wars: Skeleton Crew](https://www.starwars.com/series/skeleton-crew/season-1-episode-6-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250101170415/https://www.starwars.com/series/skeleton-crew/season-1-episode-6-episode-guide))
 - [*Skeleton Crew* Explained | Episode 6 - "Zero Friends Again"](https://www.starwars.com/news/skeleton-crew-highlights-106) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20250102154754/https://www.starwars.com/news/skeleton-crew-highlights-106)) (Picture only)
 - [Skeleton Crew | Official Clip | Episode 6 Now Streaming on Disney+](https://www.youtube.com/watch?v=SBFoAS156lQ) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250108140856/https://www.youtube.com/watch?v=SBFoAS156lQ))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #168: Bubbles
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #168: Bubbles
 
 ## Notes and references
 

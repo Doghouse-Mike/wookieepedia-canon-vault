@@ -49,7 +49,7 @@ tags:
 > ―Jun Sato, in a message to Jan Dodonna
 >
 
-**Homon** was an astronomical object in the [[Mid Rim Territories|Mid Rim]] where a [[Homon flight school|flight school]] was located, serving an [[Early rebellion against the Galactic Empire|organized rebellion]] against the [[Galactic Empire]] led by [[Senator]] [[Mon Mothma]]. In a message to fellow rebel [[General]] [[Jan Dodonna]], [[Commander]] [[Jun Sato]] suggested that the [[RZ-1T trainer]] could be used by the [[Flight school|flight schools]] on Homon and the [[Planet|planet]] [[Farstey]].
+**Homon** was an astronomical object in the [[Mid Rim Territories|Mid Rim]] where a [[Homon flight school|flight school]] was located, serving an [[Early rebellion against the Galactic Empire|organized rebellion]] against the [[Galactic Empire]] led by [[Senator]] [[Mon Mothma]]. In a message to fellow rebel [[General]] [[Jan Dodonna]], [[Commander]] [[Jun Sato]] suggested that the RZ-1T trainer could be used by the [[Flight school|flight schools]] on Homon and the [[Planet|planet]] [[Farstey]].
 
 ## Description
 
@@ -64,7 +64,7 @@ Homon was a terrestrial astronomical object[^Rebel-Files-3] located in an eponym
 
 Jun Sato recommended that Homon and Farstey could make use of RZ-1T trainers.
 
-During the [[Imperial Era|reign]] of the [[Galactic Empire]], Homon was the site of a [[Homon flight school|flight school]] for an [[Early rebellion against the Galactic Empire|organized rebellion]] against the Empire secretly led by [[Senator]] [[Mon Mothma]].[^Rebel-Files-3] Between [[4 BBY]] and [[3 BBY]],[^Date-4] rebel [[Commander]] [[Jun Sato]] wrote to [[General]] [[Jan Dodonna]], detailing how[^Rebel-Files-3] he[^Timelines-5] had found the [[RZ-1T trainer]] helpful in certifying [[Pilot|bush pilots]] for [[A-wing starfighter|A-wing starfighters]]. Sato added that the [[Flight school|flight schools]] on Homon and[^Rebel-Files-3] the [[Planet|planet]][^Scum-Villainy-6] [[Farstey]] could make use of training [[Starship|craft]] models if available.[^Rebel-Files-3]
+During the [[Imperial Era|reign]] of the [[Galactic Empire]], Homon was the site of a [[Homon flight school|flight school]] for an [[Early rebellion against the Galactic Empire|organized rebellion]] against the Empire secretly led by [[Senator]] [[Mon Mothma]].[^Rebel-Files-3] Between [[4 BBY]] and [[3 BBY]],[^Date-4] rebel [[Commander]] [[Jun Sato]] wrote to [[General]] [[Jan Dodonna]], detailing how[^Rebel-Files-3] he[^Timelines-5] had found the RZ-1T trainer helpful in certifying [[Pilot|bush pilots]] for [[A-wing starfighter|A-wing starfighters]]. Sato added that the [[Flight school|flight schools]] on Homon and[^Rebel-Files-3] the [[Planet|planet]][^Scum-Villainy-6] [[Farstey]] could make use of training [[Starship|craft]] models if available.[^Rebel-Files-3]
 
 In [[2 BBY]],[^2-BBY-7] a [[The galaxy|galactic]] map was made for Mothma, which covered the rebellion's [[Safe world|safe worlds]], [[Starfighter|starfighter]] hubs at level five or higher, operations headquarters, [[Shadow planet|shadow planets]], and deep [[Realspace|space]] caches. Homon was marked on the [[Map|map]] as one of three starfighter hubs of level five or above, the other two being Farstey and[^Rebel-Files-3] the planet[^HC79-Porkins-8] [[Tierfon]]. The map, as well as Sato's message to Dodonna, were both eventually collected by [[Archivist|archivist]] [[Hendri Underholt]] and included in the archive of non-electronic documents known as *[[The Rebel Files]]*.[^Rebel-Files-3]
 

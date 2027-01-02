@@ -1,8 +1,8 @@
 ---
 title: "Imperial Facility 729-D"
 source: "https://starwars.fandom.com/wiki/Imperial_Facility_729-D"
-revision: 15813451
-archived: 2026-12-02
+revision: 15914647
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Deep space stations"
@@ -43,7 +43,7 @@ Shortly after the [[Theft of the Imperialis|theft]] of Palpatine's personal [[Ya
 
 ## Behind the scenes
 
-Imperial Facility 729-D first appeared in the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Lando* 3](<https://starwars.fandom.com/wiki/Lando_3>), which was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) and illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>).[^Lando-3-1]
+Imperial Facility 729-D appeared in the [third issue](<https://starwars.fandom.com/wiki/Lando_3>) to the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-3-1] on [August 26](<https://starwars.fandom.com/wiki/August_26>), 2015.[^Marvel-3]
 
 ## Appearances
 
@@ -57,6 +57,7 @@ Imperial Facility 729-D first appeared in the [2015](<https://starwars.fandom.co
 
 [^Lando-3-1]: [*Lando* 3](<https://starwars.fandom.com/wiki/Lando_3>)
 [^Lando-2-2]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
+[^Marvel-3]: [Lando (2015) #3](https://www.marvel.com/comics/issue/57419/lando_2015_3) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040532/https://www.marvel.com/comics/issue/57419/lando_2015_3))
 
 In other languages
 

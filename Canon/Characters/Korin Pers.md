@@ -1,8 +1,8 @@
 ---
 title: "Korin Pers"
 source: "https://starwars.fandom.com/wiki/Korin_Pers"
-revision: 15712539
-archived: 2026-12-02
+revision: 15914606
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Cyborgs with prosthetics"
@@ -110,7 +110,7 @@ Korin Pers was the respected Sava who was a reputable expert on ancient antiquit
 
 ## Behind the scenes
 
-Korin Pers first appeared as a secondary character [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>), a [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) published in [2015](<https://starwars.fandom.com/wiki/2015>) which was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) and illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>).
+Korin Pers first appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L1-2] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-8]
 
 ## Appearances
 
@@ -145,6 +145,7 @@ Korin Pers first appeared as a secondary character [*Star Wars: Lando*](<https:/
 [^L4-5]: [*Lando* 4](<https://starwars.fandom.com/wiki/Lando_4>)
 [^Episode-III-6]: [*Star Wars*: Episode III *Revenge of the Sith*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_III_Revenge_of_the_Sith>)
 [^L2-7]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
+[^Marvel-8]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

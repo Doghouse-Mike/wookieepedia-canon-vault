@@ -3,8 +3,8 @@ title: "Toren's interpreter"
 aliases:
   - "Papa Toren's interpreter"
 source: "https://starwars.fandom.com/wiki/Toren's_interpreter"
-revision: 14765563
-archived: 2026-12-03
+revision: 15914612
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Criminals"
@@ -40,7 +40,7 @@ A **Ximpi** was the interpreter of [[Toren|Papa Toren]] on the [[Planet|planet]]
 
 ## Behind the scenes
 
-Toren's interpreter appeared in the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>), which was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) and illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>).
+Toren's interpreter appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L1-1] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-2]
 
 ## Appearances
 
@@ -49,6 +49,7 @@ Toren's interpreter appeared in the [2015](<https://starwars.fandom.com/wiki/201
 ## Notes and references
 
 [^L1-1]: [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>)
+[^Marvel-2]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

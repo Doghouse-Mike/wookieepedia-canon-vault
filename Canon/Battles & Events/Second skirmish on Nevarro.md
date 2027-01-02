@@ -1,8 +1,8 @@
 ---
 title: "Second skirmish on Nevarro"
 source: "https://starwars.fandom.com/wiki/Second_skirmish_on_Nevarro"
-revision: 15818743
-archived: 2026-12-03
+revision: 15914990
+archived: 2027-01-02
 categories:
   - "Category - Battles in 9 ABY"
   - "Category - Battles of Nevarro"
@@ -42,6 +42,7 @@ The mission appeared in "[Chapter 12: The Siege](<https://starwars.fandom.com/wi
 - ![The-Mandalorian-logo|64](https://static.wikia.nocookie.net/starwars/images/4/4f/The-Mandalorian-logo.png/revision/latest/scale-to-width-down/800)
 
    *[Star Wars: The Mandalorian](<https://starwars.fandom.com/wiki/Star_Wars:_The_Mandalorian>)* — "[Chapter 12: The Siege](<https://starwars.fandom.com/wiki/Chapter_12:_The_Siege>)" (First appearance)
+- *[Grogu Cutest In The Galaxy](<https://starwars.fandom.com/wiki/Grogu_Cutest_In_The_Galaxy>)* — "[Grogu gets a tummy ache during a space chase](<https://starwars.fandom.com/wiki/Grogu_gets_a_tummy_ache_during_a_space_chase>)"
 - *[Star Wars: The Book of Boba Fett](<https://starwars.fandom.com/wiki/Star_Wars:_The_Book_of_Boba_Fett>)* — "[Chapter 5: Return of the Mandalorian](<https://starwars.fandom.com/wiki/Chapter_5:_Return_of_the_Mandalorian>)" (Indirect mention only)
 
 ## Sources

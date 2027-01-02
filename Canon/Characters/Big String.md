@@ -1,8 +1,8 @@
 ---
 title: "Big String"
 source: "https://starwars.fandom.com/wiki/Big_String"
-revision: 14765519
-archived: 2026-12-02
+revision: 15914635
+archived: 2027-01-02
 categories:
   - "Category - Amphibians"
   - "Category - Canon articles"
@@ -57,7 +57,7 @@ Big String was a crime lord and member amphibian species. String had [[Color|gre
 
 ## Behind the scenes
 
-Big String first appeared as a minor antagonist in the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) story [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). He was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), drawn by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and colored by [Paul Mounts](<https://starwars.fandom.com/wiki/Paul_Mounts>).
+Big String appeared in the [second issue](<https://starwars.fandom.com/wiki/Lando_2>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-2-1] on [August 12](<https://starwars.fandom.com/wiki/August_12>), 2015.[^Marvel-2]
 
 ## Appearances
 
@@ -66,6 +66,7 @@ Big String first appeared as a minor antagonist in the [2015](<https://starwars.
 ## Notes and references
 
 [^Lando-2-1]: [*Lando* 2](<https://starwars.fandom.com/wiki/Lando_2>)
+[^Marvel-2]: [Lando (2015) #2](https://www.marvel.com/comics/issue/56758/lando_2015_2) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180211040150/https://www.marvel.com/comics/issue/56758/lando_2015_2))
 
 In other languages
 

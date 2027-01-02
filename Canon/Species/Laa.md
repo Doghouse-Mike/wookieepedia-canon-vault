@@ -4,8 +4,8 @@ aliases:
   - "Fantailed Laa"
   - "Fantailed Laa fish"
 source: "https://starwars.fandom.com/wiki/Laa"
-revision: 15815650
-archived: 2026-12-02
+revision: 15919244
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -96,6 +96,10 @@ Laa, along with fellow scalefish [[Doo|doo]], [[Ray|ray]], [[Mee|mee]], [[Faa|fa
 
    "[The Book of Beasts](<https://starwars.fandom.com/wiki/The_Book_of_Beasts>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>) (Indirect mention only)
 - *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
+
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 
 ## Notes and references
 

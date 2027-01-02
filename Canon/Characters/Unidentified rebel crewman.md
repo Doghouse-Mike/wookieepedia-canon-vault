@@ -31,7 +31,7 @@ tags:
 > ―Rebel Crewman to Ezra Bridger
 >
 
-A **crewman** was a [[Human|human]] who served in the [[Alliance to Restore the Republic|Rebel Alliance]].[^Twin-Suns-1] In [[2 BBY]],[^Timelines-2] at [[Chopper Base]], the crewman attempted to prevent [[Ezra Bridger]] from stealing an [[RZ-1T trainer]] to go off on an [[Mission to Tatooine (Imperial Era)|unauthorized mission]].[^Twin-Suns-1]
+A **crewman** was a [[Human|human]] who served in the [[Alliance to Restore the Republic|Rebel Alliance]].[^Twin-Suns-1] In [[2 BBY]],[^Timelines-2] at [[Chopper Base]], the crewman attempted to prevent [[Ezra Bridger]] from stealing an RZ-1T trainer to go off on an [[Mission to Tatooine (Imperial Era)|unauthorized mission]].[^Twin-Suns-1]
 
 ## Behind the scenes
 

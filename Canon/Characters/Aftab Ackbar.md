@@ -4,8 +4,8 @@ aliases:
   - "Aftab"
   - "Minibar"
 source: "https://starwars.fandom.com/wiki/Aftab_Ackbar"
-revision: 15880898
-archived: 2026-12-02
+revision: 15914916
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Exegol air team personnel"
@@ -187,7 +187,7 @@ Aftab Ackbar was created for the [December](<https://starwars.fandom.com/wiki/De
 
 Early in the filmmaking process for *The Rise of Skywalker*, director [J.J. Abrams](<https://starwars.fandom.com/wiki/J.J._Abrams>) and screenwriter Chris Terrio discussed Admiral Ackbar's death and wondered if the character could have had a child, resulting in Aftab Ackbar. Originally, Terrio was only temporarily used to voice Ackbar, but Abrams decided to keep it.[^VanityFair-25] In development, Aftab was referred to as "Minibar." He originated in an October [2017](<https://starwars.fandom.com/wiki/2017>) version of the story where he was going to appear on the planet that became [[Pasaana]].[^Art-of-22]
 
-According to merchandise released prior to *The Rise of Skywalker*'s release, Ackbar held the rank of general.[^Advance-Graphics-26] This is contradicted by the film's credits and associated media, which list him as a colonel.[^Episode-IX-7][^TROS-VD-5] The [2021](<https://starwars.fandom.com/wiki/2021>) [twelfth](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles_12>) issue of De Agostini's *[Star Wars Starships & Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles>)* magazine mistakenly refers to him as "Aftat."[^De-Ag-27]
+According to merchandise released prior to *The Rise of Skywalker*'s release, Ackbar held the rank of general.[^Advance-Graphics-26] This is contradicted by the film's credits and associated media, which list him as a colonel.[^Episode-IX-7][^TROS-VD-5] The [2021](<https://starwars.fandom.com/wiki/2021>) [twelfth](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles_12>) issue of [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s *[Star Wars Starships & Vehicles](<https://starwars.fandom.com/wiki/Star_Wars_Starships_&_Vehicles>)* magazine mistakenly refers to him as "Aftat."[^De-Ag-27]
 
 ### Non-canon media
 
@@ -240,6 +240,8 @@ In the [2022](<https://starwars.fandom.com/wiki/2022>) non-canon video game *[LE
 
    "[A Certain Point of View](<https://starwars.fandom.com/wiki/A_Certain_Point_of_View_(department)>)" — [*Star Wars Insider* 219](<https://starwars.fandom.com/wiki/Star_Wars_Insider_219>)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #54: Colonel Aftab Ackbar
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #54: Colonel Aftab Ackbar
 - [Aftab Ackbar](https://www.starwars.com/databank/aftab-ackbar) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20220716155142/https://www.starwars.com/databank/aftab-ackbar))
 
 ## Notes and references

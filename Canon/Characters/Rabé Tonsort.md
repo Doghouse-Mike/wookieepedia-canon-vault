@@ -5,8 +5,8 @@ aliases:
   - "Rabene Tonsort"
   - "Rabé"
 source: "https://starwars.fandom.com/wiki/Rabé_Tonsort"
-revision: 15804791
-archived: 2026-12-02
+revision: 15914913
+archived: 2027-01-02
 categories:
   - "Category - Actors"
   - "Category - Amidalans"
@@ -198,8 +198,7 @@ Rabé was portrayed by [Brazilian](https://en.wikipedia.org/wiki/Brazil) actress
 
 ## Sources
 
-
-   [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
+- [Naboo royal handmaidens](https://web.archive.org/web/20140127101512/http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/groups/nabooroyalhandmaidens) is defunct)
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)* (Indirect mention only)
 
 - [*Star Wars Helmet Collection*: Naboo Royal Guard](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_54>)
@@ -218,6 +217,8 @@ Rabé was portrayed by [Brazilian](https://en.wikipedia.org/wiki/Brazil) actress
 - [The Dark Lord Tempts Sabé in Marvel's *Star Wars: Darth Vader* #32 - Exclusive Preview](https://www.starwars.com/news/marvel-darth-vader-32-preview) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20230315143313/https://www.starwars.com/news/marvel-darth-vader-32-preview))
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
 - [Star Wars: Skeleton Crew | Behind the Design | Disney+](https://www.youtube.com/watch?v=-N11lYPwaS4) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20250122194549/https://www.youtube.com/watch?v=-N11lYPwaS4))
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #15: Rabé
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #15: Rabé
 - [Confederacy of Independent Systems](https://www.starwars.com/databank/confederacy-of-independent-systems) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20201220231055/https://www.starwars.com/databank/confederacy-of-independent-systems)) (Picture only)
 - [Naboo Royal Guards](https://www.starwars.com/databank/naboo-royal-guards) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910040004/https://www.starwars.com/databank/naboo-royal-guards)) (Picture only)
 - [Otoh Gunga](https://www.starwars.com/databank/otoh-gunga) in the [Databank](<https://starwars.fandom.com/wiki/Databank_(2014-)>) ([backup link](https://web.archive.org/web/20190910035845/https://www.starwars.com/databank/otoh-gunga)) (Picture only)

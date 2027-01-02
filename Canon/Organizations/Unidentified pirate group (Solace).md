@@ -16,9 +16,9 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Organization type | [[Pirate]] group[^Wanderer-1] |
-> | Headquarters | A [[Unidentified pirate camp (Solace)\|base]], [[Cerosha]][^Wanderer-1] |
+> | Headquarters | A base, [[Cerosha]][^Wanderer-1] |
 
-A **pirate group** was comprised of a variety of [[Species|species]] including [[Bith]], [[Abednedo]], [[Twi'lek|Twi'leks]], and [[Human|Humans]]. It operated near the [[City|city]] of [[Solace]] on the [[Planet|planet]] [[Cerosha]]. The [[Pirate|pirates]] were known for carrying out violent raids on the citizens of Solace and demanding [[Currency|payment]] for safe passage in and out of the city. Eventually the group and its [[Unidentified pirate camp (Solace)|base]] was disputed by the [Wanderer](<https://starwars.fandom.com/wiki/Wanderer>).[^Wanderer-1]
+A **pirate group** was comprised of a variety of [[Species|species]] including [[Bith]], [[Abednedo]], [[Twi'lek|Twi'leks]], and [[Human|Humans]]. It operated near the [[City|city]] of [[Solace]] on the [[Planet|planet]] [[Cerosha]]. The [[Pirate|pirates]] were known for carrying out violent raids on the citizens of Solace and demanding [[Currency|payment]] for safe passage in and out of the city. Eventually the group and its base was disputed by the [Wanderer](<https://starwars.fandom.com/wiki/Wanderer>).[^Wanderer-1]
 
 ## Appearances
 

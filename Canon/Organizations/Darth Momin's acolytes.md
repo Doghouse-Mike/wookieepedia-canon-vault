@@ -3,8 +3,8 @@ title: "Darth Momin's acolytes"
 aliases:
   - "Momin's acolytes"
 source: "https://starwars.fandom.com/wiki/Darth_Momin's_acolytes"
-revision: 15038451
-archived: 2026-12-02
+revision: 15914656
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Sith cults"
@@ -23,26 +23,33 @@ tags:
 > |---|---|
 > | **General information** | |
 > | Leader(s) | [[Darth Momin]][^Dark-Lord-22-1] |
-> | Location(s) | [[Unidentified city (Momin)\|Unidentified city]][^Dark-Lord-22-1] |
+> | Location(s) | A [[Unidentified city (Momin)\|city]][^Dark-Lord-22-1] |
 > | **Historical information** | |
 > | Date dissolved | Prior to [[14 BBY]][^Vader-18-Chronology-Note-2] |
 > | **Other information** | |
 > | Affiliation | [[Sith]] Order[^Dark-Lord-22-1] |
 
-Prior to the [[Imperial Era|Age]] of the [[Galactic Empire]], [[Sith Lord]] [[Darth Momin|Momin]] led a group of **acolytes** in his quest to satisfy the [[Dark side of the Force|dark side of the Force]]. He utilized them, alongside resources inherited from his Master, [[Darth Shaa]].[^Dark-Lord-22-1]
+At lest a [[Millennium|millennium]] before the [Age](<https://starwars.fandom.com/wiki/Age_of_Empire>) of the [[Galactic Empire]], the [[Sith Lord]] [[Darth Momin]] led a group of **acolytes** in his quest to create a work that would satisfy the [[Dark side of the Force|dark side of the Force]]. Momin used them—along with resources inherited from his master, [[Darth Shaa]]—to construct a [[Darth Momin's superweapon|superweapon]], which he then [[Darth Momin's destruction of a city|fired upon]] [[Unidentified city (Momin)|a city]]. However, they were confronted by a pair of Jedi Knights who arrived to stop him; despite their efforts, the acolytes were unable to completely stop them.[^Dark-Lord-22-1]
 
 ## Behind the scenes
 
-Momin's acolytes debuted in the [2018](<https://starwars.fandom.com/wiki/2018>) [canon](<https://starwars.fandom.com/wiki/Canon>) comic [*Darth Vader* (2017) 22](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_22>) in a flashback. The comic was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) and illustrated by [Giuseppe Camuncoli](<https://starwars.fandom.com/wiki/Giuseppe_Camuncoli>).[^Dark-Lord-22-1]
+The acolytes appeared in a flashback in the [twenty-second](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_22>) issue of the [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) series [*Star Wars: Darth Vader* (2017)](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_(2017)>). The comic was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Giuseppe Camuncoli](<https://starwars.fandom.com/wiki/Giuseppe_Camuncoli>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Dark-Lord-22-1] on [October 17](<https://starwars.fandom.com/wiki/October_17>), [2018](<https://starwars.fandom.com/wiki/2018>).[^Marvel-3]
 
 ## Appearances
 
 - [*Darth Vader* (2017) 22](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_22>) (First appearance) (In flashback(s))
 
+## Sources
+
+- *[The Star Wars Book](<https://starwars.fandom.com/wiki/The_Star_Wars_Book>)*
+- "[Darth Maul and Other Followers of the Dark Side](<https://starwars.fandom.com/wiki/Darth_Maul_and_Other_Followers_of_the_Dark_Side>)" — *[Star Wars Encyclopedia](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia_(series)>)* (Picture only)
+- [*Star Wars: Darth Vader* 86](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_86>) [The Dark Side: Darth Momin](<https://starwars.fandom.com/wiki/The_Dark_Side_(department)>)
+
 ## Notes and references
 
 [^Dark-Lord-22-1]: [*Darth Vader* (2017) 22](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_22>)
 [^Vader-18-Chronology-Note-2]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Tarkin*](<https://starwars.fandom.com/wiki/Tarkin_(novel)>) to [[14 BBY]]. As [[Anakin Skywalker|Darth Vader]] knows about [[Wilhuff Tarkin]]'s past on [[Eriadu]] in [*Darth Vader* (2017) 18](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_18>), which he only learned about in *Tarkin*, issue 18 must take place after the novel. The later issue [*Darth Vader* (2017) 19](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_19>) featured the [[Second Sister]], who was [[Death|killed]] in *[Star Wars Jedi: Fallen Order](<https://starwars.fandom.com/wiki/Star_Wars_Jedi:_Fallen_Order>)*. *Fallen Order* takes place five years after the [[Great Jedi Purge]], which is dated to 19 BBY by *Star Wars: Galactic Atlas*. Therefore, *Star Wars Jedi: Fallen Order* is also set in 14 BBY. As *Darth Vader: Dark Lord of the Sith 18* is between both *Tarkin* and *Darth Vader: Dark Lord of the Sith 19*, the events of the issue must take place in 14 BBY. Since [*Darth Vader* (2017) 20](<https://starwars.fandom.com/wiki/Darth_Vader_(2017)_20>) takes places immediately after the 19th issue, the events of this issue must also take place in 14 BBY.
+[^Marvel-3]: [Darth Vader (2017) #22](https://www.marvel.com/comics/issue/68128/darth_vader_2017_22) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20181014031410/https://www.marvel.com/comics/issue/68128/darth_vader_2017_22))
 
 In other languages
 

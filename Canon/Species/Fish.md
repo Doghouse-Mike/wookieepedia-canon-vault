@@ -1,8 +1,8 @@
 ---
 title: "Fish"
 source: "https://starwars.fandom.com/wiki/Fish"
-revision: 15812436
-archived: 2026-12-02
+revision: 15919257
+archived: 2027-01-02
 categories:
   - "Category - Biological classifications"
   - "Category - Canon articles"
@@ -68,6 +68,7 @@ On [[Nal Hutta]], an [[Gatori's species|alien]] [[Fisher|fisher]] named [[Gatori
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars: Build Your Own Adventure: Galactic Missions](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Build_Your_Own_Adventure:_Galactic_Missions>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)*
 
@@ -87,4 +88,4 @@ In other languages
 - [Türkçe](https://starwarsturkiye.com/wiki/Bal%C4%B1k)
 
 - Related categories:
-- Fish
+- [Fish](<https://starwars.fandom.com/wiki/Category:Fish>)

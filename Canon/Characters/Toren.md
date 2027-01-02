@@ -3,8 +3,8 @@ title: "Toren"
 aliases:
   - "Papa Toren"
 source: "https://starwars.fandom.com/wiki/Toren"
-revision: 15820940
-archived: 2026-12-03
+revision: 15914611
+archived: 2027-01-02
 categories:
   - "Category - Axaleem"
   - "Category - Canon articles"
@@ -71,8 +71,8 @@ Ultimately, the assault failed because Poe's [[Astromech droid|astromech droid]]
 
 ## Personality and traits
 
-> "*What... happened to... Papa Toren? First... time I've... ever heard him... make a sound.*"\
-> "*One of his... creatures... died. Was... in the air... when grav field... shut off. Smashed...into...ground.*"
+> "*What… happened to… Papa Toren? First… time I've… ever heard him… make a sound.*"\
+> "*One of his… creatures… died. Was… in the air… when grav field… shut off. Smashed…into…ground.*"
 >
 > ―Isin and Kan Be observing Toren's grief
 >
@@ -83,7 +83,7 @@ As a mob boss, Toren commanded a gang in Megalox prison. His desire to escape th
 
 ## Behind the scenes
 
-Toren first appeared in the [2015](<https://starwars.fandom.com/wiki/2015>) [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>), which was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>) and illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>).
+Toren first appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^L1-2] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-13]
 
 ## Appearances
 
@@ -128,6 +128,7 @@ Toren first appeared in the [2015](<https://starwars.fandom.com/wiki/2015>) [Mar
 [^Poe-date-10]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)* states that [[Poe Dameron]] began leading [[Black Squadron (Resistance)|Black Squadron]] on missions two [[Standard year|years]] before the [[Hosnian Cataclysm|Starkiller Incident]], which *[Star Wars: Galactic Atlas](<https://starwars.fandom.com/wiki/Star_Wars:_Galactic_Atlas>)* dates to [[34 ABY]]. The [[Mission to Ovanis|mission to Ovanis]] was the first mission that [[Color|Black]] [[Squadron]] undertook as stated in [*Poe Dameron* 1](<https://starwars.fandom.com/wiki/Poe_Dameron_1>). The [[Mission to Megalox Beta|mission to Megalox Beta]] takes place immediately after the [[Mission to Ovanis|mission to Ovanis]] so it must therefore also take place in [[32 ABY]].
 [^PD5-11]: [*Poe Dameron* 5](<https://starwars.fandom.com/wiki/Poe_Dameron_5>)
 [^PD6-12]: [*Poe Dameron* 6](<https://starwars.fandom.com/wiki/Poe_Dameron_6>)
+[^Marvel-13]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 

@@ -1,8 +1,8 @@
 ---
 title: "Aktropaw"
 source: "https://starwars.fandom.com/wiki/Aktropaw"
-revision: 15896903
-archived: 2026-12-21
+revision: 15915311
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Clan mothers"
@@ -83,6 +83,7 @@ Aktropaw
 
    "[Diana Lee Inosanto](<https://starwars.fandom.com/wiki/Diana_Lee_Inosanto_(article)>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>)
 - *[Star Wars Encyclopedia: The Comprehensive Guide to the Star Wars Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Encyclopedia:_The_Comprehensive_Guide_to_the_Star_Wars_Galaxy>)*
+- [Ahsoka Season 2 | Official Trailer | Streaming January 20 on Disney+](https://www.youtube.com/watch?v=fxsU7IsaJm0) on the official *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [YouTube channel](https://www.youtube.com/c/StarWars) ([backup link](https://web.archive.org/web/20270101015747/https://www.youtube.com/watch?v=fxsU7IsaJm0))
 
 ## Notes and references
 

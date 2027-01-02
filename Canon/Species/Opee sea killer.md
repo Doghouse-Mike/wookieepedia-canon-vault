@@ -1,8 +1,8 @@
 ---
 title: "Opee sea killer"
 source: "https://starwars.fandom.com/wiki/Opee_sea_killer"
-revision: 15890481
-archived: 2026-12-21
+revision: 15919270
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Carnivorous creatures"
@@ -100,6 +100,7 @@ Opee sea killers lurked inside [[Cave|caves]] in [[Naboo]]'s [[Ocean|ocean]] dep
 
 ### Non-canon sources
 
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Yoda's Galaxy Atlas](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Yoda's_Galaxy_Atlas>)* (Picture only)
 
 ## Notes and references

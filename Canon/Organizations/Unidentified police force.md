@@ -1,8 +1,8 @@
 ---
 title: "Unidentified police force"
 source: "https://starwars.fandom.com/wiki/Unidentified_police_force"
-revision: 15723485
-archived: 2026-12-03
+revision: 15914927
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Law enforcement agencies"
@@ -39,6 +39,8 @@ A **police force** operated during the [[Republic Era]] in a [[Unidentified city
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[Tales of Destiny](<https://starwars.fandom.com/wiki/Tales_of_Destiny>)" — [*Star Wars Insider* 236](<https://starwars.fandom.com/wiki/Star_Wars_Insider_236>)
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #92: Niro
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #92: Niro
 
 ## Notes and references
 

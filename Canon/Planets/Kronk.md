@@ -1,8 +1,8 @@
 ---
 title: "Kronk"
 source: "https://starwars.fandom.com/wiki/Kronk"
-revision: 15914322
-archived: 2026-12-31
+revision: 15914677
+archived: 2027-01-02
 categories:
   - "Category - Astronomical objects in the Outer Rim Territories"
   - "Category - Astronomical objects in the Slice"
@@ -26,6 +26,8 @@ tags:
   - fandom/starwars
 ---
 > [!infobox|planet] Kronk
+> ![Kronk-AcolyteVG|250](https://static.wikia.nocookie.net/starwars/images/3/34/Kronk-AcolyteVG.png/revision/latest/scale-to-width-down/800)
+>
 > | | |
 > |---|---|
 > | **Astrographical information** | |
@@ -48,11 +50,15 @@ In [[231 BBY]],[^Date-4] the Jedi Master, realizing that she missed her [[Time|t
 
 ## Behind the scenes
 
-Kronk was mentioned in the [2021](<https://starwars.fandom.com/wiki/2021>) young-adult novel *[The High Republic: Out of the Shadows](<https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows>)*, written by [Justina Ireland](<https://starwars.fandom.com/wiki/Justina_Ireland>) and published as part of the *[Star Wars: The High Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic>)* multimedia project's[^Out-of-the-Shadows-3] [Phase I](<https://starwars.fandom.com/wiki/Phase_I:_Light_of_the_Jedi>).[^High-Republic-Reader-s-guide-7]
+Kronk was first mentioned in the [2021](<https://starwars.fandom.com/wiki/2021>) young-adult novel *[The High Republic: Out of the Shadows](<https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows>)*, written by [Justina Ireland](<https://starwars.fandom.com/wiki/Justina_Ireland>) and published as part of the *[Star Wars: The High Republic](<https://starwars.fandom.com/wiki/Star_Wars:_The_High_Republic>)* multimedia project's[^Out-of-the-Shadows-3] [Phase I](<https://starwars.fandom.com/wiki/Phase_I:_Light_of_the_Jedi>).[^High-Republic-Reader-s-guide-7]
 
 ## Appearances
 
 - *[The High Republic: Out of the Shadows](<https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows>)* (and [audiobook](<https://starwars.fandom.com/wiki/The_High_Republic:_Out_of_the_Shadows_(audiobook)>)) (First mentioned)
+
+## Sources
+
+- *[Star Wars: The Acolyte: The Visual Guide](<https://starwars.fandom.com/wiki/Star_Wars:_The_Acolyte:_The_Visual_Guide>)*
 
 ## Notes and references
 

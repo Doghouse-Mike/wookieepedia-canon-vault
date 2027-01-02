@@ -4,8 +4,8 @@ aliases:
   - "Quinlan Vos' unit"
   - "Quinlan Vos's unit"
 source: "https://starwars.fandom.com/wiki/Quinlan_Vos's_legion"
-revision: 15716820
-archived: 2026-12-02
+revision: 15914511
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Grand Army of the Republic legions"
@@ -44,8 +44,7 @@ A **legion** within the [[Grand Army of the Republic]] led by [[Jedi General]] [
 
 ## Sources
 
-
-   [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
+- [Saleucami](https://web.archive.org/web/20131012134556/http://starwars.com/explore/encyclopedia/locations/saleucami) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/saleucami) is defunct)
 - [*Star Wars Helmet Collection*: Commander Neyo](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_33>) Helmets: Commander Neyo
 - [*Star Wars Helmet Collection*: First Order Engineer](<https://starwars.fandom.com/wiki/Star_Wars_Helmet_Collection_68>) Databank A-Z: Pre Vizsla–Quinlan Vos (Indirect mention only)
 - *[Star Wars: The Lightsaber Collection](<https://starwars.fandom.com/wiki/Star_Wars:_The_Lightsaber_Collection>)* (Indirect mention only)
@@ -65,4 +64,5 @@ A **legion** within the [[Grand Army of the Republic]] led by [[Jedi General]] [
 
 In other languages
 
+- [español](https://starwars.fandom.com/es/wiki/Legi%C3%B3n_de_Quinlan_Vos)
 - [Türkçe](https://starwarsturkiye.com/wiki/Quinlan_Vos%27un_birimi)

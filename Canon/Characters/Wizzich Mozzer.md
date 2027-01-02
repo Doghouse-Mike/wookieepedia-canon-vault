@@ -1,8 +1,8 @@
 ---
 title: "Wizzich Mozzer"
 source: "https://starwars.fandom.com/wiki/Wizzich_Mozzer"
-revision: 15725016
-archived: 2026-12-03
+revision: 15914917
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Cyclorrians"
@@ -67,6 +67,8 @@ Wizzich Mozzer was portrayed by *[Star Wars](<https://starwars.fandom.com/wiki/S
 - ![SWInsider|50](https://static.wikia.nocookie.net/starwars/images/8/83/SWInsider.png/revision/latest/scale-to-width-down/800)
 
    "[The Eyes Have It](<https://starwars.fandom.com/wiki/The_Eyes_Have_It>)" — [*Star Wars Insider* 202](<https://starwars.fandom.com/wiki/Star_Wars_Insider_202>) (Picture only)
+- [2026 Topps *Star Wars* Chrome](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome>) Card: #5: Wizzich Mozzer
+- [2026 Topps *Star Wars* Chrome Sapphire Edition](<https://starwars.fandom.com/wiki/2026_Topps_Star_Wars_Chrome_Sapphire_Edition>) Card: #5: Wizzich Mozzer
 
 ## Notes and references
 
@@ -74,7 +76,7 @@ Wizzich Mozzer was portrayed by *[Star Wars](<https://starwars.fandom.com/wiki/S
 [^TROS-VD-2]: *[Star Wars: The Rise of Skywalker: The Visual Dictionary](<https://starwars.fandom.com/wiki/Star_Wars:_The_Rise_of_Skywalker:_The_Visual_Dictionary>)*
 [^Date-3]: *[Star Wars: Timelines](<https://starwars.fandom.com/wiki/Star_Wars:_Timelines>)* dates the events of [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>), including Mozzer's appearance, to [[35 ABY]].
 [^TROS-4]: [*Star Wars*: Episode IX *The Rise of Skywalker*](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>)
-[^WarwickTwitter-5]: [Warwick Davis](<https://starwars.fandom.com/wiki/Warwick_Davis>) ([@WarwickADavis](https://twitter.com/WarwickADavis)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/WarwickADavis/status/1210224024388874240)): "That is indeed one of the characters I play in [Star Wars: Episode IX The Rise of Skywalker](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>)" (screenshot)
+[^WarwickTwitter-5]: [Warwick Davis](<https://starwars.fandom.com/wiki/Warwick_Davis>) ([@WarwickADavis](https://twitter.com/WarwickADavis)) on [Twitter](https://en.wikipedia.org/wiki/X_(social_network%29) ([post](https://twitter.com/WarwickADavis/status/1210224024388874240)): "That is indeed one of the characters I play in [Star Wars: Episode IX The Rise of Skywalker](<https://starwars.fandom.com/wiki/Star_Wars:_Episode_IX_The_Rise_of_Skywalker>)" ([backup link](https://web.archive.org/web/20191226155951/https://twitter.com/WarwickADavis/status/1210224024388874240)) (screenshot)
 
 In other languages
 

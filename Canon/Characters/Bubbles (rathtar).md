@@ -1,8 +1,8 @@
 ---
-title: "Bubbles"
-source: "https://starwars.fandom.com/wiki/Bubbles"
-revision: 15032013
-archived: 2026-12-02
+title: "Bubbles (rathtar)"
+source: "https://starwars.fandom.com/wiki/Bubbles_(rathtar)"
+revision: 15914938
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Individuals of unspecified gender"

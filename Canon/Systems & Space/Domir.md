@@ -1,8 +1,8 @@
 ---
 title: "Domir"
 source: "https://starwars.fandom.com/wiki/Domir"
-revision: 15707797
-archived: 2026-12-02
+revision: 15919540
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Dathomir system locations"
@@ -39,7 +39,7 @@ tags:
 
 The sun of Dathomir first appeared in "[Revenge](<https://starwars.fandom.com/wiki/Revenge_(episode)>),"[^Revenge-4] the twenty-second episode in the [fourth season](<https://starwars.fandom.com/wiki/The_Clone_Wars:_Season_Four>) of the *[Star Wars: The Clone Wars](<https://starwars.fandom.com/wiki/Star_Wars:_The_Clone_Wars>)* animated television series, which first aired on [March 14](<https://starwars.fandom.com/wiki/March_14>), [2012](<https://starwars.fandom.com/wiki/2012>).[^TCWEG-5]
 
-In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the sun's name was revealed in the [fourty-ninth issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_49>) of the *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)* magazine, published by De Agostini on [December 9](<https://starwars.fandom.com/wiki/December_9>), [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-49-1] In *[Star Wars Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>)* the sun's name was first revealed in
+In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>), the sun's name was revealed in the [fourty-ninth issue](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_49>) of the *[Star Wars: Build the Millennium Falcon](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon>)* magazine, published by [DeAgostini](<https://starwars.fandom.com/wiki/DeAgostini>) on [December 9](<https://starwars.fandom.com/wiki/December_9>), [2015](<https://starwars.fandom.com/wiki/2015>).[^BMF-49-1] In *[Star Wars Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>)* the sun's name was first revealed in
 *[Geonosis and the Outer Rim Worlds](<https://starwars.fandom.com/wiki/Geonosis_and_the_Outer_Rim_Worlds>)*, a sourcebook for the *[Star Wars Roleplaying Game](<https://starwars.fandom.com/wiki/Star_Wars_Roleplaying_Game>)* published by [Wizards of the Coast](<https://starwars.fandom.com/wiki/Wizards_of_the_Coast>) on [March 24](<https://starwars.fandom.com/wiki/March_24>), [2004](<https://starwars.fandom.com/wiki/2004>).[^GatORW-6]
 
 ## Appearances
@@ -54,8 +54,7 @@ In the new *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<
 ## Sources
 
 - ["Revenge" Episode Guide | The Clone Wars](https://www.starwars.com/series/clone-wars/revenge-episode-guide) on [StarWars.com](<https://starwars.fandom.com/wiki/StarWars.com>) ([backup link](https://web.archive.org/web/20200325201856/https://www.starwars.com/series/clone-wars/revenge-episode-guide)) (Picture only)
-
-   [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct) (Indirect mention only)
+- [Dathomir](https://web.archive.org/web/20131226051854/http://starwars.com/explore/encyclopedia/locations/dathomir) in the [Encyclopedia](<https://starwars.fandom.com/wiki/Encyclopedia_(StarWars.com)>)  ([original site](http://starwars.com/explore/encyclopedia/locations/dathomir) is defunct) (Indirect mention only)
 - *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)* (Indirect mention only)
 - [*Star Wars: Build the Millennium Falcon* 49](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_49>) [Guide to the Galaxy: Visiting Dathomir](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>) (First identified as Domir)
 - [*Star Wars: Build the Millennium Falcon* 59](<https://starwars.fandom.com/wiki/Star_Wars:_Build_the_Millennium_Falcon_59>) [Guide to the Galaxy: Denizens of Dathomir](<https://starwars.fandom.com/wiki/Guide_to_the_Galaxy>)

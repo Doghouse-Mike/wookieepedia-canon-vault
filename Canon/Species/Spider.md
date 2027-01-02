@@ -3,8 +3,8 @@ title: "Spider"
 aliases:
   - "Arachnid"
 source: "https://starwars.fandom.com/wiki/Spider"
-revision: 15819923
-archived: 2026-12-03
+revision: 15919283
+archived: 2027-01-02
 categories:
   - "Category - Arthropods"
   - "Category - Biological classifications"
@@ -50,6 +50,7 @@ A swarm of spice spiders
 ### Non-canon sources
 
 - *[LEGO Star Wars: Choose Your Side: Doodle Activity Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars:_Choose_Your_Side:_Doodle_Activity_Book>)*
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
 - *[LEGO Star Wars Character Encyclopedia Updated Edition](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Character_Encyclopedia_Updated_Edition>)*
 
 ## Notes and references
@@ -74,4 +75,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%AF%E3%83%A2)
 
 - Related categories:
-- Arachnids
+- [Arachnids](<https://starwars.fandom.com/wiki/Category:Arachnids>)

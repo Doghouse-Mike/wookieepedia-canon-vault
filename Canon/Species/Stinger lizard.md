@@ -1,8 +1,8 @@
 ---
 title: "Stinger lizard"
 source: "https://starwars.fandom.com/wiki/Stinger_lizard"
-revision: 15894522
-archived: 2026-12-21
+revision: 15919884
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Yavin 4"
@@ -31,11 +31,11 @@ tags:
 > | Point of origin | [[Yavin 4]][^DV-6-1] |
 > | Habitat | • [[Forest]][^DV-6-1]<br>• [[Jungle]][^DV-6-1] |
 
-**Stinger lizards** were an exotic [[Species|species]] of [[Lizard|lizard]] [[Homeworld|native]] to the [[Forest|forested]] [[Jungle|jungle]] [[Moon|moon]] [[Yavin 4]], the fourth moon of the [[Gas giant|gas giant]] [[Yavin Prime]].[^DV-6-1]
+**Stinger lizards** were an exotic type of [[Lizard|lizard]] [[Homeworld|native]] to the [[Forest|forested]] [[Jungle|jungle]] [[Moon|moon]] [[Yavin 4]], the fourth moon of the [[Gas giant|gas giant]] [[Yavin Prime]].[^DV-6-1]
 
 ## Behind the scenes
 
-Stinger lizards were mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the "Planets" section of [*Star Wars: Darth Vader* 6](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_6_(magazine)>), an issue of [De Agostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [*Star Wars: Darth Vader*](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_(magazine)>) magazine[^DV-6-1] which published around [February](<https://starwars.fandom.com/wiki/February>) [2025](<https://starwars.fandom.com/wiki/2025>).[^Issue-Date-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [stinger lizards](<https://starwars.fandom.com/wiki/Stinger_lizard/Legends>) first appeared in *[Young Jedi Knights: Lightsabers](<https://starwars.fandom.com/wiki/Young_Jedi_Knights:_Lightsabers>)*, the fourth book in the *[Star Wars: Young Jedi Knights](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Knights>)* novel series which was written by [Kevin J. Anderson](<https://starwars.fandom.com/wiki/Kevin_J._Anderson>) and [Rebecca Moesta](<https://starwars.fandom.com/wiki/Rebecca_Moesta>) and published in [March](<https://starwars.fandom.com/wiki/March>) [1996](<https://starwars.fandom.com/wiki/1996>).[^TERC-3]
+Stinger lizards were mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in the "Planets" section of [*Star Wars: Darth Vader* 6](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_6_(magazine)>), an issue of [DeAgostini](<https://starwars.fandom.com/wiki/DeAgostini>)'s [*Star Wars: Darth Vader*](<https://starwars.fandom.com/wiki/Star_Wars:_Darth_Vader_(magazine)>) magazine[^DV-6-1] which published around [February](<https://starwars.fandom.com/wiki/February>) [2025](<https://starwars.fandom.com/wiki/2025>).[^Issue-Date-2] In the [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>) continuity, [stinger lizards](<https://starwars.fandom.com/wiki/Stinger_lizard/Legends>) first appeared in *[Young Jedi Knights: Lightsabers](<https://starwars.fandom.com/wiki/Young_Jedi_Knights:_Lightsabers>)*, the fourth book in the *[Star Wars: Young Jedi Knights](<https://starwars.fandom.com/wiki/Star_Wars:_Young_Jedi_Knights>)* novel series which was written by [Kevin J. Anderson](<https://starwars.fandom.com/wiki/Kevin_J._Anderson>) and [Rebecca Moesta](<https://starwars.fandom.com/wiki/Rebecca_Moesta>) and published in [1996](<https://starwars.fandom.com/wiki/1996>).[^TERC-3]
 
 ## Sources
 

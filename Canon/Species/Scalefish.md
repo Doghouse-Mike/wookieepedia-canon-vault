@@ -1,8 +1,8 @@
 ---
 title: "Scalefish"
 source: "https://starwars.fandom.com/wiki/Scalefish"
-revision: 15797307
-archived: 2026-12-03
+revision: 15919261
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Creatures of Naboo"
@@ -66,6 +66,10 @@ Scalefish first appeared in the [1999](<https://starwars.fandom.com/wiki/1999>) 
    "[The Book of Beasts](<https://starwars.fandom.com/wiki/The_Book_of_Beasts>)" — [*Star Wars Insider* 228](<https://starwars.fandom.com/wiki/Star_Wars_Insider_228>)
 - *[Star Wars Bestiary, Vol. 1: Creatures of the Galaxy](<https://starwars.fandom.com/wiki/Star_Wars_Bestiary,_Vol._1:_Creatures_of_the_Galaxy>)*
 
+### Non-canon sources
+
+- *[LEGO Star Wars Ideas Book](<https://starwars.fandom.com/wiki/LEGO_Star_Wars_Ideas_Book>)*
+
 ## Notes and references
 
 [^AEYNTK-1]: *[Star Wars: Absolutely Everything You Need to Know](<https://starwars.fandom.com/wiki/Star_Wars:_Absolutely_Everything_You_Need_to_Know>)*
@@ -78,4 +82,4 @@ In other languages
 - [日本語](https://starwars.fandom.com/ja/wiki/%E3%82%B9%E3%82%B1%E3%83%BC%E3%83%AB%E3%83%95%E3%82%A3%E3%83%83%E3%82%B7%E3%83%A5)
 
 - Related categories:
-- Scalefish
+- [Scalefish](<https://starwars.fandom.com/wiki/Category:Scalefish>)

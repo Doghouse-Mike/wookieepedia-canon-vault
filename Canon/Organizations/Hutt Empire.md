@@ -1,8 +1,8 @@
 ---
 title: "Hutt Empire"
 source: "https://starwars.fandom.com/wiki/Hutt_Empire"
-revision: 15832021
-archived: 2026-12-02
+revision: 15915442
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Empires"
@@ -24,13 +24,13 @@ tags:
 > | **Historical information** | |
 > | Date established | By several [[Millennium\|millennia]] before the [[Imperial Era]][^Friends-1] |
 
-The **Hutt Empire** was an [[Politics|empire]] which shared its name with the [[Hutt]] [[Species|species]] that was a major power in the [[Outer Rim Territories]] during the Old Republic-era. [[Millennium|Millennia]] before the [[Imperial Era]], the [[Zygerrian Slave Empire]] supplied [[Slavery|enslaved]] individuals to the Hutt Empire.[^Friends-1]
+The **Hutt Empire** was an [[Politics|empire]] which shared its name with the [[Hutt]] [[Species|species]] that was a major power in the [[Outer Rim Territories]] during the [[Age of the Old Republic|Old Republic-era]]. [[Millennium|Millennia]] before the [[Imperial Era]], the [[Zygerrian Slave Empire]] supplied [[Slavery|enslaved]] individuals to the Hutt Empire.[^Friends-1]
 
 ## Behind the scenes
 
 The Hutt Empire was mentioned in the current *[Star Wars](<https://starwars.fandom.com/wiki/Star_Wars>)* [canon](<https://starwars.fandom.com/wiki/Canon>) in *[Friends Like These](<https://starwars.fandom.com/wiki/Friends_Like_These>)*,[^Friends-1] a [2016](<https://starwars.fandom.com/wiki/2016>)[^BN-2] adventure book for [Fantasy Flight Games](<https://starwars.fandom.com/wiki/Fantasy_Flight_Games>)' [*Star Wars: Age of Rebellion*](<https://starwars.fandom.com/wiki/Star_Wars:_Age_of_Rebellion_(roleplaying_game)>) [roleplaying series](<https://starwars.fandom.com/wiki/Roleplaying_game>).[^Friends-1] In [*Star Wars* Legends](<https://starwars.fandom.com/wiki/Star_Wars_Legends>), the [Hutt Empire](<https://starwars.fandom.com/wiki/Hutt_Empire/Legends>) was an [empire](<https://starwars.fandom.com/wiki/Politics/Legends>) of the [Hutt](<https://starwars.fandom.com/wiki/Hutt/Legends>) [species](<https://starwars.fandom.com/wiki/Species/Legends>) that existed during the [Pre-Republic era](<https://starwars.fandom.com/wiki/Pre-Republic_era>) until around [15,000 BBY](<https://starwars.fandom.com/wiki/15,000_BBY/Legends>)[^TEA-3] that was first mentioned in "[Hutt and Seek](<https://starwars.fandom.com/wiki/Hutt_and_Seek>),"[^HuttAndSeek-4] a short story written by [Chris Cassidy](<https://starwars.fandom.com/wiki/Chris_Cassidy>) and [Tish Pahl](<https://starwars.fandom.com/wiki/Tish_Eggleston_Pahl>)[^TERC-5] in the anthology book *[Tales from the New Republic](<https://starwars.fandom.com/wiki/Tales_from_the_New_Republic>)* published by [Bantam Spectra](<https://starwars.fandom.com/wiki/Bantam_Spectra>) in [December](<https://starwars.fandom.com/wiki/December>) [1999](<https://starwars.fandom.com/wiki/1999>).[^Penguin-Paperback-6]
 
-## Sources
+## Appearances
 
 - *[Friends Like These](<https://starwars.fandom.com/wiki/Friends_Like_These>)* (First mentioned)
 

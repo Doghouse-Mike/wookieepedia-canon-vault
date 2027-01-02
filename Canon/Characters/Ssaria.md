@@ -4,8 +4,8 @@ aliases:
   - "Burning Moff"
   - "Fiend of Castell"
 source: "https://starwars.fandom.com/wiki/Ssaria"
-revision: 15819972
-archived: 2026-12-03
+revision: 15914608
+archived: 2027-01-02
 categories:
   - "Category - Canon articles"
   - "Category - Females"
@@ -60,6 +60,10 @@ At some point after the [[Battle of Yavin]], Ssaria had an intimate relationship
 
 Ssaria was loyal to the Emperor and his rule over [[The galaxy|the galaxy]], viewing herself as a tool to be wielded in order to carry out his will. Though her tactics were seen as brutal by people on Castell, she did not care about the reputation she gained as a result.[^Lando-1-1]
 
+## Behind the scenes
+
+Ssaria appeared in the [first issue](<https://starwars.fandom.com/wiki/Lando_1>) of the [2015](<https://starwars.fandom.com/wiki/2015>) [comic book](<https://starwars.fandom.com/wiki/Star_Wars_comic_books>) miniseries [*Star Wars: Lando*](<https://starwars.fandom.com/wiki/Star_Wars:_Lando_(comic_series)>). The issue was written by [Charles Soule](<https://starwars.fandom.com/wiki/Charles_Soule>), illustrated by [Alex Maleev](<https://starwars.fandom.com/wiki/Alex_Maleev>), and published by [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)[^Lando-1-1] on [July 8](<https://starwars.fandom.com/wiki/July_8>), [2015](<https://starwars.fandom.com/wiki/2015>).[^Marvel-3]
+
 ## Appearances
 
 - [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>) (First appearance)
@@ -73,6 +77,7 @@ Ssaria was loyal to the Emperor and his rule over [[The galaxy|the galaxy]], vie
 
 [^Lando-1-1]: [*Lando* 1](<https://starwars.fandom.com/wiki/Lando_1>)
 [^Star-Wars-37-2]: [*Star Wars* (2020) 37](<https://starwars.fandom.com/wiki/Star_Wars_(2020)_37>)
+[^Marvel-3]: [Lando (2015) #1](https://www.marvel.com/comics/issue/56328/lando_2015_1) on [Marvel Comics](<https://starwars.fandom.com/wiki/Marvel_Comics>)' [official website](https://www.marvel.com) ([backup link](https://web.archive.org/web/20180129043618/https://www.marvel.com/comics/issue/56328/lando_2015_1))
 
 In other languages
 
